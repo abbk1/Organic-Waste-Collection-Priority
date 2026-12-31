@@ -1,0 +1,589 @@
+ENGINEERED FEATURE RECOMMENDATIONS
+Project: Climate-Aware Organic Waste Prioritization in Tropical Regions
+
+Purpose of this file
+--------------------
+This document explains only the engineered features that are directly useful for
+predicting organic waste collection priority in tropical/hot regions.
+
+No engineered feature should be implemented until the researcher approves it.
+
+Research focus
+--------------
+The research focuses on organic waste prioritization using climate and bin-condition
+factors. Therefore, the useful variables should mainly come from:
+
+1. waste_type
+2. fill_level
+3. bin_capacity
+4. temperature
+5. humidity
+6. weather_condition
+
+Scope boundary
+--------------
+Broader routing, scheduling, and location-management variables may be useful in a
+larger waste-management platform later, but they are outside this current model scope.
+The current recommendation focuses only on organic waste, bin fullness, temperature,
+humidity, and weather condition.
+
+
+1. fill_percentage
+------------------
+Why needed:
+The model needs to know how full the bin is. A fuller organic waste bin is more likely
+to produce odor, overflow, and require urgent collection.
+
+Formula:
+If fill_level is already a percentage:
+    fill_percentage = fill_level
+
+If fill_level is an amount and bin_capacity is the maximum capacity:
+    fill_percentage = (fill_level / bin_capacity) * 100
+
+Proposed thresholds:
+    Low fill:       < 50%
+    Medium fill:    50% to 69%
+    High fill:      70% to 79%
+    Critical fill:  >= 80%
+
+Evidence / reference:
+The 80% threshold is mostly an operational threshold used to prevent overflow and late
+collection. Scientific literature supports using bin fill level for smart waste
+collection planning, but the exact threshold should be validated with local collection
+practice.
+
+Reference:
+Ferrer, J. and Alba, E. BIN-CT: Urban Waste Collection based in Predicting the
+Container Fill Level.
+https://arxiv.org/abs/1807.01603
+
+
+2. is_organic
+-------------
+Why needed:
+The research is about organic waste. Since the dataset contains different waste types,
+we need a feature that tells the model whether a row is organic or not. Organic waste
+decays faster and can produce odor in hot and humid conditions.
+
+Formula:
+    is_organic = 1 if waste_type is Organic, Food, Kitchen, Green, or Biodegradable
+    is_organic = 0 otherwise
+
+Proposed threshold:
+    1 = organic waste
+    0 = non-organic or less biologically active waste
+
+Evidence / reference:
+Cornell Composting explains that microorganisms break down organic matter. This
+supports treating organic waste as a higher decay-risk category than inert materials
+such as metal or plastic.
+
+Reference:
+Cornell Composting - Compost Microorganisms
+https://compost.css.cornell.edu/microorg.html
+
+
+3. temperature_risk_level
+-------------------------
+Why needed:
+Temperature is one of the most important climate variables for organic waste decay.
+Higher temperature can increase microbial activity and speed decomposition.
+
+Formula:
+    if temperature < 27:
+        temperature_risk_level = "Low"
+    elif temperature < 32:
+        temperature_risk_level = "Moderate"
+    elif temperature < 35:
+        temperature_risk_level = "High"
+    else:
+        temperature_risk_level = "Very High"
+
+Proposed thresholds:
+    Low:        < 27 deg C
+    Moderate:   27 to 31.9 deg C
+    High:       32 to 34.9 deg C
+    Very High:  >= 35 deg C
+
+Evidence / reference:
+Cornell Composting states that decomposition is most rapid between about 32 and
+60 deg C and slows considerably below 32 deg C. This supports 32 deg C as a strong
+temperature-risk threshold. The National Weather Service heat-index guidance begins
+heat caution around 80 deg F, about 27 deg C, which supports using 27 deg C as an
+early tropical heat-risk threshold.
+
+References:
+Cornell Composting - Temperature
+https://compost.css.cornell.edu/Factsheets/FS5.html
+
+National Weather Service - What is the heat index?
+https://www.weather.gov/ama/heatindex
+
+
+4. humidity_risk_level
+----------------------
+Why needed:
+Humidity is important in tropical regions. High humidity can support microbial growth
+and increase odor risk, especially when the waste is organic.
+
+Formula:
+    if humidity < 50:
+        humidity_risk_level = "Low"
+    elif humidity < 60:
+        humidity_risk_level = "Moderate"
+    elif humidity < 70:
+        humidity_risk_level = "High"
+    else:
+        humidity_risk_level = "Very High"
+
+Proposed thresholds:
+    Low:        < 50%
+    Moderate:   50% to 59%
+    High:       60% to 69%
+    Very High:  >= 70%
+
+Evidence / reference:
+EPA moisture guidance recommends keeping relative humidity below 60%, ideally 30% to
+50%, to reduce mold growth. Cornell Composting also explains that moisture affects
+microbial activity and that excess moisture can create odor-producing anaerobic
+conditions.
+
+References:
+US EPA - A Brief Guide to Mold, Moisture and Your Home
+https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+
+Cornell Composting - Compost Physics
+https://compost.css.cornell.edu/physics.html
+
+
+5. weather_condition_group
+--------------------------
+Why needed:
+The weather condition column may contain inconsistent names such as Sunny, Clear,
+Partly cloudy, and Partly Cloudy. The model works better when similar weather labels
+are grouped cleanly.
+
+Formula:
+    Sunny, Clear -> "Sunny/Clear"
+    Partly cloudy, Cloudy, Overcast -> "Cloudy"
+    Rain, Rainy, Rainfall, Showers -> "Rainy/Wet"
+    Other values -> "Other"
+
+Proposed threshold:
+This is a category-cleaning feature. It does not require a numeric threshold.
+
+Evidence / reference:
+The National Weather Service explains that sunlight and humidity affect heat stress.
+EPA moisture guidance supports the importance of wet or humid conditions for biological
+risk.
+
+References:
+National Weather Service - What is the heat index?
+https://www.weather.gov/ama/heatindex
+
+US EPA - A Brief Guide to Mold, Moisture and Your Home
+https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+
+
+6. heat_humidity_risk
+---------------------
+Why needed:
+Temperature and humidity together are more useful than temperature alone. Tropical
+regions are risky because they are often both hot and humid. This feature captures that
+combined climate effect.
+
+Formula option A: simple risk interaction
+    heat_humidity_risk = temperature_risk_score * humidity_risk_score
+
+Formula option B: simple tropical score
+    heat_humidity_risk = (temperature / 40) * (humidity / 100)
+
+Formula option C: heat index
+Use the National Weather Service heat-index equation. This is more technical and may
+be added later if needed.
+
+Proposed thresholds:
+Using simple tropical score:
+    Low:        < 0.40
+    Moderate:   0.40 to 0.59
+    High:       0.60 to 0.79
+    Very High:  >= 0.80
+
+Using heat-index category:
+    Caution:          27 to 32 deg C
+    Extreme caution:  32 to 40 deg C
+    Danger:           40 to 54 deg C
+    Extreme danger:   > 54 deg C
+
+Evidence / reference:
+The National Weather Service explains that heat index combines air temperature and
+relative humidity. This supports creating a combined temperature-humidity feature.
+
+References:
+National Weather Service - What is the heat index?
+https://www.weather.gov/ama/heatindex
+
+NWS Weather Prediction Center - Heat Index Calculation
+https://www.wpc.ncep.noaa.gov/html/heatindex.shtml
+
+
+7. organic_heat_risk
+--------------------
+Why needed:
+Heat is more important when the waste is organic. A metal bin in high heat does not
+decay like a food or organic waste bin. This feature tells the model that heat risk is
+especially important for organic waste.
+
+Formula:
+    organic_heat_risk = is_organic * temperature_risk_score
+
+Example temperature_risk_score:
+    Low        = 0
+    Moderate   = 1
+    High       = 2
+    Very High  = 3
+
+Proposed thresholds:
+    0 = not organic or low heat risk
+    1 = moderate organic heat risk
+    2 = high organic heat risk
+    3 = very high organic heat risk
+
+Evidence / reference:
+Cornell Composting explains that temperature is a key factor in decomposition rate.
+Because this applies to organic material, combining organic waste and temperature is
+scientifically reasonable.
+
+Reference:
+Cornell Composting - Temperature
+https://compost.css.cornell.edu/Factsheets/FS5.html
+
+
+8. organic_humidity_risk
+------------------------
+Why needed:
+Humidity is more important when the waste is organic. This feature helps the model
+identify organic bins that may create odor under humid tropical conditions.
+
+Formula:
+    organic_humidity_risk = is_organic * humidity_risk_score
+
+Example humidity_risk_score:
+    Low        = 0
+    Moderate   = 1
+    High       = 2
+    Very High  = 3
+
+Proposed thresholds:
+    0 = not organic or low humidity risk
+    1 = moderate organic humidity risk
+    2 = high organic humidity risk
+    3 = very high organic humidity risk
+
+Evidence / reference:
+Cornell Composting explains that moisture affects microbial activity and that too much
+moisture can create odor-producing anaerobic pockets. EPA guidance also identifies
+60% relative humidity as an important moisture-control point.
+
+References:
+Cornell Composting - Compost Physics
+https://compost.css.cornell.edu/physics.html
+
+US EPA - A Brief Guide to Mold, Moisture and Your Home
+https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+
+
+9. decay_risk_score
+-------------------
+Why needed:
+The dataset does not currently contain a decay-risk field. A decay risk score can
+summarize organic waste type, temperature, humidity, and fill level into one
+explainable score.
+
+Formula using current dataset:
+    decay_risk_score =
+        35 * is_organic
+      + 30 * normalized_temperature_risk
+      + 25 * normalized_humidity_risk
+      + 10 * normalized_fill_percentage
+
+Each normalized value should be between 0 and 1.
+
+Proposed thresholds:
+    Low decay risk:      0 to 39
+    Medium decay risk:   40 to 59
+    High decay risk:     60 to 79
+    Urgent decay risk:   80 to 100
+
+Evidence / reference:
+The exact weights are a research design choice, but the selected factors are supported
+by decomposition science: organic matter, temperature, and moisture affect microbial
+activity.
+
+References:
+Cornell Composting - Compost Physics
+https://compost.css.cornell.edu/physics.html
+
+Cornell Composting - Compost Microorganisms
+https://compost.css.cornell.edu/microorg.html
+
+
+10. odor_risk_score
+-------------------
+Why needed:
+Odor risk is important for public comfort and environmental health. In tropical
+regions, odor is mainly influenced by organic material, humidity, temperature, and bin
+fullness.
+
+Formula using current dataset:
+    odor_risk_score =
+        35 * is_organic
+      + 30 * normalized_humidity_risk
+      + 20 * normalized_temperature_risk
+      + 15 * normalized_fill_percentage
+
+Each normalized value should be between 0 and 1.
+
+Weight rationale:
+The values 35, 30, 20, and 15 are proposed expert-rule weights that sum to 100. They
+represent the relative importance of each factor in odor formation, not fixed universal
+scientific constants. Organic waste receives the highest weight because odor begins
+with biological decomposition. Humidity receives a high weight because moisture
+supports microbial activity and can promote anaerobic odor formation. Temperature is
+included because heat accelerates decomposition, while fill level is included because
+fuller bins increase waste concentration, exposure, and overflow risk.
+
+Proposed thresholds:
+    Low odor risk:      0 to 39
+    Medium odor risk:   40 to 59
+    High odor risk:     60 to 79
+    Urgent odor risk:   80 to 100
+
+Evidence / reference:
+The weighting structure is conceptually supported by composting and moisture-control
+literature: microorganisms decompose organic matter, temperature affects decomposition
+rate, and excess moisture can create anaerobic odor conditions. EPA guidance also
+supports humidity control as an important biological-risk factor. The exact weights
+should be validated later using expert review, sensitivity analysis, or labelled field
+data.
+
+References:
+Cornell Composting - Compost Microorganisms
+https://compost.css.cornell.edu/microorg.html
+
+Cornell Composting - Compost Physics
+https://compost.css.cornell.edu/physics.html
+
+Cornell Composting - Temperature
+https://compost.css.cornell.edu/Factsheets/FS5.html
+
+US EPA - A Brief Guide to Mold, Moisture and Your Home
+https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+
+
+11. collection_priority
+-----------------------
+Why needed:
+This is the final target label for model training. The model needs a target column to
+learn whether each bin is Low, Medium, High, or Urgent priority.
+
+Recommended rule before real labels are available:
+    Urgent:
+        is_organic = 1
+        AND temperature >= 35
+        AND humidity >= 70
+        AND fill_percentage >= 80
+
+    High:
+        is_organic = 1
+        AND temperature >= 32
+        AND humidity >= 60
+        AND fill_percentage >= 70
+
+    Medium:
+        is_organic = 1
+        AND one or more of the following is true:
+            temperature >= 27
+            humidity >= 50
+            fill_percentage >= 50
+
+    Low:
+        all other records
+
+Alternative score-based rule:
+    Low:     0 to 39
+    Medium:  40 to 59
+    High:    60 to 79
+    Urgent:  80 to 100
+
+Evidence / reference:
+The exact priority boundaries are decision-support thresholds. The selected climate
+drivers are supported by decomposition and moisture literature. The final rule should
+be validated with supervisor approval, expert judgement, or real field labels.
+
+References:
+Cornell Composting - Temperature
+https://compost.css.cornell.edu/Factsheets/FS5.html
+
+National Weather Service - What is the heat index?
+https://www.weather.gov/ama/heatindex
+
+US EPA - A Brief Guide to Mold, Moisture and Your Home
+https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+
+
+12. tropical_risk_flag
+----------------------
+Why needed:
+This feature directly supports the tropical-region focus of the research. It marks
+records where heat and humidity are both high.
+
+Formula:
+    tropical_risk_flag = 1 if temperature >= 30 AND humidity >= 70
+    tropical_risk_flag = 0 otherwise
+
+Proposed thresholds:
+    temperature >= 30 deg C
+    humidity >= 70%
+
+Evidence / reference:
+The National Weather Service explains that temperature and relative humidity together
+increase heat index. Cornell Composting supports temperature as a decomposition driver,
+and EPA moisture guidance supports humidity/moisture as a biological risk driver.
+
+References:
+National Weather Service - What is the heat index?
+https://www.weather.gov/ama/heatindex
+
+Cornell Composting - Temperature
+https://compost.css.cornell.edu/Factsheets/FS5.html
+
+US EPA - A Brief Guide to Mold, Moisture and Your Home
+https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+
+
+Recommended implementation order after approval
+-----------------------------------------------
+1. Confirm whether fill_level is already a percentage or an amount.
+2. Create fill_percentage.
+3. Clean weather_condition into grouped categories.
+4. Create is_organic.
+5. Create temperature_risk_level and humidity_risk_level.
+6. Create heat_humidity_risk.
+7. Create organic_heat_risk and organic_humidity_risk.
+8. Create decay_risk_score and odor_risk_score.
+9. Create collection_priority only after approving the priority rule.
+10. Train and compare the selected machine learning models.
+
+
+References used
+---------------
+1. Cornell Composting - Compost Physics
+   https://compost.css.cornell.edu/physics.html
+
+2. Cornell Composting - Compost Microorganisms
+   https://compost.css.cornell.edu/microorg.html
+
+3. Cornell Composting - Temperature
+   https://compost.css.cornell.edu/Factsheets/FS5.html
+
+4. National Weather Service - What is the heat index?
+   https://www.weather.gov/ama/heatindex
+
+5. NWS Weather Prediction Center - Heat Index Calculation
+   https://www.wpc.ncep.noaa.gov/html/heatindex.shtml
+
+6. US EPA - A Brief Guide to Mold, Moisture and Your Home
+   https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+
+7. Ferrer, J. and Alba, E. BIN-CT: Urban Waste Collection based in Predicting the
+   Container Fill Level.
+   https://arxiv.org/abs/1807.01603
+
+
+Brief methodology support summary
+---------------------------------
+This research uses a climate-aware feature engineering approach to support organic
+waste collection prioritization in tropical regions. The methodology begins by
+combining bin-condition data with weather data so that each record contains waste type,
+bin fullness, temperature, humidity, and weather condition. These variables are then
+prepared for machine learning by standardizing column names, checking missing values,
+and confirming datatypes.
+
+The proposed engineered features are designed to translate raw data into meaningful
+risk indicators. For example, temperature and humidity are converted into risk levels
+because organic waste decomposes faster under warm and moist conditions. The organic
+waste indicator separates biologically active waste from less reactive waste types.
+Interaction features such as heat_humidity_risk, organic_heat_risk, and
+organic_humidity_risk help the model capture the combined effect of tropical climate
+and organic material.
+
+Decay risk score and odor risk score provide explainable intermediate outputs before
+the final collection priority is predicted. This supports a decision-support framework,
+not just a black-box model. The final collection_priority label can be generated using
+approved rule-based thresholds or real expert labels, then used to train and compare
+machine learning models such as Logistic Regression, Decision Tree, Random Forest, and
+Gradient Boosting.
+
+Overall, the methodology supports the research goal by linking tropical climate
+conditions to organic waste risk, converting those risks into measurable features, and
+using machine learning to prioritize bins for timely collection.
+
+
+Best model explanation for research paper
+-----------------------------------------
+The best-performing model was Gradient Boosting, evaluated using 5-fold Stratified
+K-Fold cross-validation on Dataset_encoded.csv. Stratified cross-validation was used
+because the priority classes were imbalanced, with more Low-priority records than
+Medium and High records.
+
+Performance of the best model:
+
+    Accuracy:         0.9978
+    Macro precision:  0.9942
+    Macro recall:     0.9906
+    Macro F1-score:   0.9923
+
+Class-level performance:
+
+    Class     Precision   Recall    F1-score   Support
+    Low        0.9984     0.9995     0.9989     1903
+    Medium     0.9843     0.9766     0.9804      128
+    High       1.0000     0.9963     0.9981      270
+
+Confusion matrix:
+
+                  Predicted Low   Predicted Medium   Predicted High
+    Actual Low        1902               1                 0
+    Actual Medium        3             125                 0
+    Actual High          0               1               269
+
+Interpretation:
+Gradient Boosting showed very strong classification performance, with only five
+misclassifications across 2301 out-of-fold predictions. The model was especially
+reliable for High-priority detection, correctly identifying 269 of 270 High-priority
+records. This is important because missing a High-priority bin could delay collection
+and increase overflow, odor, and hygiene risk.
+
+The Medium class was the most difficult class to predict because it lies between
+clearly safe Low cases and clearly risky High cases. Even so, the model correctly
+classified 125 of 128 Medium records, showing that the engineered features captured
+the priority boundaries effectively.
+
+Scientific explanation:
+Gradient Boosting performed best because it builds trees sequentially, with each tree
+correcting errors made by earlier trees. This allows the model to learn subtle
+nonlinear relationships between fill percentage, organic waste, temperature, humidity,
+weather condition, and engineered interaction features such as heat_humidity_risk,
+organic_heat_risk, and organic_humidity_risk.
+
+Research note:
+The high performance should be interpreted as validation of the proposed
+decision-support framework, because the collection_priority labels were generated from
+engineered rule-based logic. Future work should test the model using expert-labelled
+or field-observed collection priority data to confirm real-world generalizability.
+
+DASHBOARD
+
+The dashboard acts as a prototype decision-support system where registered bins are evaluated using climate, waste type, and fill-level parameters. The trained model predicts collection priority, while the interface helps waste managers visualize and compare priority across bins and locations.

@@ -1,0 +1,59 @@
+PROCEDURAL PHP + MYSQL + PYTHON MODEL DASHBOARD
+
+Purpose:
+This web app registers locations and bins, accepts current bin/environmental
+parameters, calls the trained Python model, stores predictions in MySQL, and displays
+KPIs, charts, filters, and prediction history.
+
+Important files:
+config.php              Database credentials and Python command
+db_connect.php          Procedural mysqli connection
+functions.php           Procedural helper functions and Python model caller
+dashboard.php           Main dashboard with KPIs, charts, table, and filters
+location_add.php        Register location
+bin_add.php             Register bin
+bin_update.php          Update bin
+bins.php                Bin list and filters
+predict.php             Prediction form and prediction history
+predicted.php           Manage predicted bins and prediction history
+sql/schema.sql          MySQL database schema
+predict_priority.py     Python model predictor using models/best_priority_model_kfold.joblib
+
+Setup:
+1. Start MySQL from XAMPP or your MySQL server.
+2. Import the schema:
+   mysql -u root -p < sql/schema.sql
+
+3. If your MySQL password is not empty, edit:
+   config.php
+
+4. Run with PHP development server from this project folder:
+   php -S 127.0.0.1:8000 -t .
+
+   Keep that terminal open while using the dashboard.
+
+5. Open:
+   http://127.0.0.1:8000/dashboard.php
+
+Prediction flow:
+1. Register a location.
+2. Register a bin under the location.
+3. Open predict.php.
+4. Select a location and enter fill level, temperature, humidity, and weather condition.
+5. PHP calls predict_priority.py.
+6. Python loads models/best_priority_model_kfold.joblib and returns JSON.
+7. PHP stores the prediction in MySQL and updates dashboard charts/tables.
+
+Dashboard filters:
+The dashboard filters prediction history by location, registered bin, waste type,
+priority, bin status, temperature range, humidity range, fill-level range, and
+prediction date range.
+
+Model note:
+The dashboard uses the k-fold-selected Gradient Boosting model. The current model
+predicts Low, Medium, and High only. It does not predict Urgent because the training
+data had no urgent examples.
+
+PHP note:
+Prediction requires PHP shell_exec to be enabled because PHP calls the Python
+script and reads the JSON result.

@@ -1,0 +1,53 @@
+USING THE TRAINED MODEL WITH PYTHON
+
+Main prediction file:
+    predict_priority.py
+
+Saved trained model used by the dashboard:
+    models/best_priority_model_kfold.joblib
+
+Selected model:
+    Gradient Boosting, selected using 5-fold Stratified K-Fold validation
+
+Run from command line:
+    python predict_priority.py --bin-capacity 100 --fill-level 12 --waste-type Organic --temperature 36 --humidity 75 --weather-condition Sunny
+
+The script accepts raw input values:
+    bin_capacity
+    fill_level
+    waste_type
+    temperature
+    humidity
+    weather_condition
+
+It automatically creates the same model features used during training:
+    fill_percentage
+    is_organic
+    heat_humidity_risk
+    organic_heat_risk
+    organic_humidity_risk
+    tropical_risk_flag
+    weather one-hot encoded columns
+
+Import in another Python file:
+    from predict_priority import predict_priority
+
+    result = predict_priority(
+        bin_capacity=100,
+        fill_level=12,
+        waste_type="Organic",
+        temperature=36,
+        humidity=75,
+        weather_condition="Sunny",
+    )
+
+    print(result["predicted_priority"])
+    print(result["recommended_action"])
+
+Current model classes:
+    Low
+    Medium
+    High
+
+Important:
+    The model cannot predict Urgent because the training data had no Urgent records.

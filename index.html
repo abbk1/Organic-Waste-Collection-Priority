@@ -1,0 +1,2359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organic Waste Collection Priority Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --sidebar-width: 282px;
+      --app-bg: #f5f7fb;
+      --surface: #ffffff;
+      --ink: #17212b;
+      --muted: #667085;
+      --line: #dde4ee;
+      --accent: #0f766e;
+      --accent-soft: #e6f5f3;
+      --urgent: #dc3545;
+      --high: #fd7e14;
+      --medium: #f4c430;
+      --low: #198754;
+      --shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--app-bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: 0;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .app-sidebar {
+      position: fixed;
+      inset: 0 auto 0 0;
+      width: var(--sidebar-width);
+      background: var(--surface);
+      border-right: 1px solid var(--line);
+      z-index: 1040;
+      overflow-y: auto;
+      transition: transform 0.25s ease;
+    }
+
+    .sidebar-brand {
+      padding: 1.25rem 1.25rem 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 1.35rem;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .brand-subtitle {
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .sidebar-nav {
+      padding: 1rem 0.9rem;
+    }
+
+    .sidebar-link {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.78rem 0.9rem;
+      border-radius: 8px;
+      color: #344054;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .sidebar-link:hover,
+    .sidebar-link.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .sidebar-link.sidebar-link-highlight {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .sidebar-note {
+      margin: 1rem 0.35rem 0;
+      padding: 1rem;
+      border-radius: 8px;
+      background: #f0f6ff;
+      color: #344054;
+      font-size: 0.85rem;
+      border: 1px solid #d8e6ff;
+    }
+
+    .dashboard-main {
+      margin-left: var(--sidebar-width);
+      min-height: 100vh;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 1030;
+      background: rgba(245, 247, 251, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      min-height: 74px;
+      padding: 0.8rem 1.25rem;
+    }
+
+    .menu-toggle {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+    }
+
+    .page-title {
+      font-weight: 800;
+      margin: 0;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .topbar-search {
+      min-width: 270px;
+      max-width: 380px;
+    }
+
+    .topbar-chip {
+      min-height: 42px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      border-radius: 8px;
+      color: #475467;
+    }
+
+    .notification-button,
+    .profile-button {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: #344054;
+    }
+
+    .content-wrap {
+      padding: 1.25rem;
+    }
+
+    .section-anchor {
+      scroll-margin-top: 96px;
+    }
+
+    .app-card {
+      background: var(--surface);
+      border: 1px solid rgba(221, 228, 238, 0.88);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .purpose-card {
+      border-left: 5px solid var(--accent);
+    }
+
+    .section-title {
+      font-weight: 800;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .section-kicker {
+      color: var(--muted);
+      font-size: 0.91rem;
+      margin: 0.2rem 0 0;
+    }
+
+    .summary-card {
+      height: 100%;
+      padding: 1rem;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid rgba(221, 228, 238, 0.9);
+      box-shadow: var(--shadow);
+    }
+
+    .summary-icon {
+      width: 44px;
+      height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      font-size: 1.3rem;
+    }
+
+    .summary-value {
+      font-size: 1.65rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin: 0.85rem 0 0.18rem;
+    }
+
+    .summary-label {
+      color: #344054;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .summary-status {
+      color: var(--muted);
+      font-size: 0.83rem;
+      margin: 0.45rem 0 0;
+    }
+
+    .icon-teal {
+      background: #e6f5f3;
+      color: #0f766e;
+    }
+
+    .icon-blue {
+      background: #eaf2ff;
+      color: #2563eb;
+    }
+
+    .icon-red {
+      background: #fff1f2;
+      color: var(--urgent);
+    }
+
+    .icon-orange {
+      background: #fff4e6;
+      color: var(--high);
+    }
+
+    .icon-yellow {
+      background: #fff9db;
+      color: #a16207;
+    }
+
+    .icon-green {
+      background: #eaf7ee;
+      color: var(--low);
+    }
+
+    .icon-slate {
+      background: #eef2f7;
+      color: #475467;
+    }
+
+    .filters-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(160px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .range-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+    }
+
+    .form-label {
+      color: #344054;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .form-control,
+    .form-select {
+      border-radius: 8px;
+      border-color: #d0d5dd;
+      min-height: 40px;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 0.18rem rgba(15, 118, 110, 0.15);
+    }
+
+    .table-responsive {
+      border-radius: 8px;
+      border: 1px solid var(--line);
+    }
+
+    .table {
+      margin-bottom: 0;
+      min-width: 1500px;
+    }
+
+    .table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: #f8fafc;
+      color: #344054;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      vertical-align: middle;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .table tbody td {
+      vertical-align: middle;
+      color: #344054;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    .table tbody tr:hover {
+      background: #f8fbff;
+    }
+
+    .badge-priority {
+      border-radius: 999px;
+      padding: 0.43rem 0.68rem;
+      font-weight: 800;
+    }
+
+    .badge-priority-urgent {
+      background: var(--urgent);
+      color: #fff;
+    }
+
+    .badge-priority-high {
+      background: var(--high);
+      color: #fff;
+    }
+
+    .badge-priority-medium {
+      background: var(--medium);
+      color: #3b2f00;
+    }
+
+    .badge-priority-low {
+      background: var(--low);
+      color: #fff;
+    }
+
+    .status-badge {
+      border-radius: 999px;
+      padding: 0.38rem 0.62rem;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+
+    .status-overdue {
+      background: #fff1f2;
+      color: #b42318;
+      border-color: #fecdd3;
+    }
+
+    .status-pending {
+      background: #fff7ed;
+      color: #c2410c;
+      border-color: #fed7aa;
+    }
+
+    .status-scheduled {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border-color: #bfdbfe;
+    }
+
+    .status-collected-today {
+      background: #ecfdf3;
+      color: #027a48;
+      border-color: #bbf7d0;
+    }
+
+    .status-normal {
+      background: #f2f4f7;
+      color: #475467;
+      border-color: #e4e7ec;
+    }
+
+    .action-btn {
+      width: 34px;
+      height: 34px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+    }
+
+    .chart-box {
+      position: relative;
+      height: 310px;
+      width: 100%;
+    }
+
+    .chart-box.short {
+      height: 260px;
+    }
+
+    .location-card {
+      height: 100%;
+      border-left: 4px solid var(--accent);
+    }
+
+    .location-meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .metric-pill {
+      display: inline-flex;
+      gap: 0.35rem;
+      align-items: center;
+      padding: 0.38rem 0.58rem;
+      border-radius: 999px;
+      background: #f2f4f7;
+      color: #344054;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .risk-weight {
+      display: grid;
+      grid-template-columns: 150px 1fr 54px;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .progress {
+      height: 9px;
+      border-radius: 999px;
+      background: #edf2f7;
+    }
+
+    .progress-bar {
+      border-radius: 999px;
+    }
+
+    .metric-tile {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0.85rem;
+      background: #fbfcfe;
+    }
+
+    .metric-value {
+      font-weight: 800;
+      font-size: 1.35rem;
+      margin: 0;
+    }
+
+    .metric-label {
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin: 0;
+    }
+
+    .report-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .report-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.72rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .report-list li:last-child {
+      border-bottom: 0;
+    }
+
+    .rank-dot {
+      width: 28px;
+      height: 28px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 0.84rem;
+      flex: 0 0 auto;
+    }
+
+    .settings-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .settings-row:last-child {
+      border-bottom: 0;
+    }
+
+    .sidebar-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1035;
+      background: rgba(15, 23, 42, 0.35);
+      display: none;
+    }
+
+    .sidebar-backdrop.show {
+      display: block;
+    }
+
+    @media (max-width: 1199.98px) {
+      .filters-grid {
+        grid-template-columns: repeat(3, minmax(150px, 1fr));
+      }
+    }
+
+    @media (max-width: 991.98px) {
+      .app-sidebar {
+        transform: translateX(-100%);
+      }
+
+      .app-sidebar.show {
+        transform: translateX(0);
+      }
+
+      .dashboard-main {
+        margin-left: 0;
+      }
+
+      .topbar-search {
+        min-width: 100%;
+        max-width: 100%;
+        order: 5;
+      }
+
+      .topbar-inner {
+        gap: 0.75rem;
+      }
+
+      .filters-grid {
+        grid-template-columns: repeat(2, minmax(140px, 1fr));
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .content-wrap,
+      .topbar-inner {
+        padding-left: 0.9rem;
+        padding-right: 0.9rem;
+      }
+
+      .filters-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .range-pair {
+        grid-template-columns: 1fr;
+      }
+
+      .chart-box {
+        height: 280px;
+      }
+
+      .risk-weight {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+      }
+
+      .page-title {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <aside class="app-sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="d-flex align-items-center gap-3">
+        <span class="brand-icon"><i class="bi bi-recycle"></i></span>
+        <div>
+          <div class="brand-title">Climate-Aware ML</div>
+          <div class="brand-subtitle">Organic waste collection DSS</div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" aria-label="Dashboard navigation">
+      <a href="predicted.php" class="sidebar-link sidebar-link-highlight"><i class="bi bi-list-check"></i><span>Manage Predictions</span></a>
+      <a href="#dashboard-overview" class="sidebar-link active"><i class="bi bi-speedometer2"></i><span>Dashboard Overview</span></a>
+      <a href="#bin-locations" class="sidebar-link"><i class="bi bi-geo-alt"></i><span>Bin Locations</span></a>
+      <a href="#priority-table" class="sidebar-link"><i class="bi bi-table"></i><span>Priority Table</span></a>
+      <a href="#weather-risk" class="sidebar-link"><i class="bi bi-cloud-sun"></i><span>Weather &amp; Risk Analysis</span></a>
+      <a href="#collection-schedule" class="sidebar-link"><i class="bi bi-calendar-check"></i><span>Collection Schedule</span></a>
+      <a href="#model-prediction" class="sidebar-link"><i class="bi bi-cpu"></i><span>Model Prediction</span></a>
+      <a href="#reports" class="sidebar-link"><i class="bi bi-file-earmark-bar-graph"></i><span>Reports</span></a>
+      <a href="#settings" class="sidebar-link"><i class="bi bi-gear"></i><span>Settings</span></a>
+
+      <div class="sidebar-note">
+        <strong>Prototype scope</strong>
+        <p class="mb-0 mt-1">Frontend-only analytics interface using sample records and deterministic ML-style scoring logic.</p>
+      </div>
+    </nav>
+  </aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <main class="dashboard-main">
+    <header class="topbar">
+      <div class="topbar-inner d-flex align-items-center flex-wrap">
+        <button class="btn btn-outline-secondary menu-toggle d-lg-none me-2" id="menuToggle" type="button" aria-label="Open navigation">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <div class="me-auto pe-3">
+          <p class="page-title">Organic Waste Collection Priority Dashboard</p>
+          <small class="text-muted">Decision-support system for high-temperature regions</small>
+        </div>
+
+        <div class="input-group topbar-search me-lg-3">
+          <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+          <input type="search" class="form-control" id="globalSearch" placeholder="Search bins, locations, risk...">
+        </div>
+
+        <a class="btn btn-sm btn-outline-primary me-2" href="predicted.php">
+          <i class="bi bi-list-check me-1"></i>Manage Predictions
+        </a>
+
+        <div class="topbar-chip d-flex align-items-center px-3 me-2" id="currentDateTime">
+          <i class="bi bi-clock me-2"></i>
+          Loading time
+        </div>
+
+        <button class="notification-button position-relative me-2" type="button" title="Urgent priority bins">
+          <i class="bi bi-bell"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="urgentBellCount">0</span>
+        </button>
+
+        <button class="profile-button" type="button" title="Waste manager profile">
+          <i class="bi bi-person-circle"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="content-wrap">
+      <section id="dashboard-overview" class="section-anchor">
+        <div class="app-card purpose-card p-4 mb-4">
+          <div class="d-flex flex-column flex-xl-row align-items-xl-center justify-content-between gap-3">
+            <div>
+              <h1 class="section-title h4">Climate-Aware Machine Learning Framework for Prioritizing Organic Waste Collection in High-Temperature Regions</h1>
+              <p class="mb-0 mt-2 text-muted">
+                This dashboard is a prototype decision-support interface for a machine learning-based organic waste collection prioritization framework. It helps waste managers identify high-risk bins based on waste type, temperature, humidity, bin level, and collection history. The goal is to support timely collection of organic waste in hot-climate regions to reduce odor, decay risk, environmental discomfort, and public-health concerns.
+              </p>
+            </div>
+            <div class="d-flex gap-2 flex-wrap">
+              <button class="btn btn-success" id="exportVisibleBtn" type="button"><i class="bi bi-download me-2"></i>Export Visible Rows</button>
+              <button class="btn btn-outline-secondary" id="resetFiltersTopBtn" type="button"><i class="bi bi-arrow-counterclockwise me-2"></i>Reset Filters</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-3 mb-4" id="summaryCards"></div>
+
+        <div class="row g-4 mb-4">
+          <div class="col-xl-4">
+            <div class="app-card p-4 h-100">
+              <div class="d-flex align-items-start justify-content-between gap-3 mb-3">
+                <div>
+                  <h2 class="section-title h5">Priority Distribution</h2>
+                  <p class="section-kicker">Bins by predicted collection priority</p>
+                </div>
+                <span class="metric-pill"><i class="bi bi-bar-chart"></i> Live view</span>
+              </div>
+              <div class="chart-box short">
+                <canvas id="priorityChart" aria-label="Priority distribution chart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4">
+            <div class="app-card p-4 h-100">
+              <div class="d-flex align-items-start justify-content-between gap-3 mb-3">
+                <div>
+                  <h2 class="section-title h5">Waste Type Distribution</h2>
+                  <p class="section-kicker">Organic, mixed, and recyclable bins</p>
+                </div>
+                <span class="metric-pill"><i class="bi bi-pie-chart"></i> Categories</span>
+              </div>
+              <div class="chart-box short">
+                <canvas id="wasteTypeChart" aria-label="Waste type distribution chart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4">
+            <div class="app-card p-4 h-100" id="model-prediction">
+              <div class="d-flex align-items-start justify-content-between gap-3 mb-3">
+                <div>
+                  <h2 class="section-title h5">Machine Learning Prediction Summary</h2>
+                  <p class="section-kicker">Example trained-model metadata</p>
+                </div>
+                <span class="summary-icon icon-blue"><i class="bi bi-cpu"></i></span>
+              </div>
+              <div class="row g-2 mb-3">
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <p class="metric-value">91.4%</p>
+                    <p class="metric-label">Accuracy</p>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <p class="metric-value">89.7%</p>
+                    <p class="metric-label">Precision</p>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <p class="metric-value">92.1%</p>
+                    <p class="metric-label">Recall</p>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="metric-tile">
+                    <p class="metric-value">90.8%</p>
+                    <p class="metric-label">F1-score</p>
+                  </div>
+                </div>
+              </div>
+              <dl class="row small mb-3">
+                <dt class="col-5">Selected model</dt>
+                <dd class="col-7">Random Forest Classifier</dd>
+                <dt class="col-5">Target variable</dt>
+                <dd class="col-7">Collection Priority</dd>
+                <dt class="col-5">Output classes</dt>
+                <dd class="col-7">Low, Medium, High, Urgent</dd>
+              </dl>
+              <p class="small text-muted mb-2">
+                <strong>Input features:</strong> Waste type, temperature, humidity, bin level, waste age, location type, collection frequency.
+              </p>
+              <p class="small mb-0">
+                Recall is important because failing to detect urgent organic waste bins may delay collection and increase odor, environmental discomfort, and public-health risk.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="priority-table" class="section-anchor mb-4">
+        <div class="app-card p-4">
+          <div class="d-flex flex-column flex-xl-row align-items-xl-center justify-content-between gap-3 mb-4">
+            <div>
+              <h2 class="section-title h4">Bin Collection Decision Table</h2>
+              <p class="section-kicker">Prioritized records for simulated collection decisions.</p>
+            </div>
+            <div class="d-flex gap-2 flex-wrap">
+              <button class="btn btn-outline-success" id="exportTableBtn" type="button"><i class="bi bi-filetype-csv me-2"></i>Export</button>
+              <button class="btn btn-outline-secondary" id="resetFiltersBtn" type="button"><i class="bi bi-funnel me-2"></i>Clear Filters</button>
+            </div>
+          </div>
+
+          <div class="filters-grid mb-4">
+            <div>
+              <label class="form-label" for="tableSearch">Search/filter</label>
+              <input class="form-control" id="tableSearch" type="search" placeholder="Location, bin ID, action...">
+            </div>
+            <div>
+              <label class="form-label" for="filterLocation">Location</label>
+              <select class="form-select" id="filterLocation">
+                <option value="">All locations</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" for="filterWasteType">Waste type</label>
+              <select class="form-select" id="filterWasteType">
+                <option value="">All waste types</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" for="filterPriority">Priority</label>
+              <select class="form-select" id="filterPriority">
+                <option value="">All priorities</option>
+                <option>Urgent</option>
+                <option>High</option>
+                <option>Medium</option>
+                <option>Low</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" for="filterStatus">Collection status</label>
+              <select class="form-select" id="filterStatus">
+                <option value="">All statuses</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label">Temperature range (&deg;C)</label>
+              <div class="range-pair">
+                <input class="form-control" id="tempMin" type="number" placeholder="Min">
+                <input class="form-control" id="tempMax" type="number" placeholder="Max">
+              </div>
+            </div>
+            <div>
+              <label class="form-label">Humidity range (%)</label>
+              <div class="range-pair">
+                <input class="form-control" id="humidityMin" type="number" placeholder="Min">
+                <input class="form-control" id="humidityMax" type="number" placeholder="Max">
+              </div>
+            </div>
+            <div>
+              <label class="form-label">Bin level range (%)</label>
+              <div class="range-pair">
+                <input class="form-control" id="levelMin" type="number" placeholder="Min">
+                <input class="form-control" id="levelMax" type="number" placeholder="Max">
+              </div>
+            </div>
+            <div>
+              <label class="form-label">Last collection date range</label>
+              <div class="range-pair">
+                <input class="form-control" id="dateFrom" type="date">
+                <input class="form-control" id="dateTo" type="date">
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+            <span class="text-muted small" id="tableCount">Showing 0 records</span>
+            <span class="text-muted small"><i class="bi bi-arrow-down-up me-1"></i>Priority-aware record view</span>
+          </div>
+
+          <div class="table-responsive">
+            <table class="table table-hover align-middle" id="decisionTable">
+              <thead>
+                <tr>
+                  <th data-sort="serial">S/N <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="location">Location <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="region">Area/Region <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="binId">Bin ID <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="binNumber">Bin Number <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="wasteType">Waste Type <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="temperature">Temperature (&deg;C) <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="humidity">Humidity (%) <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="binLevel">Bin Level (%) <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="daysSinceLastCollection">Waste Age / Days Since Last Collection <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="collectionFrequency">Collection Frequency <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="lastCollectionDate">Last Collection Date <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="lastCollectionTime">Last Collection Time <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="decayRisk">Predicted Decay Risk <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="odorRisk">Odor Risk <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="priority">Priority Level <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="recommendedAction">Recommended Action <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th data-sort="status">Status <i class="bi bi-arrow-down-up ms-1"></i></th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="decisionTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="bin-locations" class="section-anchor mb-4">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-3 mb-3">
+          <div>
+            <h2 class="section-title h4">Location and Bin Grouping</h2>
+            <p class="section-kicker">Location-level summaries for market areas, residential districts, schools, hospitals, parks, bus stations, food courts, and industrial zones.</p>
+          </div>
+          <span class="metric-pill"><i class="bi bi-geo-alt"></i> Grouped by operating area</span>
+        </div>
+        <div class="row g-3" id="locationCards"></div>
+      </section>
+
+      <section id="weather-risk" class="section-anchor mb-4">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-3 mb-3">
+          <div>
+            <h2 class="section-title h4">Weather &amp; Risk Analysis</h2>
+            <p class="section-kicker">Charts show how environmental conditions, bin level, and collection frequency affect priority.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-xl-6">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5">Temperature vs Priority</h3>
+              <p class="section-kicker mb-3">Higher heat increases decay and odor risk for organic waste.</p>
+              <div class="chart-box">
+                <canvas id="temperaturePriorityChart"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5">Humidity vs Odor/Decay Risk</h3>
+              <p class="section-kicker mb-3">High humidity can intensify biological decomposition and odor.</p>
+              <div class="chart-box">
+                <canvas id="humidityRiskChart"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5">Top 10 Bins by Fill Level</h3>
+              <p class="section-kicker mb-3">Highest bin fill levels in the active view.</p>
+              <div class="chart-box">
+                <canvas id="fillLevelChart"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5">Collection Frequency</h3>
+              <p class="section-kicker mb-3">Daily, every 2 days, twice weekly, and weekly collection patterns.</p>
+              <div class="chart-box">
+                <canvas id="frequencyChart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-anchor mb-4" id="risk-score">
+        <div class="row g-4">
+          <div class="col-xl-7">
+            <div class="app-card p-4 h-100">
+              <div class="d-flex align-items-start justify-content-between gap-3 mb-3">
+                <div>
+                  <h2 class="section-title h4">Risk Score Explanation</h2>
+                  <p class="section-kicker">Transparent scoring used to explain priority classification.</p>
+                </div>
+                <span class="summary-icon icon-green"><i class="bi bi-calculator"></i></span>
+              </div>
+              <div class="alert alert-light border mb-4">
+                <strong>Risk Score =</strong> Waste Type Weight + Temperature Risk + Humidity Risk + Bin Level Risk + Waste Age Risk
+              </div>
+              <div class="risk-weight">
+                <strong>Waste Type</strong>
+                <div class="progress"><div class="progress-bar bg-success" style="width: 30%"></div></div>
+                <span>30%</span>
+              </div>
+              <div class="risk-weight">
+                <strong>Temperature</strong>
+                <div class="progress"><div class="progress-bar bg-danger" style="width: 25%"></div></div>
+                <span>25%</span>
+              </div>
+              <div class="risk-weight">
+                <strong>Humidity</strong>
+                <div class="progress"><div class="progress-bar bg-info" style="width: 20%"></div></div>
+                <span>20%</span>
+              </div>
+              <div class="risk-weight">
+                <strong>Bin Level</strong>
+                <div class="progress"><div class="progress-bar bg-warning" style="width: 15%"></div></div>
+                <span>15%</span>
+              </div>
+              <div class="risk-weight">
+                <strong>Waste Age</strong>
+                <div class="progress"><div class="progress-bar bg-secondary" style="width: 10%"></div></div>
+                <span>10%</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-5">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5 mb-3">Risk Interpretation</h3>
+              <div class="d-grid gap-2">
+                <div class="d-flex justify-content-between align-items-center p-3 rounded border">
+                  <span><span class="badge badge-priority badge-priority-low me-2">Low</span>0-39</span>
+                  <span class="text-muted">Normal schedule</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center p-3 rounded border">
+                  <span><span class="badge badge-priority badge-priority-medium me-2">Medium</span>40-59</span>
+                  <span class="text-muted">Monitor</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center p-3 rounded border">
+                  <span><span class="badge badge-priority badge-priority-high me-2">High</span>60-79</span>
+                  <span class="text-muted">Collect today</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center p-3 rounded border">
+                  <span><span class="badge badge-priority badge-priority-urgent me-2">Urgent</span>80-100</span>
+                  <span class="text-muted">Collect immediately</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="collection-schedule" class="section-anchor mb-4">
+        <div class="app-card p-4">
+          <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 mb-3">
+            <div>
+              <h2 class="section-title h4">Collection Schedule</h2>
+              <p class="section-kicker">Recommended collection order for the active filtered view.</p>
+            </div>
+            <span class="metric-pill"><i class="bi bi-calendar2-check"></i> Prioritized by risk score</span>
+          </div>
+          <div class="table-responsive">
+            <table class="table table-hover align-middle">
+              <thead>
+                <tr>
+                  <th>Order</th>
+                  <th>Location</th>
+                  <th>Bin ID</th>
+                  <th>Priority</th>
+                  <th>Risk Score</th>
+                  <th>Recommended Action</th>
+                  <th>Suggested Window</th>
+                </tr>
+              </thead>
+              <tbody id="scheduleTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="reports" class="section-anchor mb-4">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-3 mb-3">
+          <div>
+            <h2 class="section-title h4">Reports</h2>
+            <p class="section-kicker">Operational summaries generated from the active dashboard records.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-xl-4">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5 mb-3">Top 5 Urgent Bins</h3>
+              <ul class="report-list" id="topUrgentList"></ul>
+            </div>
+          </div>
+          <div class="col-xl-4">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5 mb-3">Most Affected Locations</h3>
+              <ul class="report-list" id="affectedLocationsList"></ul>
+            </div>
+          </div>
+          <div class="col-xl-4">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5 mb-3">Average Risk by Location</h3>
+              <ul class="report-list" id="avgRiskList"></ul>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5 mb-3">Waste Type With Highest Risk</h3>
+              <div id="highestWasteRisk"></div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="app-card p-4 h-100">
+              <h3 class="section-title h5 mb-3">Recommended Collection Order for the Day</h3>
+              <ol class="mb-0" id="collectionOrderList"></ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="settings" class="section-anchor mb-4">
+        <div class="app-card p-4">
+          <div class="d-flex align-items-start justify-content-between gap-3 mb-3">
+            <div>
+              <h2 class="section-title h4">Settings</h2>
+              <p class="section-kicker">Prototype configuration controls for presentation and model assumptions.</p>
+            </div>
+            <span class="summary-icon icon-slate"><i class="bi bi-sliders"></i></span>
+          </div>
+          <div class="settings-row">
+            <div>
+              <strong>Urgent bin notifications</strong>
+              <p class="mb-0 text-muted small">Highlight bins matching organic waste, high temperature, high humidity, and high fill-level thresholds.</p>
+            </div>
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" checked aria-label="Urgent bin notifications">
+            </div>
+          </div>
+          <div class="settings-row">
+            <div>
+              <strong>Model explanation panel</strong>
+              <p class="mb-0 text-muted small">Show priority reasoning, risk score, and feature weights for academic review.</p>
+            </div>
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" checked aria-label="Model explanation panel">
+            </div>
+          </div>
+          <div class="settings-row">
+            <div>
+              <strong>Collection schedule refresh</strong>
+              <p class="mb-0 text-muted small">Static frontend refresh interval for simulated operating dashboards.</p>
+            </div>
+            <select class="form-select w-auto" aria-label="Collection schedule refresh">
+              <option>Manual</option>
+              <option selected>Every 15 minutes</option>
+              <option>Hourly</option>
+            </select>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="modal fade" id="binDetailsModal" tabindex="-1" aria-labelledby="binDetailsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <h5 class="modal-title" id="binDetailsModalLabel">Bin Details</h5>
+            <p class="text-muted mb-0 small" id="modalSubtitle">Collection priority explanation</p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3 mb-4" id="modalMetrics"></div>
+          <div class="app-card shadow-none p-3">
+            <h6 class="fw-bold mb-2"><i class="bi bi-info-circle me-2"></i>Priority explanation</h6>
+            <p class="mb-0" id="modalExplanation"></p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="button" class="btn btn-success" id="modalScheduleBtn"><i class="bi bi-calendar-check me-2"></i>Mark Scheduled</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script>
+    const priorityOrder = ["Urgent", "High", "Medium", "Low"];
+    const priorityRank = { Low: 1, Medium: 2, High: 3, Urgent: 4 };
+    const priorityColors = {
+      Urgent: "#dc3545",
+      High: "#fd7e14",
+      Medium: "#f4c430",
+      Low: "#198754"
+    };
+
+    // Sample records represent analytics inputs, not live IoT readings.
+    const rawBins = [
+      {
+        location: "Dubai Market Zone",
+        locationGroup: "Market Area",
+        region: "Gulf",
+        binId: "BIN-001",
+        binNumber: "B-01",
+        wasteType: "Organic",
+        temperature: 41,
+        humidity: 78,
+        binLevel: 92,
+        daysSinceLastCollection: 2,
+        collectionFrequency: "Daily",
+        lastCollectionDate: "2026-06-22",
+        lastCollectionTime: "08:10",
+        decayRisk: "Urgent",
+        odorRisk: "Severe",
+        priority: "Urgent",
+        recommendedAction: "Collect immediately",
+        status: "Overdue"
+      },
+      {
+        location: "Doha Residential Area",
+        locationGroup: "Residential Area",
+        region: "Gulf",
+        binId: "BIN-002",
+        binNumber: "B-14",
+        wasteType: "Mixed",
+        temperature: 34,
+        humidity: 66,
+        binLevel: 76,
+        daysSinceLastCollection: 1,
+        collectionFrequency: "Every 2 days",
+        lastCollectionDate: "2026-06-23",
+        lastCollectionTime: "06:45",
+        decayRisk: "High",
+        odorRisk: "High",
+        priority: "High",
+        recommendedAction: "Collect within 6 hours",
+        status: "Scheduled"
+      },
+      {
+        location: "Riyadh Food Street",
+        locationGroup: "Restaurant/Food Court",
+        region: "Middle East",
+        binId: "BIN-003",
+        binNumber: "B-22",
+        wasteType: "Organic",
+        temperature: 38,
+        humidity: 72,
+        binLevel: 88,
+        daysSinceLastCollection: 2,
+        collectionFrequency: "Daily",
+        lastCollectionDate: "2026-06-22",
+        lastCollectionTime: "09:30",
+        decayRisk: "Urgent",
+        odorRisk: "Severe",
+        priority: "Urgent",
+        recommendedAction: "Collect immediately",
+        status: "Pending"
+      },
+      {
+        location: "Lagos Market Area",
+        locationGroup: "Market Area",
+        region: "Africa",
+        binId: "BIN-004",
+        binNumber: "B-07",
+        wasteType: "Organic",
+        temperature: 36,
+        humidity: 82,
+        binLevel: 90,
+        daysSinceLastCollection: 3,
+        collectionFrequency: "Daily",
+        lastCollectionDate: "2026-06-21",
+        lastCollectionTime: "07:20",
+        decayRisk: "Urgent",
+        odorRisk: "Severe",
+        priority: "Urgent",
+        recommendedAction: "Collect immediately",
+        status: "Overdue"
+      },
+      {
+        location: "Abuja Residential District",
+        locationGroup: "Residential Area",
+        region: "Africa",
+        binId: "BIN-005",
+        binNumber: "B-19",
+        wasteType: "Mixed",
+        temperature: 31,
+        humidity: 64,
+        binLevel: 72,
+        daysSinceLastCollection: 2,
+        collectionFrequency: "Every 2 days",
+        lastCollectionDate: "2026-06-22",
+        lastCollectionTime: "11:05",
+        decayRisk: "High",
+        odorRisk: "High",
+        priority: "High",
+        recommendedAction: "Collect today",
+        status: "Pending"
+      },
+      {
+        location: "Cairo Public Park",
+        locationGroup: "Public Park",
+        region: "Africa",
+        binId: "BIN-006",
+        binNumber: "B-33",
+        wasteType: "General/Recyclable",
+        temperature: 29,
+        humidity: 45,
+        binLevel: 58,
+        daysSinceLastCollection: 4,
+        collectionFrequency: "Weekly",
+        lastCollectionDate: "2026-06-20",
+        lastCollectionTime: "14:15",
+        decayRisk: "Medium",
+        odorRisk: "Moderate",
+        priority: "Medium",
+        recommendedAction: "Monitor",
+        status: "Scheduled"
+      },
+      {
+        location: "Nairobi Restaurant Zone",
+        locationGroup: "Restaurant/Food Court",
+        region: "Africa",
+        binId: "BIN-007",
+        binNumber: "B-05",
+        wasteType: "Organic",
+        temperature: 33,
+        humidity: 68,
+        binLevel: 79,
+        daysSinceLastCollection: 1,
+        collectionFrequency: "Daily",
+        lastCollectionDate: "2026-06-23",
+        lastCollectionTime: "10:25",
+        decayRisk: "High",
+        odorRisk: "High",
+        priority: "High",
+        recommendedAction: "Collect within 6 hours",
+        status: "Scheduled"
+      },
+      {
+        location: "Accra Bus Station",
+        locationGroup: "Bus Station",
+        region: "Africa",
+        binId: "BIN-008",
+        binNumber: "B-28",
+        wasteType: "Mixed",
+        temperature: 30,
+        humidity: 74,
+        binLevel: 65,
+        daysSinceLastCollection: 3,
+        collectionFrequency: "Twice weekly",
+        lastCollectionDate: "2026-06-21",
+        lastCollectionTime: "16:40",
+        decayRisk: "Medium",
+        odorRisk: "Moderate",
+        priority: "Medium",
+        recommendedAction: "Collect today",
+        status: "Pending"
+      },
+      {
+        location: "Kuwait Industrial Area",
+        locationGroup: "Industrial Area",
+        region: "Gulf",
+        binId: "BIN-009",
+        binNumber: "B-41",
+        wasteType: "Metal",
+        temperature: 42,
+        humidity: 38,
+        binLevel: 47,
+        daysSinceLastCollection: 6,
+        collectionFrequency: "Weekly",
+        lastCollectionDate: "2026-06-18",
+        lastCollectionTime: "12:00",
+        decayRisk: "Low",
+        odorRisk: "Low",
+        priority: "Low",
+        recommendedAction: "Normal schedule",
+        status: "Normal"
+      },
+      {
+        location: "Muscat School Zone",
+        locationGroup: "School Zone",
+        region: "Gulf",
+        binId: "BIN-010",
+        binNumber: "B-16",
+        wasteType: "Paper",
+        temperature: 27,
+        humidity: 52,
+        binLevel: 54,
+        daysSinceLastCollection: 5,
+        collectionFrequency: "Twice weekly",
+        lastCollectionDate: "2026-06-19",
+        lastCollectionTime: "08:55",
+        decayRisk: "Medium",
+        odorRisk: "Moderate",
+        priority: "Medium",
+        recommendedAction: "Monitor",
+        status: "Scheduled"
+      },
+      {
+        location: "Manama Hospital Area",
+        locationGroup: "Hospital Area",
+        region: "Gulf",
+        binId: "BIN-011",
+        binNumber: "B-02",
+        wasteType: "Organic",
+        temperature: 35,
+        humidity: 71,
+        binLevel: 83,
+        daysSinceLastCollection: 2,
+        collectionFrequency: "Daily",
+        lastCollectionDate: "2026-06-22",
+        lastCollectionTime: "05:50",
+        decayRisk: "Urgent",
+        odorRisk: "Severe",
+        priority: "Urgent",
+        recommendedAction: "Collect immediately",
+        status: "Pending"
+      },
+      {
+        location: "Jeddah Public Market",
+        locationGroup: "Market Area",
+        region: "Middle East",
+        binId: "BIN-012",
+        binNumber: "B-11",
+        wasteType: "Organic",
+        temperature: 37,
+        humidity: 69,
+        binLevel: 82,
+        daysSinceLastCollection: 2,
+        collectionFrequency: "Daily",
+        lastCollectionDate: "2026-06-22",
+        lastCollectionTime: "07:35",
+        decayRisk: "High",
+        odorRisk: "High",
+        priority: "High",
+        recommendedAction: "Collect within 6 hours",
+        status: "Overdue"
+      },
+      {
+        location: "Casablanca Restaurant Area",
+        locationGroup: "Restaurant/Food Court",
+        region: "Africa",
+        binId: "BIN-013",
+        binNumber: "B-18",
+        wasteType: "Organic",
+        temperature: 32,
+        humidity: 73,
+        binLevel: 68,
+        daysSinceLastCollection: 3,
+        collectionFrequency: "Every 2 days",
+        lastCollectionDate: "2026-06-21",
+        lastCollectionTime: "13:10",
+        decayRisk: "Medium",
+        odorRisk: "Moderate",
+        priority: "Medium",
+        recommendedAction: "Collect today",
+        status: "Pending"
+      },
+      {
+        location: "Amman Residential Quarter",
+        locationGroup: "Residential Area",
+        region: "Middle East",
+        binId: "BIN-014",
+        binNumber: "B-31",
+        wasteType: "General/Recyclable",
+        temperature: 24,
+        humidity: 42,
+        binLevel: 36,
+        daysSinceLastCollection: 1,
+        collectionFrequency: "Weekly",
+        lastCollectionDate: "2026-06-24",
+        lastCollectionTime: "06:15",
+        decayRisk: "Low",
+        odorRisk: "Low",
+        priority: "Low",
+        recommendedAction: "Normal schedule",
+        status: "Collected Today"
+      },
+      {
+        location: "Tunis Bus Station",
+        locationGroup: "Bus Station",
+        region: "Africa",
+        binId: "BIN-015",
+        binNumber: "B-29",
+        wasteType: "Plastic",
+        temperature: 28,
+        humidity: 55,
+        binLevel: 61,
+        daysSinceLastCollection: 4,
+        collectionFrequency: "Weekly",
+        lastCollectionDate: "2026-06-20",
+        lastCollectionTime: "15:05",
+        decayRisk: "Medium",
+        odorRisk: "Moderate",
+        priority: "Medium",
+        recommendedAction: "Monitor",
+        status: "Scheduled"
+      },
+      {
+        location: "Dar es Salaam Market",
+        locationGroup: "Market Area",
+        region: "Africa",
+        binId: "BIN-016",
+        binNumber: "B-09",
+        wasteType: "Organic",
+        temperature: 34,
+        humidity: 80,
+        binLevel: 74,
+        daysSinceLastCollection: 2,
+        collectionFrequency: "Daily",
+        lastCollectionDate: "2026-06-22",
+        lastCollectionTime: "09:05",
+        decayRisk: "High",
+        odorRisk: "High",
+        priority: "High",
+        recommendedAction: "Collect today",
+        status: "Pending"
+      },
+      {
+        location: "Sharjah Food Court",
+        locationGroup: "Restaurant/Food Court",
+        region: "Gulf",
+        binId: "BIN-017",
+        binNumber: "B-03",
+        wasteType: "Organic",
+        temperature: 40,
+        humidity: 75,
+        binLevel: 96,
+        daysSinceLastCollection: 2,
+        collectionFrequency: "Daily",
+        lastCollectionDate: "2026-06-22",
+        lastCollectionTime: "08:40",
+        decayRisk: "Urgent",
+        odorRisk: "Severe",
+        priority: "Urgent",
+        recommendedAction: "Collect immediately",
+        status: "Overdue"
+      },
+      {
+        location: "Alexandria School Zone",
+        locationGroup: "School Zone",
+        region: "Africa",
+        binId: "BIN-018",
+        binNumber: "B-17",
+        wasteType: "Mixed",
+        temperature: 29,
+        humidity: 62,
+        binLevel: 57,
+        daysSinceLastCollection: 3,
+        collectionFrequency: "Twice weekly",
+        lastCollectionDate: "2026-06-21",
+        lastCollectionTime: "10:00",
+        decayRisk: "Medium",
+        odorRisk: "Moderate",
+        priority: "Medium",
+        recommendedAction: "Monitor",
+        status: "Normal"
+      }
+    ];
+
+    let bins = rawBins.map((bin, index) => normalizeBin(bin, index + 1));
+    let filteredBins = [...bins];
+    let sortConfig = { key: "priority", direction: "desc" };
+    let selectedModalBinId = null;
+    const charts = {};
+
+    const elements = {
+      summaryCards: document.getElementById("summaryCards"),
+      tableBody: document.getElementById("decisionTableBody"),
+      tableCount: document.getElementById("tableCount"),
+      locationCards: document.getElementById("locationCards"),
+      filterLocation: document.getElementById("filterLocation"),
+      filterWasteType: document.getElementById("filterWasteType"),
+      filterPriority: document.getElementById("filterPriority"),
+      filterStatus: document.getElementById("filterStatus"),
+      globalSearch: document.getElementById("globalSearch"),
+      tableSearch: document.getElementById("tableSearch"),
+      tempMin: document.getElementById("tempMin"),
+      tempMax: document.getElementById("tempMax"),
+      humidityMin: document.getElementById("humidityMin"),
+      humidityMax: document.getElementById("humidityMax"),
+      levelMin: document.getElementById("levelMin"),
+      levelMax: document.getElementById("levelMax"),
+      dateFrom: document.getElementById("dateFrom"),
+      dateTo: document.getElementById("dateTo"),
+      urgentBellCount: document.getElementById("urgentBellCount"),
+      scheduleTableBody: document.getElementById("scheduleTableBody"),
+      topUrgentList: document.getElementById("topUrgentList"),
+      affectedLocationsList: document.getElementById("affectedLocationsList"),
+      avgRiskList: document.getElementById("avgRiskList"),
+      highestWasteRisk: document.getElementById("highestWasteRisk"),
+      collectionOrderList: document.getElementById("collectionOrderList")
+    };
+
+    // Priority logic mirrors the project rules supplied for the prototype.
+    function classifyPriority(bin) {
+      const waste = bin.wasteType.toLowerCase();
+      const isOrganic = waste === "organic";
+      const isMixed = waste === "mixed";
+      const nonOrganicOrModerate = !isOrganic || bin.temperature >= 28 || bin.humidity >= 50;
+
+      if (isOrganic && bin.temperature >= 35 && bin.humidity >= 70 && bin.binLevel >= 80) {
+        return "Urgent";
+      }
+
+      if ((isOrganic || isMixed) && bin.temperature >= 30 && bin.humidity >= 60 && bin.binLevel >= 70) {
+        return "High";
+      }
+
+      if (bin.binLevel >= 50 && (isMixed || nonOrganicOrModerate)) {
+        return "Medium";
+      }
+
+      return "Low";
+    }
+
+    // Risk score is explanatory: it supports the UI narrative around model output.
+    function calculateRiskScore(bin) {
+      const wasteWeights = {
+        Organic: 30,
+        Mixed: 22,
+        "General/Recyclable": 14,
+        Plastic: 10,
+        Paper: 10,
+        Metal: 8
+      };
+      const temperatureRisk = bin.temperature >= 35 ? 25 : bin.temperature >= 30 ? 18 : bin.temperature >= 25 ? 10 : 5;
+      const humidityRisk = bin.humidity >= 70 ? 20 : bin.humidity >= 60 ? 15 : bin.humidity >= 50 ? 10 : 5;
+      const binLevelRisk = Math.round((bin.binLevel / 100) * 15);
+      const wasteAgeRisk = Math.min(10, Math.round((bin.daysSinceLastCollection / 5) * 10));
+      return Math.min(100, wasteWeights[bin.wasteType] + temperatureRisk + humidityRisk + binLevelRisk + wasteAgeRisk);
+    }
+
+    function riskLabel(score) {
+      if (score >= 80) return "Urgent";
+      if (score >= 60) return "High";
+      if (score >= 40) return "Medium";
+      return "Low";
+    }
+
+    function odorLabel(score) {
+      if (score >= 80) return "Severe";
+      if (score >= 60) return "High";
+      if (score >= 40) return "Moderate";
+      return "Low";
+    }
+
+    function recommendedAction(priority, score) {
+      if (priority === "Urgent") return "Collect immediately";
+      if (priority === "High" && score >= 72) return "Collect within 6 hours";
+      if (priority === "High") return "Collect today";
+      if (priority === "Medium" && score >= 55) return "Collect today";
+      if (priority === "Medium") return "Monitor";
+      return "Normal schedule";
+    }
+
+    function normalizeBin(bin, serial) {
+      const priority = classifyPriority(bin);
+      const riskScore = calculateRiskScore(bin);
+      return {
+        ...bin,
+        serial,
+        priority,
+        riskScore,
+        decayRisk: riskLabel(riskScore),
+        odorRisk: odorLabel(riskScore),
+        recommendedAction: recommendedAction(priority, riskScore)
+      };
+    }
+
+    function escapeHtml(value) {
+      return String(value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    function average(values) {
+      if (!values.length) return 0;
+      return values.reduce((sum, value) => sum + value, 0) / values.length;
+    }
+
+    function countBy(rows, key) {
+      return rows.reduce((acc, row) => {
+        acc[row[key]] = (acc[row[key]] || 0) + 1;
+        return acc;
+      }, {});
+    }
+
+    function uniqueValues(rows, key) {
+      return [...new Set(rows.map((row) => row[key]))].sort((a, b) => a.localeCompare(b));
+    }
+
+    function priorityBadge(priority) {
+      return `<span class="badge badge-priority badge-priority-${priority.toLowerCase()}">${priority}</span>`;
+    }
+
+    function statusBadge(status) {
+      const className = status.toLowerCase().replaceAll(" ", "-");
+      return `<span class="status-badge status-${className}">${escapeHtml(status)}</span>`;
+    }
+
+    function expectedFrequencyDays(frequency) {
+      return {
+        Daily: 1,
+        "Every 2 days": 2,
+        "Twice weekly": 3.5,
+        Weekly: 7
+      }[frequency] || 7;
+    }
+
+    function isOverdue(bin) {
+      return bin.status === "Overdue" || bin.daysSinceLastCollection > expectedFrequencyDays(bin.collectionFrequency);
+    }
+
+    function priorityWindow(bin) {
+      if (bin.priority === "Urgent") return "Now";
+      if (bin.priority === "High") return "Within 6 hours";
+      if (bin.priority === "Medium") return "Today";
+      return "Normal route";
+    }
+
+    function getSearchText(bin) {
+      return [
+        bin.location,
+        bin.locationGroup,
+        bin.region,
+        bin.binId,
+        bin.binNumber,
+        bin.wasteType,
+        bin.decayRisk,
+        bin.odorRisk,
+        bin.priority,
+        bin.recommendedAction,
+        bin.status
+      ].join(" ").toLowerCase();
+    }
+
+    function withinNumberRange(value, min, max) {
+      const minValue = min === "" ? -Infinity : Number(min);
+      const maxValue = max === "" ? Infinity : Number(max);
+      return value >= minValue && value <= maxValue;
+    }
+
+    function withinDateRange(value, from, to) {
+      if (from && value < from) return false;
+      if (to && value > to) return false;
+      return true;
+    }
+
+    function populateFilters() {
+      uniqueValues(bins, "location").forEach((location) => {
+        elements.filterLocation.insertAdjacentHTML("beforeend", `<option>${escapeHtml(location)}</option>`);
+      });
+      uniqueValues(bins, "wasteType").forEach((wasteType) => {
+        elements.filterWasteType.insertAdjacentHTML("beforeend", `<option>${escapeHtml(wasteType)}</option>`);
+      });
+      uniqueValues(bins, "status").forEach((status) => {
+        elements.filterStatus.insertAdjacentHTML("beforeend", `<option>${escapeHtml(status)}</option>`);
+      });
+    }
+
+    function applyFilters() {
+      const searchTerms = `${elements.globalSearch.value} ${elements.tableSearch.value}`.trim().toLowerCase().split(/\s+/).filter(Boolean);
+
+      filteredBins = bins.filter((bin) => {
+        const matchesSearch = searchTerms.every((term) => getSearchText(bin).includes(term));
+        const matchesLocation = !elements.filterLocation.value || bin.location === elements.filterLocation.value;
+        const matchesWaste = !elements.filterWasteType.value || bin.wasteType === elements.filterWasteType.value;
+        const matchesPriority = !elements.filterPriority.value || bin.priority === elements.filterPriority.value;
+        const matchesStatus = !elements.filterStatus.value || bin.status === elements.filterStatus.value;
+        const matchesTemp = withinNumberRange(bin.temperature, elements.tempMin.value, elements.tempMax.value);
+        const matchesHumidity = withinNumberRange(bin.humidity, elements.humidityMin.value, elements.humidityMax.value);
+        const matchesLevel = withinNumberRange(bin.binLevel, elements.levelMin.value, elements.levelMax.value);
+        const matchesDate = withinDateRange(bin.lastCollectionDate, elements.dateFrom.value, elements.dateTo.value);
+
+        return matchesSearch && matchesLocation && matchesWaste && matchesPriority && matchesStatus && matchesTemp && matchesHumidity && matchesLevel && matchesDate;
+      });
+
+      sortRows();
+      renderAll();
+    }
+
+    function sortRows() {
+      const { key, direction } = sortConfig;
+      const directionValue = direction === "asc" ? 1 : -1;
+
+      filteredBins.sort((a, b) => {
+        let valueA = a[key];
+        let valueB = b[key];
+
+        if (key === "priority") {
+          valueA = priorityRank[a.priority];
+          valueB = priorityRank[b.priority];
+        }
+
+        if (key === "lastCollectionDate") {
+          valueA = new Date(`${a.lastCollectionDate}T${a.lastCollectionTime}`).getTime();
+          valueB = new Date(`${b.lastCollectionDate}T${b.lastCollectionTime}`).getTime();
+        }
+
+        if (typeof valueA === "number" && typeof valueB === "number") {
+          return (valueA - valueB) * directionValue;
+        }
+
+        return String(valueA).localeCompare(String(valueB), undefined, { numeric: true }) * directionValue;
+      });
+    }
+
+    function renderSummaryCards(rows) {
+      const avgTemp = average(rows.map((bin) => bin.temperature));
+      const avgHumidity = average(rows.map((bin) => bin.humidity));
+      const avgLevel = average(rows.map((bin) => bin.binLevel));
+      const collectedToday = rows.filter((bin) => bin.status === "Collected Today").length;
+      const overdue = rows.filter(isOverdue).length;
+
+      const cards = [
+        { label: "Total Locations", value: uniqueValues(rows, "location").length, icon: "bi-geo-alt", color: "icon-teal", status: "Distinct locations in view" },
+        { label: "Total Bins", value: rows.length, icon: "bi-trash3", color: "icon-blue", status: "Active decision records" },
+        { label: "Organic Waste Bins", value: rows.filter((bin) => bin.wasteType === "Organic").length, icon: "bi-flower1", color: "icon-green", status: "Organic waste focus" },
+        { label: "Urgent Priority Bins", value: rows.filter((bin) => bin.priority === "Urgent").length, icon: "bi-exclamation-octagon", color: "icon-red", status: "Collect immediately" },
+        { label: "High Priority Bins", value: rows.filter((bin) => bin.priority === "High").length, icon: "bi-exclamation-triangle", color: "icon-orange", status: "Collect today or within 6 hours" },
+        { label: "Average Temperature", value: `${avgTemp.toFixed(1)} \u00b0C`, icon: "bi-thermometer-high", color: "icon-red", status: "Environmental heat signal" },
+        { label: "Average Humidity", value: `${avgHumidity.toFixed(1)}%`, icon: "bi-moisture", color: "icon-blue", status: "Odor and decay driver" },
+        { label: "Average Bin Level", value: `${avgLevel.toFixed(1)}%`, icon: "bi-speedometer", color: "icon-yellow", status: "Mean fill level" },
+        { label: "Bins Collected Today", value: collectedToday, icon: "bi-check2-circle", color: "icon-green", status: "Marked as completed today" },
+        { label: "Bins Overdue for Collection", value: overdue, icon: "bi-clock-history", color: "icon-orange", status: "Beyond scheduled frequency" }
+      ];
+
+      elements.summaryCards.innerHTML = cards.map((card) => `
+        <div class="col-sm-6 col-xl-3 col-xxl-2">
+          <div class="summary-card">
+            <span class="summary-icon ${card.color}"><i class="bi ${card.icon}"></i></span>
+            <p class="summary-value">${escapeHtml(card.value)}</p>
+            <p class="summary-label">${escapeHtml(card.label)}</p>
+            <p class="summary-status">${escapeHtml(card.status)}</p>
+          </div>
+        </div>
+      `).join("");
+
+      elements.urgentBellCount.textContent = rows.filter((bin) => bin.priority === "Urgent").length;
+    }
+
+    function renderTable(rows) {
+      elements.tableCount.textContent = `Showing ${rows.length} of ${bins.length} records`;
+      if (!rows.length) {
+        elements.tableBody.innerHTML = `<tr><td colspan="19" class="text-center py-4 text-muted">No records match the selected filters.</td></tr>`;
+        return;
+      }
+
+      elements.tableBody.innerHTML = rows.map((bin, index) => `
+        <tr>
+          <td>${index + 1}</td>
+          <td class="fw-semibold">${escapeHtml(bin.location)}</td>
+          <td>${escapeHtml(bin.region)}</td>
+          <td class="fw-semibold">${escapeHtml(bin.binId)}</td>
+          <td>${escapeHtml(bin.binNumber)}</td>
+          <td>${escapeHtml(bin.wasteType)}</td>
+          <td>${bin.temperature}</td>
+          <td>${bin.humidity}</td>
+          <td>${bin.binLevel}</td>
+          <td>${bin.daysSinceLastCollection}</td>
+          <td>${escapeHtml(bin.collectionFrequency)}</td>
+          <td>${escapeHtml(bin.lastCollectionDate)}</td>
+          <td>${escapeHtml(bin.lastCollectionTime)}</td>
+          <td>${priorityBadge(bin.decayRisk)}</td>
+          <td>${escapeHtml(bin.odorRisk)}</td>
+          <td>${priorityBadge(bin.priority)}</td>
+          <td>${escapeHtml(bin.recommendedAction)}</td>
+          <td>${statusBadge(bin.status)}</td>
+          <td>
+            <div class="d-flex gap-1">
+              <button class="btn btn-sm btn-outline-primary action-btn" type="button" title="View Details" data-action="view" data-id="${bin.binId}">
+                <i class="bi bi-eye"></i>
+              </button>
+              <button class="btn btn-sm btn-outline-success action-btn" type="button" title="Mark Scheduled" data-action="schedule" data-id="${bin.binId}">
+                <i class="bi bi-calendar-check"></i>
+              </button>
+              <button class="btn btn-sm btn-outline-secondary action-btn" type="button" title="Export Bin" data-action="export-one" data-id="${bin.binId}">
+                <i class="bi bi-download"></i>
+              </button>
+            </div>
+          </td>
+        </tr>
+      `).join("");
+    }
+
+    function groupByLocationGroup(rows) {
+      return rows.reduce((acc, bin) => {
+        if (!acc[bin.locationGroup]) acc[bin.locationGroup] = [];
+        acc[bin.locationGroup].push(bin);
+        return acc;
+      }, {});
+    }
+
+    function renderLocationCards(rows) {
+      const groups = groupByLocationGroup(rows);
+      const cards = Object.entries(groups).sort(([a], [b]) => a.localeCompare(b)).map(([group, groupBins]) => {
+        const highestPriority = [...groupBins].sort((a, b) => priorityRank[b.priority] - priorityRank[a.priority])[0].priority;
+        const maxFill = Math.max(...groupBins.map((bin) => bin.binLevel));
+        const latestCollection = [...groupBins].sort((a, b) => new Date(`${b.lastCollectionDate}T${b.lastCollectionTime}`) - new Date(`${a.lastCollectionDate}T${a.lastCollectionTime}`))[0];
+        const suggestedWindow = priorityWindow([...groupBins].sort((a, b) => priorityRank[b.priority] - priorityRank[a.priority] || b.riskScore - a.riskScore)[0]);
+        const locations = uniqueValues(groupBins, "location").join(", ");
+
+        return `
+          <div class="col-md-6 col-xl-3">
+            <div class="app-card location-card p-4">
+              <div class="d-flex justify-content-between align-items-start gap-3 mb-3">
+                <div>
+                  <h3 class="h6 fw-bold mb-1">${escapeHtml(group)}</h3>
+                  <p class="location-meta mb-0">${escapeHtml(locations)}</p>
+                </div>
+                ${priorityBadge(highestPriority)}
+              </div>
+              <div class="d-grid gap-2">
+                <div class="d-flex justify-content-between"><span class="text-muted">Number of bins</span><strong>${groupBins.length}</strong></div>
+                <div class="d-flex justify-content-between"><span class="text-muted">Avg temperature</span><strong>${average(groupBins.map((bin) => bin.temperature)).toFixed(1)} \u00b0C</strong></div>
+                <div class="d-flex justify-content-between"><span class="text-muted">Avg humidity</span><strong>${average(groupBins.map((bin) => bin.humidity)).toFixed(1)}%</strong></div>
+                <div class="d-flex justify-content-between"><span class="text-muted">Highest fill level</span><strong>${maxFill}%</strong></div>
+                <div class="d-flex justify-content-between"><span class="text-muted">Last collection</span><strong>${latestCollection.lastCollectionDate} ${latestCollection.lastCollectionTime}</strong></div>
+                <div class="d-flex justify-content-between"><span class="text-muted">Next recommended</span><strong>${suggestedWindow}</strong></div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      elements.locationCards.innerHTML = cards || `<div class="col-12"><div class="app-card p-4 text-muted">No location groups match the selected filters.</div></div>`;
+    }
+
+    function renderSchedule(rows) {
+      const ordered = [...rows]
+        .sort((a, b) => priorityRank[b.priority] - priorityRank[a.priority] || b.riskScore - a.riskScore)
+        .slice(0, 10);
+
+      elements.scheduleTableBody.innerHTML = ordered.map((bin, index) => `
+        <tr>
+          <td><span class="rank-dot">${index + 1}</span></td>
+          <td>${escapeHtml(bin.location)}</td>
+          <td class="fw-semibold">${escapeHtml(bin.binId)}</td>
+          <td>${priorityBadge(bin.priority)}</td>
+          <td>${bin.riskScore}</td>
+          <td>${escapeHtml(bin.recommendedAction)}</td>
+          <td>${escapeHtml(priorityWindow(bin))}</td>
+        </tr>
+      `).join("") || `<tr><td colspan="7" class="text-center py-4 text-muted">No schedule records available.</td></tr>`;
+    }
+
+    function renderReports(rows) {
+      const ordered = [...rows].sort((a, b) => priorityRank[b.priority] - priorityRank[a.priority] || b.riskScore - a.riskScore);
+      const topUrgent = ordered.filter((bin) => bin.priority === "Urgent").slice(0, 5);
+      const affected = Object.entries(groupByLocationGroup(rows))
+        .map(([group, groupBins]) => ({
+          group,
+          affectedCount: groupBins.filter((bin) => ["Urgent", "High"].includes(bin.priority)).length,
+          maxPriority: [...groupBins].sort((a, b) => priorityRank[b.priority] - priorityRank[a.priority])[0].priority
+        }))
+        .sort((a, b) => b.affectedCount - a.affectedCount || priorityRank[b.maxPriority] - priorityRank[a.maxPriority])
+        .slice(0, 5);
+      const avgRisk = Object.entries(groupByLocationGroup(rows))
+        .map(([group, groupBins]) => ({ group, risk: average(groupBins.map((bin) => bin.riskScore)) }))
+        .sort((a, b) => b.risk - a.risk)
+        .slice(0, 5);
+      const wasteRisk = Object.entries(rows.reduce((acc, bin) => {
+        if (!acc[bin.wasteType]) acc[bin.wasteType] = [];
+        acc[bin.wasteType].push(bin.riskScore);
+        return acc;
+      }, {})).map(([wasteType, scores]) => ({ wasteType, risk: average(scores) })).sort((a, b) => b.risk - a.risk)[0];
+
+      elements.topUrgentList.innerHTML = topUrgent.map((bin, index) => reportItem(index + 1, `${bin.location} - ${bin.binId}`, `${bin.riskScore} risk`)).join("") || emptyReportItem("No urgent bins in this view");
+      elements.affectedLocationsList.innerHTML = affected.map((item, index) => reportItem(index + 1, item.group, `${item.affectedCount} high-risk bins`)).join("") || emptyReportItem("No affected locations");
+      elements.avgRiskList.innerHTML = avgRisk.map((item, index) => reportItem(index + 1, item.group, `${item.risk.toFixed(1)} avg risk`)).join("") || emptyReportItem("No risk records");
+
+      if (wasteRisk) {
+        elements.highestWasteRisk.innerHTML = `
+          <div class="d-flex align-items-center justify-content-between gap-3 p-3 rounded border">
+            <div>
+              <p class="h5 fw-bold mb-1">${escapeHtml(wasteRisk.wasteType)}</p>
+              <p class="text-muted mb-0">Highest average risk among visible waste categories.</p>
+            </div>
+            <span class="badge badge-priority badge-priority-${riskLabel(wasteRisk.risk).toLowerCase()}">${wasteRisk.risk.toFixed(1)}</span>
+          </div>
+        `;
+      } else {
+        elements.highestWasteRisk.innerHTML = `<p class="text-muted mb-0">No waste risk records available.</p>`;
+      }
+
+      elements.collectionOrderList.innerHTML = ordered.slice(0, 5).map((bin) => `
+        <li class="mb-2">${escapeHtml(bin.location)} - ${escapeHtml(bin.binId)} - ${priorityBadge(bin.priority)}</li>
+      `).join("") || `<li class="text-muted">No recommended collection order available.</li>`;
+    }
+
+    function reportItem(rank, label, value) {
+      return `
+        <li>
+          <span class="d-flex align-items-center gap-2"><span class="rank-dot">${rank}</span><span>${escapeHtml(label)}</span></span>
+          <strong>${escapeHtml(value)}</strong>
+        </li>
+      `;
+    }
+
+    function emptyReportItem(message) {
+      return `<li><span class="text-muted">${escapeHtml(message)}</span><span></span></li>`;
+    }
+
+    function chartDataByPriority(rows) {
+      const counts = countBy(rows, "priority");
+      return priorityOrder.map((priority) => counts[priority] || 0);
+    }
+
+    function destroyChart(key) {
+      if (charts[key]) {
+        charts[key].destroy();
+      }
+    }
+
+    function renderCharts(rows) {
+      const fontColor = "#475467";
+      const gridColor = "rgba(102, 112, 133, 0.16)";
+      Object.keys(charts).forEach(destroyChart);
+
+      charts.priority = new Chart(document.getElementById("priorityChart"), {
+        type: "doughnut",
+        data: {
+          labels: priorityOrder,
+          datasets: [{
+            data: chartDataByPriority(rows),
+            backgroundColor: priorityOrder.map((priority) => priorityColors[priority]),
+            borderWidth: 3,
+            borderColor: "#fff"
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: "bottom", labels: { color: fontColor } } }
+        }
+      });
+
+      const wasteTypes = uniqueValues(rows, "wasteType");
+      const wasteCounts = countBy(rows, "wasteType");
+      charts.waste = new Chart(document.getElementById("wasteTypeChart"), {
+        type: "bar",
+        data: {
+          labels: wasteTypes,
+          datasets: [{
+            label: "Bins",
+            data: wasteTypes.map((type) => wasteCounts[type] || 0),
+            backgroundColor: ["#0f766e", "#2563eb", "#7c3aed", "#f59e0b", "#64748b", "#14b8a6"]
+          }]
+        },
+        options: defaultBarOptions(fontColor, gridColor)
+      });
+
+      charts.temperature = new Chart(document.getElementById("temperaturePriorityChart"), {
+        type: "scatter",
+        data: {
+          datasets: [{
+            label: "Bins",
+            data: rows.map((bin) => ({ x: bin.temperature, y: priorityRank[bin.priority], bin })),
+            pointBackgroundColor: rows.map((bin) => priorityColors[bin.priority]),
+            pointBorderColor: "#fff",
+            pointRadius: 6,
+            pointHoverRadius: 8
+          }]
+        },
+        options: scatterOptions(fontColor, gridColor, "Temperature (\u00b0C)", "Priority", (value) => Object.keys(priorityRank).find((key) => priorityRank[key] === value) || "")
+      });
+
+      charts.humidity = new Chart(document.getElementById("humidityRiskChart"), {
+        type: "scatter",
+        data: {
+          datasets: [{
+            label: "Risk score",
+            data: rows.map((bin) => ({ x: bin.humidity, y: bin.riskScore, bin })),
+            pointBackgroundColor: rows.map((bin) => priorityColors[bin.priority]),
+            pointBorderColor: "#fff",
+            pointRadius: 6,
+            pointHoverRadius: 8
+          }]
+        },
+        options: scatterOptions(fontColor, gridColor, "Humidity (%)", "Risk score")
+      });
+
+      const topFill = [...rows].sort((a, b) => b.binLevel - a.binLevel).slice(0, 10).reverse();
+      charts.fill = new Chart(document.getElementById("fillLevelChart"), {
+        type: "bar",
+        data: {
+          labels: topFill.map((bin) => bin.binId),
+          datasets: [{
+            label: "Bin level (%)",
+            data: topFill.map((bin) => bin.binLevel),
+            backgroundColor: topFill.map((bin) => priorityColors[bin.priority])
+          }]
+        },
+        options: {
+          ...defaultBarOptions(fontColor, gridColor),
+          indexAxis: "y",
+          scales: {
+            x: { beginAtZero: true, max: 100, grid: { color: gridColor }, ticks: { color: fontColor } },
+            y: { grid: { display: false }, ticks: { color: fontColor } }
+          }
+        }
+      });
+
+      const frequencies = ["Daily", "Every 2 days", "Twice weekly", "Weekly"];
+      const frequencyCounts = countBy(rows, "collectionFrequency");
+      charts.frequency = new Chart(document.getElementById("frequencyChart"), {
+        type: "bar",
+        data: {
+          labels: frequencies,
+          datasets: [{
+            label: "Bins",
+            data: frequencies.map((frequency) => frequencyCounts[frequency] || 0),
+            backgroundColor: ["#0f766e", "#2563eb", "#f59e0b", "#64748b"]
+          }]
+        },
+        options: defaultBarOptions(fontColor, gridColor)
+      });
+    }
+
+    function defaultBarOptions(fontColor, gridColor) {
+      return {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: { mode: "index", intersect: false }
+        },
+        scales: {
+          x: { grid: { display: false }, ticks: { color: fontColor } },
+          y: { beginAtZero: true, grid: { color: gridColor }, ticks: { color: fontColor, precision: 0 } }
+        }
+      };
+    }
+
+    function scatterOptions(fontColor, gridColor, xLabel, yLabel, yCallback) {
+      return {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: (context) => {
+                const bin = context.raw.bin;
+                return `${bin.binId}: ${bin.location}, ${bin.priority}, risk ${bin.riskScore}`;
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            title: { display: true, text: xLabel, color: fontColor },
+            grid: { color: gridColor },
+            ticks: { color: fontColor }
+          },
+          y: {
+            title: { display: true, text: yLabel, color: fontColor },
+            min: yCallback ? 0.5 : 0,
+            max: yCallback ? 4.5 : 100,
+            grid: { color: gridColor },
+            ticks: {
+              color: fontColor,
+              stepSize: yCallback ? 1 : undefined,
+              callback: yCallback || undefined
+            }
+          }
+        }
+      };
+    }
+
+    function showBinDetails(binId) {
+      const bin = bins.find((item) => item.binId === binId);
+      if (!bin) return;
+
+      selectedModalBinId = binId;
+      document.getElementById("binDetailsModalLabel").textContent = `${bin.binId} - ${bin.location}`;
+      document.getElementById("modalSubtitle").textContent = `${bin.wasteType} waste, ${bin.region}`;
+
+      const metrics = [
+        { label: "Waste type", value: bin.wasteType, icon: "bi-recycle" },
+        { label: "Temperature", value: `${bin.temperature} \u00b0C`, icon: "bi-thermometer-high" },
+        { label: "Humidity", value: `${bin.humidity}%`, icon: "bi-moisture" },
+        { label: "Bin level", value: `${bin.binLevel}%`, icon: "bi-speedometer" },
+        { label: "Last collection", value: `${bin.lastCollectionDate} ${bin.lastCollectionTime}`, icon: "bi-clock-history" },
+        { label: "Frequency", value: bin.collectionFrequency, icon: "bi-calendar-week" },
+        { label: "Risk score", value: `${bin.riskScore}/100`, icon: "bi-activity" },
+        { label: "Priority", value: bin.priority, icon: "bi-exclamation-triangle" },
+        { label: "Recommended action", value: bin.recommendedAction, icon: "bi-check2-square" }
+      ];
+
+      document.getElementById("modalMetrics").innerHTML = metrics.map((metric) => `
+        <div class="col-sm-6 col-lg-4">
+          <div class="metric-tile h-100">
+            <p class="metric-label"><i class="bi ${metric.icon} me-1"></i>${escapeHtml(metric.label)}</p>
+            <p class="metric-value fs-6">${escapeHtml(metric.value)}</p>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("modalExplanation").textContent =
+        `This bin is classified as ${bin.priority.toLowerCase()} because it contains ${bin.wasteType.toLowerCase()} waste, has a bin level of ${bin.binLevel}%, temperature of ${bin.temperature} \u00b0C, humidity of ${bin.humidity}%, and has not been collected for ${bin.daysSinceLastCollection} day${bin.daysSinceLastCollection === 1 ? "" : "s"}.`;
+
+      new bootstrap.Modal(document.getElementById("binDetailsModal")).show();
+    }
+
+    function markScheduled(binId) {
+      bins = bins.map((bin) => bin.binId === binId ? { ...bin, status: "Scheduled" } : bin);
+      applyFilters();
+    }
+
+    function exportRows(rows, filename) {
+      const headers = [
+        "S/N",
+        "Location",
+        "Area/Region",
+        "Bin ID",
+        "Bin Number",
+        "Waste Type",
+        "Temperature (\u00b0C)",
+        "Humidity (%)",
+        "Bin Level (%)",
+        "Waste Age / Days Since Last Collection",
+        "Collection Frequency",
+        "Last Collection Date",
+        "Last Collection Time",
+        "Predicted Decay Risk",
+        "Odor Risk",
+        "Priority Level",
+        "Recommended Action",
+        "Status",
+        "Risk Score"
+      ];
+      const csvRows = rows.map((bin, index) => [
+        index + 1,
+        bin.location,
+        bin.region,
+        bin.binId,
+        bin.binNumber,
+        bin.wasteType,
+        bin.temperature,
+        bin.humidity,
+        bin.binLevel,
+        bin.daysSinceLastCollection,
+        bin.collectionFrequency,
+        bin.lastCollectionDate,
+        bin.lastCollectionTime,
+        bin.decayRisk,
+        bin.odorRisk,
+        bin.priority,
+        bin.recommendedAction,
+        bin.status,
+        bin.riskScore
+      ]);
+      const csv = [headers, ...csvRows].map((row) => row.map((value) => `"${String(value).replaceAll('"', '""')}"`).join(",")).join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = filename;
+      link.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function resetFilters() {
+      [
+        elements.globalSearch,
+        elements.tableSearch,
+        elements.filterLocation,
+        elements.filterWasteType,
+        elements.filterPriority,
+        elements.filterStatus,
+        elements.tempMin,
+        elements.tempMax,
+        elements.humidityMin,
+        elements.humidityMax,
+        elements.levelMin,
+        elements.levelMax,
+        elements.dateFrom,
+        elements.dateTo
+      ].forEach((element) => {
+        element.value = "";
+      });
+      applyFilters();
+    }
+
+    function renderAll() {
+      renderSummaryCards(filteredBins);
+      renderTable(filteredBins);
+      renderLocationCards(filteredBins);
+      renderSchedule(filteredBins);
+      renderReports(filteredBins);
+      renderCharts(filteredBins);
+    }
+
+    function updateClock() {
+      const now = new Date();
+      document.getElementById("currentDateTime").innerHTML = `<i class="bi bi-clock me-2"></i>${now.toLocaleString(undefined, {
+        weekday: "short",
+        year: "numeric",
+        month: "short",
+        day: "numeric",
+        hour: "2-digit",
+        minute: "2-digit"
+      })}`;
+    }
+
+    function bindEvents() {
+      [
+        elements.globalSearch,
+        elements.tableSearch,
+        elements.filterLocation,
+        elements.filterWasteType,
+        elements.filterPriority,
+        elements.filterStatus,
+        elements.tempMin,
+        elements.tempMax,
+        elements.humidityMin,
+        elements.humidityMax,
+        elements.levelMin,
+        elements.levelMax,
+        elements.dateFrom,
+        elements.dateTo
+      ].forEach((element) => element.addEventListener("input", applyFilters));
+
+      document.querySelectorAll("#decisionTable thead th[data-sort]").forEach((header) => {
+        header.addEventListener("click", () => {
+          const key = header.dataset.sort;
+          sortConfig = {
+            key,
+            direction: sortConfig.key === key && sortConfig.direction === "asc" ? "desc" : "asc"
+          };
+          applyFilters();
+        });
+      });
+
+      elements.tableBody.addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-action]");
+        if (!button) return;
+        const binId = button.dataset.id;
+        if (button.dataset.action === "view") showBinDetails(binId);
+        if (button.dataset.action === "schedule") markScheduled(binId);
+        if (button.dataset.action === "export-one") exportRows(bins.filter((bin) => bin.binId === binId), `${binId}-collection-decision.csv`);
+      });
+
+      document.getElementById("modalScheduleBtn").addEventListener("click", () => {
+        if (selectedModalBinId) {
+          markScheduled(selectedModalBinId);
+          bootstrap.Modal.getInstance(document.getElementById("binDetailsModal"))?.hide();
+        }
+      });
+
+      document.getElementById("exportTableBtn").addEventListener("click", () => exportRows(filteredBins, "organic-waste-priority-table.csv"));
+      document.getElementById("exportVisibleBtn").addEventListener("click", () => exportRows(filteredBins, "visible-organic-waste-records.csv"));
+      document.getElementById("resetFiltersBtn").addEventListener("click", resetFilters);
+      document.getElementById("resetFiltersTopBtn").addEventListener("click", resetFilters);
+
+      const sidebar = document.getElementById("sidebar");
+      const backdrop = document.getElementById("sidebarBackdrop");
+      const closeSidebar = () => {
+        sidebar.classList.remove("show");
+        backdrop.classList.remove("show");
+      };
+
+      document.getElementById("menuToggle").addEventListener("click", () => {
+        sidebar.classList.add("show");
+        backdrop.classList.add("show");
+      });
+
+      backdrop.addEventListener("click", closeSidebar);
+
+      document.querySelectorAll(".sidebar-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.querySelectorAll(".sidebar-link").forEach((item) => item.classList.remove("active"));
+          link.classList.add("active");
+          if (window.innerWidth < 992) closeSidebar();
+        });
+      });
+    }
+
+    populateFilters();
+    bindEvents();
+    applyFilters();
+    updateClock();
+    setInterval(updateClock, 30000);
+  </script>
+</body>
+</html>
