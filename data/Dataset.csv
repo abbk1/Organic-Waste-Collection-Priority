@@ -1,0 +1,3838 @@
+﻿waste_type,bin_capacity,fill_level,waste_age_days,weather,temperature,humidity
+Mixed,150,59,7,Partly cloudy,24,25
+Mixed,80,14,5,Partly cloudy,33,17
+Glass,150,28,6,Partly cloudy,30.4,44
+Paper,50,74,2,Partly Cloudy,29.2,67
+Plastic,70,38,1,Sunny,39,7
+Glass,70,57,7,Partly cloudy,26,17
+Organic,80,77,6,Partly cloudy,35,16
+Paper,50,6,3,Sunny,29,51
+Metal,80,62,5,Partly Cloudy,35.2,43
+Mixed,150,23,5,Sunny,41,7
+Paper,70,46,5,Partly cloudy,24,24
+Plastic,80,34,2,Clear,33,14
+Paper,80,5,6,Clear,34.8,21
+Organic,80,59,1,Sunny,30.2,56
+Metal,80,29,1,Clear,34,12
+Plastic,70,33,1,Partly cloudy,23,20
+Organic,80,47,2,Partly cloudy,35,17
+Metal,50,67,2,Sunny,36.1,12
+Organic,50,39,1,Partly cloudy,33,63
+Organic,150,3,6,Sunny,35,9
+Plastic,150,67,4,Partly cloudy,24,19
+Mixed,70,67,3,Sunny,38,16
+Plastic,150,25,5,Sunny,39.2,12
+Organic,50,34,7,Sunny,39.4,20
+Mixed,80,32,1,Sunny,36,8
+Metal,150,50,2,Partly cloudy,25,22
+Paper,70,42,1,Partly cloudy,39,15
+Organic,70,56,2,Sunny,37.6,17
+Glass,50,18,4,Partly cloudy,34,53
+Mixed,50,77,6,Sunny,39,7
+Paper,80,68,5,Partly cloudy,20,56
+Mixed,80,15,4,Sunny,35.1,19
+Paper,150,34,1,Sunny,35.9,19
+Metal,80,51,6,Partly cloudy,35,60
+Organic,80,7,5,Partly cloudy,41,7
+Metal,70,73,7,Patchy light rain with thunder,19,56
+Organic,150,24,6,Sunny,38,19
+Plastic,80,21,4,Sunny,39,16
+Metal,80,80,1,Partly Cloudy,36.2,37
+Metal,50,46,7,Partly cloudy,41,6
+Metal,70,3,7,Partly cloudy,25,32
+Paper,150,12,7,Partly cloudy,39,13
+Metal,150,5,4,Mist,43.1,9
+Mixed,50,56,1,Partly cloudy,32,63
+Paper,150,15,4,Sunny,41,6
+Plastic,80,2,1,Partly cloudy,27,25
+Organic,50,14,2,Partly cloudy,39,13
+Organic,80,14,3,Sunny,38.1,16
+Organic,150,10,1,Partly Cloudy,34.3,40
+Organic,150,64,2,Sunny,41,7
+Paper,150,43,1,Partly cloudy,29,19
+Glass,150,70,6,Sunny,35,22
+Glass,150,68,6,Sunny,40.2,12
+Mixed,50,60,5,Partly cloudy,32,56
+Glass,80,0,1,Partly cloudy,43,5
+Paper,50,4,4,Moderate or heavy rain with thunder,30,19
+Paper,50,49,1,Sunny,36,18
+Plastic,80,39,4,Sunny,39.2,12
+Mixed,70,40,1,Partly cloudy,33,63
+Metal,80,37,1,Sunny,43,6
+Plastic,50,4,5,Sunny,32,10
+Mixed,150,12,6,Sunny,38,15
+Plastic,80,27,7,Sunny,39.6,12
+Organic,50,30,5,Partly cloudy,34,56
+Glass,70,34,6,Sunny,40,7
+Paper,50,49,2,Sunny,31,16
+Mixed,80,45,1,Sunny,41,13
+Mixed,80,49,3,Sunny,42,9
+Paper,80,46,2,Partly cloudy,34,63
+Paper,70,40,7,Sunny,40,5
+Paper,150,68,7,Partly cloudy,33,8
+Plastic,50,12,6,Clear,42,11
+Metal,50,76,3,Sunny,44.8,7
+Organic,50,75,3,Partly cloudy,32,67
+Metal,150,32,5,Sunny,43,5
+Plastic,80,77,6,Partly cloudy,34,12
+Organic,80,73,5,Sunny,45,10
+Metal,80,51,2,Sunny,45.6,8
+Metal,50,71,3,Partly cloudy,30,62
+Mixed,150,16,3,Sunny,44,5
+Organic,80,60,2,Sunny,35,11
+Glass,80,20,6,Sunny,40,13
+Glass,80,20,2,Sunny,45.7,9
+Paper,80,74,6,Partly cloudy,33,59
+Plastic,70,2,6,Sunny,43,6
+Metal,70,6,7,Sunny,35,11
+Organic,70,75,7,Partly cloudy,39,13
+Organic,150,59,7,Sunny,43.1,12
+Metal,150,16,5,Partly cloudy,32,67
+Paper,50,24,5,Sunny,43,5
+Paper,80,48,1,Sunny,29,19
+Paper,150,7,1,Sunny,40,14
+Organic,80,76,4,Overcast,42,5
+Plastic,80,0,2,Partly cloudy,29,75
+Organic,50,78,4,Sunny,42,6
+Mixed,150,23,6,Sunny,30,17
+Glass,70,13,1,Sunny,42,11
+Plastic,80,49,7,Sunny,41.1,15
+Organic,150,63,7,Sunny,35.1,40
+Organic,150,50,1,Sunny,42,6
+Metal,150,77,6,Partly cloudy,31,18
+Metal,150,11,4,Sunny,44,10
+Plastic,150,8,5,Sunny,43.7,13
+Organic,70,26,4,Partly cloudy,29,70
+Organic,50,17,7,Sunny,43,5
+Paper,50,62,3,Partly cloudy,31,15
+Metal,80,26,1,Sunny,43,10
+Organic,150,78,6,Sunny,45.2,4
+Glass,50,0,1,Partly cloudy,31,71
+Mixed,70,5,1,Sunny,43,5
+Plastic,50,65,3,Partly cloudy,31,18
+Metal,80,49,4,Sunny,44,10
+Organic,70,39,4,Sunny,45.9,4
+Glass,80,11,2,Partly cloudy,25,89
+Glass,70,44,3,Sunny,44,5
+Glass,150,63,4,Partly cloudy,33.2,9
+Paper,70,38,4,Sunny,44.3,10
+Metal,50,29,4,Partly cloudy,46.6,4
+Mixed,70,43,1,Partly cloudy,28.3,74
+Glass,50,32,7,Sunny,45,5
+Paper,70,33,6,Partly cloudy,34.2,7
+Mixed,150,37,6,Sunny,45.4,10
+Mixed,70,66,3,Sunny,43.6,16
+Metal,80,73,4,Partly cloudy,30.2,62
+Plastic,80,22,7,Sunny,44.1,3
+Paper,70,41,6,Sunny,35.2,7
+Glass,80,40,4,Partly Cloudy,45.4,6
+Mixed,150,27,7,Sunny,40.3,15
+Glass,150,6,7,Partly cloudy,31.3,66
+Paper,150,77,6,Sunny,43.3,5
+Glass,50,74,4,Partly cloudy,31.2,14
+Glass,70,58,4,Sunny,45.1,9
+Metal,70,64,6,Mist,36.3,50
+Paper,150,4,6,Partly cloudy,31.3,66
+Metal,80,74,3,Sunny,43.4,5
+Mixed,150,68,4,Partly cloudy,35.1,12
+Paper,70,39,6,Sunny,41.2,13
+Metal,70,31,4,Sunny,44.2,9
+Glass,70,48,3,Partly cloudy,29.2,66
+Plastic,80,76,6,Sunny,44.2,5
+Mixed,150,1,5,Partly cloudy,36.1,9
+Plastic,70,26,5,Sunny,42.3,11
+Metal,50,33,4,Sunny,42.7,12
+Organic,150,17,6,Partly Cloudy,31.9,49
+Plastic,70,45,4,Partly cloudy,43.3,6
+Metal,70,9,3,Partly cloudy,35.1,14
+Mixed,150,70,4,Sunny,44.3,11
+Metal,150,48,7,Sunny,45.4,6
+Organic,80,59,1,Partly cloudy,32.1,59
+Glass,80,54,4,Partly cloudy,44.4,7
+Mixed,150,1,2,Sunny,31.1,20
+Mixed,150,3,2,Sunny,44.6,8
+Plastic,80,14,5,Sunny,43.3,11
+Mixed,50,9,7,Partly cloudy,29,75
+Plastic,80,17,5,Sunny,41.5,5
+Plastic,150,24,7,Partly cloudy,32.4,16
+Glass,150,41,7,Sunny,45.3,9
+Metal,80,70,3,Sunny,37.7,30
+Paper,70,71,2,Patchy rain nearby,26.7,73
+Plastic,50,53,7,Sunny,43.2,5
+Organic,70,60,6,Partly cloudy,34.1,15
+Organic,150,18,7,Sunny,46.6,7
+Paper,80,67,4,Sunny,39,27
+Plastic,70,50,6,Patchy rain nearby,28.6,65
+Metal,80,36,4,Sunny,42.4,6
+Organic,80,80,2,Partly cloudy,35,12
+Mixed,80,36,6,Sunny,46.7,6
+Plastic,80,17,3,Sunny,46.1,9
+Organic,50,54,5,Partly cloudy,31.4,66
+Mixed,150,79,2,Sunny,42.1,6
+Organic,50,10,1,Sunny,31.7,21
+Mixed,80,43,1,Sunny,47.4,5
+Glass,80,44,6,Sunny,41.6,24
+Glass,70,50,3,Partly Cloudy,35.5,37
+Metal,150,9,5,Sunny,44,5
+Mixed,150,25,7,Sunny,29.3,24
+Glass,80,72,6,Sunny,47.8,5
+Glass,80,20,3,Sunny,49.2,4
+Paper,70,79,1,Partly cloudy,31.2,66
+Plastic,50,25,6,Sunny,43.7,5
+Mixed,150,69,3,Sunny,31.1,20
+Plastic,150,6,3,Sunny,47.9,4
+Paper,150,38,3,Sunny,41.8,20
+Plastic,150,67,5,Light rain shower,31.7,57
+Plastic,50,56,1,Overcast,45.1,3
+Plastic,150,50,7,Partly cloudy,35.4,10
+Mixed,150,49,2,Sunny,48.4,8
+Glass,50,11,4,Sunny,47.2,11
+Plastic,80,59,2,Partly cloudy,29.2,62
+Mixed,150,72,2,Sunny,45.3,4
+Organic,70,23,4,Sunny,32.8,15
+Plastic,50,72,5,Partly cloudy,49.1,8
+Metal,50,14,2,Sunny,47.8,8
+Glass,50,13,1,Partly cloudy,32.3,63
+Mixed,80,26,1,Overcast,45.4,4
+Metal,50,24,3,Partly cloudy,33.1,15
+Metal,80,43,6,Partly cloudy,45.1,10
+Organic,80,36,6,Sunny,45.4,11
+Glass,50,40,6,Partly cloudy,32.2,63
+Plastic,70,41,3,Sunny,45.2,4
+Paper,80,20,1,Light rain,27.3,37
+Paper,50,78,1,Sunny,42.2,11
+Mixed,80,11,3,Sunny,45.7,11
+Metal,80,1,5,Partly cloudy,23.2,94
+Organic,80,59,6,Sunny,45,4
+Organic,70,8,3,Sunny,33.4,17
+Plastic,50,7,1,Sunny,44.3,9
+Mixed,50,80,5,Sunny,42.8,20
+Organic,70,62,5,Patchy rain nearby,30.5,60
+Metal,80,8,6,Sunny,43.9,7
+Plastic,50,60,2,Cloudy,34.2,18
+Mixed,80,78,5,Sunny,46.2,8
+Mixed,50,32,7,Sunny,46.4,9
+Plastic,50,63,7,Partly cloudy,26.2,79
+Paper,150,36,3,Sunny,44.3,6
+Paper,80,20,6,Partly cloudy,35.2,16
+Mixed,70,55,1,Sunny,41.2,10
+Metal,50,29,2,Sunny,48.9,4
+Mixed,80,78,1,Partly cloudy,31.4,66
+Plastic,70,29,2,Sunny,43.3,5
+Mixed,150,15,6,Partly cloudy,36.4,14
+Glass,70,4,6,Sunny,45.3,6
+Organic,80,11,5,Mist,46.2,4
+Metal,150,20,4,Partly cloudy,29.3,70
+Metal,50,52,2,Sunny,43.3,5
+Organic,50,9,7,Partly cloudy,35.2,18
+Metal,80,44,4,Sunny,44.4,12
+Organic,50,39,1,Sunny,45.6,6
+Glass,50,35,6,Partly cloudy,27.2,84
+Glass,80,35,7,Sunny,43.2,4
+Mixed,80,76,3,Partly cloudy,35.3,17
+Paper,150,29,2,Sunny,46.1,7
+Glass,70,35,7,Sunny,44.9,8
+Glass,70,30,3,Partly cloudy,30.3,70
+Paper,150,33,4,Sunny,44.1,3
+Plastic,50,21,6,Partly cloudy,34.1,18
+Plastic,80,45,1,Sunny,45.3,9
+Paper,50,74,1,Mist,47.5,5
+Metal,70,38,7,Moderate or heavy rain with thunder,28.1,79
+Metal,50,35,3,Sunny,44,4
+Glass,50,4,6,Partly cloudy,36.1,13
+Glass,150,32,3,Sunny,42.3,12
+Glass,80,69,1,Partly cloudy,48.1,6
+Glass,150,47,3,Partly cloudy,30,70
+Mixed,50,56,7,Sunny,43.2,5
+Organic,150,16,2,Partly cloudy,35.1,15
+Organic,150,40,7,Sunny,41.2,13
+Paper,150,71,6,Sunny,45.7,6
+Plastic,50,5,6,Light rain shower,28.1,72
+Glass,80,23,3,Sunny,42.2,6
+Paper,70,48,7,Sunny,38.2,10
+Mixed,50,33,1,Sunny,43.1,12
+Glass,150,16,7,Mist,45.6,7
+Glass,150,51,2,Partly cloudy,29.1,70
+Organic,50,59,4,Sunny,42.2,6
+Paper,50,64,2,Partly cloudy,39,9
+Plastic,80,18,3,Sunny,48.3,6
+Organic,70,38,7,Sunny,47.6,5
+Glass,70,65,1,Partly cloudy,28.4,74
+Organic,150,54,6,Sunny,43.3,5
+Mixed,50,62,6,Partly cloudy,37.2,11
+Mixed,80,61,2,Sunny,43.2,14
+Mixed,50,35,1,Mist,44.6,13
+Mixed,150,59,6,Partly cloudy,30.2,70
+Paper,150,57,5,Sunny,42.3,5
+Metal,70,72,1,Partly cloudy,37.2,12
+Plastic,80,40,7,Sunny,43.1,16
+Glass,70,7,1,Sunny,47.9,6
+Paper,70,40,7,Partly cloudy,28.1,79
+Organic,150,33,7,Sunny,43.1,5
+Mixed,50,13,4,Partly cloudy,37.1,9
+Glass,80,52,6,Sunny,43.3,13
+Mixed,150,42,5,Sunny,46.2,10
+Paper,70,78,1,Partly cloudy,27.2,79
+Paper,80,22,3,Sunny,43.2,5
+Organic,70,71,2,Partly cloudy,38.4,11
+Organic,70,78,7,Sunny,45.7,9
+Glass,50,2,2,Sunny,42.2,23
+Metal,70,9,3,Partly cloudy,29.4,70
+Organic,80,0,4,Sunny,43.2,6
+Paper,50,30,1,Partly cloudy,39,11
+Organic,80,45,7,Sunny,47,6
+Paper,150,40,4,Sunny,43,20
+Organic,80,36,6,Partly cloudy,31.4,63
+Glass,80,11,7,Sunny,46.1,6
+Plastic,150,70,4,Partly cloudy,38.3,12
+Plastic,150,17,3,Sunny,49.1,6
+Organic,80,69,5,Sunny,45.7,18
+Metal,80,43,6,Partly cloudy,27.1,79
+Glass,80,13,5,Sunny,46.3,6
+Mixed,70,55,7,Partly cloudy,37.2,13
+Metal,150,71,7,Sunny,48.8,6
+Organic,80,15,5,Sunny,45.7,15
+Metal,150,45,5,Partly cloudy,28.3,74
+Mixed,50,43,2,Sunny,46,6
+Paper,70,12,7,Sunny,33.5,20
+Glass,80,72,1,Sunny,44.2,8
+Organic,70,24,3,Light rain shower,25.3,88
+Glass,70,70,6,Sunny,33,20
+Mixed,150,22,5,Sunny,42.8,11
+Plastic,80,73,5,Sunny,42.5,18
+Metal,50,20,7,Partly cloudy,29.2,75
+Glass,80,76,1,Sunny,43.5,8
+Glass,70,72,7,Partly cloudy,34.2,20
+Glass,80,22,7,Sunny,42,18
+Paper,150,39,1,Sunny,42.2,19
+Mixed,50,11,5,Moderate or heavy rain with thunder,26.3,89
+Organic,50,3,1,Sunny,42.6,8
+Metal,50,66,4,Sunny,34.1,16
+Mixed,150,66,6,Sunny,43.8,15
+Glass,70,74,7,Sunny,42.3,23
+Organic,80,50,1,Patchy light rain with thunder,28.1,79
+Mixed,70,4,4,Sunny,43.1,8
+Glass,70,4,2,Partly cloudy,37.3,11
+Metal,70,41,1,Sunny,45.1,12
+Glass,80,14,4,Sunny,43.2,22
+Plastic,150,21,4,Partly cloudy,26.2,84
+Paper,150,59,3,Sunny,43.2,6
+Plastic,150,62,5,Partly cloudy,37,12
+Metal,150,17,6,Sunny,45.2,11
+Plastic,150,0,7,Sunny,44.5,14
+Plastic,70,76,6,Moderate or heavy rain with thunder,27,84
+Metal,150,71,3,Sunny,43.6,7
+Metal,70,39,3,Partly cloudy,36.4,14
+Metal,50,27,6,Sunny,46.1,11
+Organic,80,11,3,Sunny,44.3,16
+Organic,150,3,1,Light rain,25.4,89
+Plastic,70,33,5,Sunny,44.2,6
+Paper,80,44,3,Partly cloudy,36,14
+Metal,50,44,6,Sunny,45.3,14
+Glass,80,42,1,Sunny,44.5,16
+Glass,70,59,3,Partly cloudy,27.2,79
+Mixed,50,5,5,Sunny,44.6,7
+Mixed,150,36,2,Sunny,34.8,19
+Glass,70,66,4,Sunny,45.8,10
+Mixed,50,12,2,Sunny,42.7,21
+Glass,50,46,7,Light rain shower,25.1,88
+Mixed,80,60,2,Sunny,43.4,8
+Paper,150,41,4,Sunny,36.8,14
+Mixed,70,37,2,Sunny,45.7,10
+Mixed,50,35,1,Sunny,42.6,20
+Paper,80,25,5,Light rain shower,25.2,88
+Organic,150,54,2,Sunny,43.5,8
+Paper,70,41,6,Sunny,37.7,12
+Glass,70,66,4,Sunny,45.6,11
+Organic,50,31,7,Sunny,42.9,21
+Organic,80,76,6,Light rain shower,24.9,88
+Paper,70,36,7,Sunny,41.9,8
+Glass,70,60,2,Sunny,37.5,13
+Metal,80,40,6,Sunny,44,9
+Glass,150,5,6,Sunny,42.9,20
+Paper,50,67,4,Light rain shower,25.7,84
+Paper,80,43,4,Sunny,42,9
+Organic,50,70,6,Sunny,37.9,14
+Mixed,80,13,2,Sunny,42.3,15
+Organic,70,78,7,Sunny,42.9,18
+Plastic,150,5,6,Light rain shower,25.8,86
+Metal,70,4,6,Sunny,42.6,8
+Plastic,70,38,7,Sunny,37.5,15
+Mixed,50,34,7,Sunny,43.8,10
+Glass,150,47,7,Sunny,42.7,19
+Plastic,150,21,1,Light rain shower,23.6,89
+Mixed,50,76,6,Sunny,42.4,9
+Plastic,80,19,5,Sunny,33.9,22
+Metal,150,17,7,Sunny,46.1,10
+Paper,150,49,2,Sunny,43.1,16
+Metal,150,61,3,Light rain shower,25.2,85
+Plastic,50,64,1,Sunny,41.7,9
+Organic,80,13,2,Sunny,33,24
+Metal,80,67,6,Sunny,45.8,9
+Plastic,150,54,2,Sunny,42.5,24
+Plastic,50,35,4,Light rain shower,25.9,82
+Glass,50,45,5,Partly Cloudy,42.5,8
+Metal,50,11,6,Sunny,37.6,13
+Organic,70,25,6,Sunny,45.2,9
+Glass,70,61,6,Sunny,42,23
+Metal,80,7,3,Light rain shower,24.1,90
+Glass,150,80,1,Sunny,43.5,7
+Metal,150,37,3,Partly Cloudy,36.2,18
+Organic,70,25,7,Sunny,44.4,9
+Organic,150,37,2,Sunny,44,18
+Metal,150,5,1,Light rain shower,25.2,87
+Organic,150,72,3,Sunny,43.6,8
+Plastic,70,7,4,Sunny,34.2,21
+Mixed,50,15,1,Sunny,43.3,10
+Metal,70,45,3,Sunny,43.2,16
+Mixed,80,55,5,Light drizzle,26,81
+Mixed,50,25,3,Sunny,43.3,9
+Glass,70,54,3,Sunny,36.4,15
+Plastic,150,73,2,Sunny,43.3,11
+Organic,80,21,1,Sunny,42.2,16
+Paper,70,25,4,Light rain shower,25.8,82
+Plastic,50,37,3,Sunny,41.6,10
+Mixed,80,49,2,Sunny,35.1,19
+Mixed,70,25,3,Sunny,42.5,11
+Plastic,80,29,4,Sunny,42.1,16
+Glass,50,55,1,Light rain shower,27.1,72
+Metal,150,71,1,Sunny,42,9
+Plastic,80,35,2,Sunny,36.7,15
+Organic,150,3,4,Sunny,43.7,12
+Plastic,80,6,4,Sunny,42.1,18
+Paper,80,47,6,Patchy rain nearby,27.6,65
+Organic,80,74,1,Sunny,41.6,8
+Mixed,70,65,4,Partly Cloudy,38.7,11
+Paper,70,65,5,Sunny,44.4,11
+Metal,70,25,2,Sunny,42.4,19
+Glass,80,17,2,Patchy rain nearby,27,72
+Glass,150,61,6,Sunny,42,10
+Organic,80,64,7,Sunny,39.9,9
+Glass,70,69,1,Sunny,46,9
+Glass,150,28,3,Sunny,43.2,19
+Mixed,50,67,7,Light rain shower,24.2,87
+Mixed,80,26,7,Partly Cloudy,40.9,6
+Paper,150,55,3,Sunny,39,9
+Organic,50,60,3,Sunny,45.7,10
+Mixed,70,60,2,Sunny,43.8,18
+Metal,80,52,7,Patchy rain nearby,26.3,76
+Paper,80,3,4,Sunny,43.9,5
+Metal,70,12,4,Sunny,37.5,16
+Glass,50,26,1,Sunny,45.2,9
+Paper,50,6,6,Sunny,42.7,24
+Metal,70,45,6,Patchy rain nearby,26.9,72
+Glass,80,66,1,Sunny,44.4,7
+Glass,150,51,7,Sunny,37.4,16
+Mixed,150,79,3,Sunny,45.6,7
+Plastic,80,44,2,Sunny,40.3,26
+Paper,80,57,5,Patchy rain nearby,26.2,75
+Plastic,50,12,6,Sunny,42.7,7
+Mixed,50,61,2,Sunny,37.9,16
+Mixed,150,47,2,Sunny,44.3,12
+Paper,70,42,1,Sunny,42,22
+Glass,150,42,3,Light rain shower,26.4,81
+Organic,70,10,5,Sunny,43.6,7
+Mixed,50,32,6,Partly Cloudy,37.2,15
+Glass,50,56,2,Sunny,44.8,10
+Organic,70,19,5,Sunny,42,25
+Metal,80,13,1,Patchy light drizzle,26.9,75
+Mixed,50,70,2,Sunny,43.7,8
+Plastic,70,71,6,Sunny,36.5,15
+Paper,80,50,1,Sunny,44.8,10
+Glass,50,20,6,Sunny,42.3,22
+Paper,50,15,5,Light drizzle,23.7,89
+Paper,150,41,3,Sunny,44.7,8
+Glass,70,53,1,Partly cloudy,39.1,12
+Glass,50,76,6,Sunny,45.1,10
+Plastic,50,34,4,Sunny,43.7,22
+Plastic,70,42,4,Light rain shower,25.4,83
+Metal,150,63,7,Sunny,44,9
+Organic,150,58,7,Partly cloudy,38.2,14
+Organic,50,65,4,Sunny,46.1,10
+Organic,50,73,6,Sunny,42.8,23
+Mixed,150,28,6,Partly cloudy,28.2,74
+Mixed,80,43,7,Sunny,44.5,8
+Mixed,150,38,1,Partly cloudy,36.2,19
+Metal,150,8,7,Sunny,47.2,10
+Glass,50,61,7,Sunny,44.7,18
+Organic,150,1,4,Partly cloudy,27.3,74
+Paper,50,27,6,Sunny,45.1,6
+Glass,150,15,5,Partly cloudy,34.1,23
+Paper,150,48,3,Sunny,46.4,9
+Organic,80,71,1,Sunny,45.1,19
+Paper,150,33,2,Partly cloudy,28.1,74
+Organic,150,71,2,Sunny,45,7
+Metal,150,25,6,Partly cloudy,34,22
+Metal,80,61,3,Sunny,46,11
+Mixed,70,29,7,Sunny,38.8,48
+Metal,150,56,2,Partly cloudy,26.4,84
+Paper,50,19,6,Sunny,45.6,7
+Glass,80,55,3,Partly cloudy,35.3,15
+Plastic,50,24,2,Sunny,46.4,11
+Metal,150,26,1,Sunny,39.3,44
+Organic,70,0,3,Light rain,25.3,94
+Glass,70,28,6,Sunny,45.1,9
+Mixed,70,67,7,Partly cloudy,36.2,13
+Glass,50,50,5,Sunny,46,11
+Paper,50,75,3,Sunny,42.4,26
+Paper,150,44,3,Partly cloudy,24.4,83
+Metal,50,22,6,Sunny,44.3,10
+Organic,80,41,3,Partly cloudy,34.2,14
+Glass,150,66,7,Sunny,45,11
+Mixed,70,67,2,Sunny,40.6,26
+Organic,50,23,1,Partly cloudy,29.1,70
+Mixed,80,66,1,Sunny,43,11
+Plastic,70,8,6,Partly cloudy,36.1,11
+Organic,150,49,3,Sunny,46.3,9
+Mixed,80,6,2,Sunny,36.8,54
+Glass,50,48,4,Patchy light rain with thunder,28.1,74
+Mixed,80,57,4,Sunny,42.7,11
+Glass,70,79,5,Partly cloudy,38.1,10
+Metal,80,80,6,Sunny,47.1,8
+Plastic,80,39,1,Sunny,38.2,40
+Paper,80,17,1,Partly cloudy,24,89
+Mixed,70,72,6,Sunny,43.3,10
+Glass,50,47,3,Partly cloudy,36.2,10
+Plastic,80,19,6,Sunny,47.3,10
+Organic,150,72,5,Clear,35.2,44
+Metal,50,22,2,Partly cloudy,27,79
+Metal,150,2,2,Sunny,43.6,9
+Organic,150,80,1,Partly cloudy,36.1,10
+Organic,70,80,5,Sunny,45.1,18
+Metal,70,19,4,Sunny,37.5,47
+Glass,80,11,2,Partly cloudy,27.3,84
+Glass,80,51,1,Sunny,43,10
+Mixed,150,31,4,Partly cloudy,38.2,8
+Glass,50,65,6,Sunny,43.2,15
+Paper,50,65,5,Sunny,42.1,30
+Mixed,70,34,3,Partly cloudy,25.2,83
+Organic,150,79,1,Sunny,43.5,9
+Metal,80,16,5,Partly cloudy,39.2,8
+Paper,50,79,4,Sunny,45.4,14
+Mixed,80,14,6,Sunny,45.2,17
+Metal,50,65,1,Partly cloudy,28.3,74
+Glass,80,2,7,Partly cloudy,45.1,7
+Mixed,70,30,4,Partly cloudy,35.2,14
+Organic,70,58,5,Partly cloudy,44.2,11
+Organic,150,11,7,Sunny,44.3,18
+Organic,80,64,6,Moderate or heavy rain with thunder,26.3,84
+Metal,150,78,6,Sunny,43.7,8
+Organic,50,0,4,Partly cloudy,32.1,20
+Mixed,50,18,1,Sunny,41.2,19
+Paper,70,11,1,Sunny,42.3,18
+Metal,50,17,5,Partly cloudy,26.1,94
+Mixed,80,41,7,Sunny,42.9,9
+Metal,70,70,1,Partly cloudy,31.2,15
+Mixed,50,38,3,Sunny,41.1,14
+Glass,70,53,3,Sunny,41.5,21
+Mixed,150,55,6,Partly cloudy,25.3,89
+Glass,70,37,4,Sunny,41.5,10
+Paper,80,18,2,Sunny,32.3,10
+Metal,150,17,2,Sunny,40.2,22
+Glass,70,14,1,Sunny,40.8,20
+Organic,150,62,5,Partly cloudy,26.1,79
+Metal,80,2,2,Sunny,40.2,8
+Mixed,50,39,1,Sunny,34.3,10
+Metal,50,79,2,Sunny,41,19
+Metal,150,70,2,Sunny,40.3,23
+Mixed,70,16,1,Partly cloudy,27.1,79
+Paper,150,56,2,Sunny,40.5,11
+Plastic,80,16,2,Sunny,34.3,8
+Mixed,70,79,4,Sunny,42.4,17
+Plastic,150,77,6,Sunny,41.6,22
+Paper,150,8,5,Partly cloudy,28.2,74
+Metal,150,32,6,Sunny,41,10
+Mixed,70,48,6,Sunny,34.2,8
+Mixed,80,35,7,Sunny,41,15
+Metal,150,14,7,Sunny,41.5,20
+Metal,70,62,5,Partly cloudy,29,75
+Glass,150,15,1,Sunny,40.4,11
+Plastic,50,31,1,Partly cloudy,36.1,6
+Plastic,50,56,3,Sunny,41.2,14
+Mixed,150,41,4,Sunny,40.6,22
+Glass,80,11,6,Light rain shower,26.7,78
+Organic,50,36,3,Sunny,39.7,10
+Metal,80,76,6,Partly cloudy,36.1,5
+Organic,80,6,3,Sunny,42.4,14
+Plastic,70,6,3,Sunny,41.2,19
+Glass,50,19,6,Partly cloudy,29.1,70
+Mixed,80,62,2,Sunny,40.1,9
+Metal,150,67,5,Sunny,34,7
+Mixed,50,15,5,Sunny,42.1,15
+Organic,50,21,1,Sunny,41.6,20
+Mixed,80,74,1,Partly cloudy,27.2,79
+Metal,80,37,5,Sunny,41,8
+Organic,80,27,5,Sunny,31.4,21
+Plastic,150,13,1,Sunny,43.3,15
+Organic,80,8,1,Sunny,41.5,24
+Plastic,80,60,1,Partly cloudy,27.1,79
+Metal,150,29,2,Sunny,41.8,10
+Plastic,80,2,5,Partly cloudy,31.4,22
+Paper,70,32,1,Sunny,44.2,13
+Mixed,80,74,6,Sunny,41.8,22
+Plastic,50,65,5,Partly cloudy,29.3,66
+Paper,80,78,7,Sunny,40.5,12
+Mixed,70,15,1,Partly cloudy,33.1,16
+Paper,150,52,4,Sunny,46.4,10
+Glass,70,11,1,Sunny,43.1,19
+Metal,150,80,4,Partly cloudy,31.2,66
+Plastic,70,36,3,Sunny,41.5,6
+Paper,150,0,3,Partly cloudy,34.3,12
+Paper,70,71,2,Sunny,47.2,7
+Organic,50,30,7,Sunny,43.6,18
+Glass,80,45,2,Partly cloudy,30.4,70
+Mixed,80,55,3,Partly Cloudy,42.7,7
+Plastic,80,36,7,Partly cloudy,35.3,10
+Organic,150,80,1,Sunny,45,11
+Mixed,80,66,2,Sunny,43.9,17
+Glass,80,77,1,Partly cloudy,27.4,79
+Organic,50,55,7,Partly Cloudy,43.1,7
+Organic,80,22,2,Partly cloudy,35.2,8
+Organic,70,35,2,Sunny,43.2,13
+Mixed,80,23,6,Sunny,42.9,17
+Paper,150,56,5,Partly cloudy,30.3,66
+Paper,150,2,1,Sunny,42.4,7
+Glass,150,31,1,Partly cloudy,34.4,11
+Plastic,70,31,7,Sunny,40.3,16
+Organic,150,2,1,Mist,43.8,9
+Glass,150,30,7,Partly cloudy,30.1,70
+Paper,50,62,7,Sunny,41.2,7
+Plastic,70,61,3,Partly cloudy,31.3,16
+Mixed,50,28,3,Sunny,39.1,14
+Organic,150,43,1,Sunny,44.1,8
+Metal,50,69,2,Partly cloudy,29.2,75
+Mixed,50,19,5,Sunny,40.4,10
+Paper,150,54,1,Partly cloudy,28,23
+Plastic,150,16,2,Sunny,39.3,21
+Metal,80,21,1,Sunny,40.9,11
+Glass,150,53,5,Partly cloudy,30.2,70
+Organic,70,46,7,Sunny,41,9
+Mixed,50,20,3,Partly cloudy,28.2,23
+Organic,80,50,2,Sunny,38.3,21
+Organic,50,48,1,Sunny,41.6,11
+Plastic,70,26,2,Partly cloudy,31.2,71
+Plastic,80,6,6,Sunny,41.2,8
+Plastic,150,11,7,Partly cloudy,29.3,23
+Mixed,80,52,2,Sunny,38.2,23
+Glass,50,32,2,Sunny,44.1,11
+Plastic,70,73,5,Partly cloudy,28.3,74
+Paper,70,27,4,Sunny,40.1,11
+Mixed,150,77,5,Partly cloudy,29,22
+Metal,50,32,1,Sunny,36.4,22
+Paper,70,42,3,Sunny,37.9,26
+Organic,80,46,7,Partly cloudy,26,89
+Paper,70,31,3,Sunny,39.1,9
+Glass,80,77,2,Partly cloudy,28.3,23
+Plastic,70,9,4,Partly cloudy,36.1,21
+Mixed,50,72,5,Sunny,38.7,15
+Metal,70,64,1,Partly cloudy,27.1,79
+Glass,150,67,1,Sunny,38.1,13
+Mixed,80,60,1,Partly cloudy,28.1,22
+Organic,70,39,2,Partly cloudy,36.4,22
+Metal,150,22,4,Sunny,40.2,18
+Metal,70,57,1,Partly cloudy,28.3,79
+Metal,70,70,3,Sunny,38.1,14
+Paper,50,6,7,Partly cloudy,30.4,13
+Mixed,150,19,7,Sunny,38,19
+Plastic,150,79,4,Sunny,40.1,17
+Glass,50,4,2,Partly cloudy,27.3,84
+Glass,50,43,5,Sunny,38,11
+Glass,80,78,6,Sunny,31.3,13
+Mixed,70,51,6,Partly cloudy,41.3,15
+Organic,70,79,6,Sunny,36.8,27
+Glass,150,32,4,Partly cloudy,28.4,79
+Plastic,150,37,7,Sunny,39.3,11
+Mixed,150,39,7,Sunny,33.2,13
+Glass,150,62,4,Sunny,36.4,24
+Metal,80,34,4,Sunny,42.7,12
+Plastic,150,16,6,Partly cloudy,27.3,84
+Glass,70,54,3,Sunny,37.2,11
+Plastic,50,61,7,Partly cloudy,35.1,10
+Plastic,50,2,6,Sunny,36.3,22
+Glass,50,74,2,Sunny,41.5,15
+Paper,70,48,4,Partly cloudy,25.2,79
+Plastic,80,55,2,Sunny,37.1,8
+Plastic,150,24,4,Sunny,31.3,19
+Mixed,150,56,4,Sunny,36.3,17
+Paper,50,8,3,Mist,40.7,10
+Mixed,150,27,4,Partly cloudy,29,66
+Plastic,70,25,6,Sunny,39.2,9
+Metal,150,63,6,Partly cloudy,27.3,32
+Organic,150,30,7,Sunny,38.3,15
+Mixed,50,73,2,Mist,39.7,9
+Paper,50,69,5,Partly cloudy,27.1,84
+Mixed,50,14,3,Sunny,37.3,14
+Mixed,150,1,1,Partly cloudy,26.1,32
+Paper,80,37,2,Sunny,37.4,18
+Metal,80,5,3,Sunny,41.1,8
+Organic,150,44,4,Partly cloudy,25.1,89
+Metal,80,7,3,Sunny,37.3,13
+Mixed,70,45,1,Light rain,15.1,77
+Organic,50,50,1,Sunny,37.3,20
+Organic,150,65,4,Sunny,41.1,7
+Glass,80,52,1,Partly cloudy,27,74
+Organic,50,19,6,Sunny,37.2,11
+Plastic,50,6,5,Partly cloudy,18,42
+Mixed,80,37,7,Sunny,35.2,17
+Metal,50,29,3,Sunny,43.2,7
+Mixed,80,34,7,Partly cloudy,27.4,84
+Organic,70,25,3,Sunny,38.3,9
+Paper,150,27,4,Light rain shower,14.2,72
+Paper,50,26,1,Sunny,34.4,25
+Metal,150,77,6,Sunny,37.6,19
+Metal,80,20,3,Partly cloudy,28,79
+Glass,50,24,3,Sunny,38.3,7
+Organic,70,1,2,Partly cloudy,24.1,27
+Mixed,80,36,1,Sunny,36.3,37
+Metal,150,16,5,Mist,40.2,17
+Plastic,150,49,6,Patchy rain nearby,27.5,75
+Organic,80,10,2,Sunny,38.2,7
+Glass,50,21,3,Partly cloudy,29.3,16
+Plastic,50,9,1,Sunny,32.3,34
+Plastic,70,52,4,Sunny,41.8,11
+Mixed,50,17,3,Partly cloudy,26.3,84
+Mixed,70,77,2,Sunny,38.1,13
+Metal,50,48,5,Partly cloudy,29,12
+Plastic,150,36,4,Sunny,33.2,23
+Mixed,150,18,2,Sunny,34.7,57
+Mixed,50,21,4,Partly cloudy,27.1,79
+Mixed,50,64,5,Sunny,39.1,10
+Metal,50,27,5,Sunny,26.2,21
+Plastic,70,67,1,Sunny,34.3,19
+Mixed,150,53,6,Sunny,34.4,23
+Plastic,70,23,1,Partly cloudy,25.4,89
+Metal,150,12,6,Sunny,35.1,22
+Plastic,80,53,5,Partly cloudy,22.1,38
+Paper,50,0,4,Sunny,33.2,21
+Metal,50,57,6,Sunny,34.1,20
+Metal,70,65,7,Light rain shower,22.7,96
+Mixed,50,51,1,Sunny,35.3,14
+Paper,150,68,6,Partly cloudy,22.1,31
+Metal,50,7,2,Sunny,36.4,12
+Mixed,80,25,2,Sunny,33.6,24
+Organic,150,74,3,Patchy rain nearby,26.5,77
+Paper,70,65,5,Sunny,36.1,9
+Glass,150,18,7,Sunny,21.9,29
+Mixed,50,79,1,Sunny,35,16
+Glass,70,58,1,Sunny,32.9,22
+Plastic,50,78,3,Partly cloudy,26.3,84
+Organic,70,20,2,Sunny,34.1,14
+Metal,150,5,2,Sunny,25,22
+Paper,50,14,1,Sunny,36.5,8
+Plastic,70,3,4,Sunny,32,31
+Plastic,70,14,1,Partly cloudy,26.3,74
+Plastic,50,64,5,Sunny,31.7,13
+Plastic,70,34,1,Partly cloudy,27,16
+Plastic,150,45,4,Sunny,36.1,12
+Plastic,150,35,2,Sunny,32.2,36
+Organic,70,27,6,Partly cloudy,28.4,70
+Organic,70,76,2,Sunny,33.4,26
+Metal,80,27,3,Sunny,25.6,18
+Plastic,150,63,1,Sunny,37.4,12
+Plastic,50,42,3,Sunny,33.2,30
+Plastic,70,36,1,Partly cloudy,28.4,79
+Mixed,80,76,1,Sunny,35.4,12
+Plastic,150,64,4,Sunny,28.1,12
+Glass,150,13,7,Sunny,35,17
+Mixed,50,20,7,Sunny,33.3,27
+Metal,150,22,5,Partly cloudy,29.2,75
+Glass,50,62,4,Sunny,35.1,12
+Mixed,150,9,7,Sunny,27,20
+Glass,70,43,2,Mist,36.3,15
+Plastic,150,66,6,Sunny,32.3,39
+Organic,50,53,6,Partly cloudy,26.3,84
+Glass,80,46,5,Sunny,38.1,9
+Glass,150,4,6,Sunny,26.2,24
+Organic,70,75,6,Sunny,37.1,13
+Organic,150,68,4,Sunny,32.8,34
+Metal,70,45,7,Cloudy,24.2,87
+Plastic,50,20,5,Sunny,34.9,14
+Plastic,50,67,5,Partly cloudy,26.3,18
+Glass,80,33,2,Mist,36.2,19
+Metal,50,19,6,Sunny,33.8,32
+Paper,70,2,6,Light rain shower,23.3,92
+Glass,70,24,3,Sunny,36.1,12
+Organic,50,62,6,Partly cloudy,26.2,23
+Glass,70,13,1,Sunny,36.5,12
+Plastic,150,79,5,Sunny,34.3,28
+Metal,150,23,5,Partly cloudy,25.4,83
+Plastic,50,57,3,Sunny,33.6,16
+Glass,150,44,2,Partly cloudy,25.2,22
+Plastic,70,38,4,Mist,35.1,18
+Metal,80,74,1,Sunny,35.4,26
+Metal,70,5,4,Partly cloudy,28,79
+Glass,80,2,1,Sunny,33,17
+Paper,80,8,5,Partly cloudy,26.1,21
+Metal,70,58,2,Partly cloudy,36.4,17
+Plastic,80,31,1,Sunny,34.4,27
+Mixed,150,1,3,Partly cloudy,27.3,84
+Glass,150,6,6,Sunny,33.2,12
+Plastic,80,66,2,Partly cloudy,27.4,15
+Plastic,50,30,7,Sunny,32.3,26
+Glass,50,77,2,Sunny,34.7,27
+Plastic,150,9,3,Cloudy,25.3,82
+Mixed,150,6,1,Sunny,35.2,9
+Glass,150,14,2,Partly Cloudy,24.9,19
+Glass,50,69,7,Partly cloudy,29.3,14
+Organic,150,70,7,Sunny,33,33
+Plastic,70,8,3,Partly cloudy,29.4,75
+Mixed,80,8,7,Sunny,35.3,15
+Organic,150,31,6,Partly cloudy,24.2,21
+Plastic,50,32,2,Sunny,26.1,15
+Organic,50,71,5,Mist,34.1,47
+Glass,50,64,7,Partly cloudy,28.3,79
+Metal,80,56,5,Sunny,34.9,13
+Paper,50,40,3,Partly cloudy,22.2,15
+Metal,150,41,6,Partly cloudy,25.2,14
+Glass,150,48,7,Mist,28.1,10
+Mixed,50,2,1,Partly Cloudy,25.7,83
+Plastic,150,53,1,Sunny,31.2,29
+Plastic,50,17,3,Partly cloudy,18.3,16
+Glass,150,71,1,Sunny,24.3,16
+Paper,70,24,3,Partly cloudy,25.5,21
+Mixed,50,70,2,Partly cloudy,27.2,84
+Organic,150,56,1,Sunny,29.2,22
+Glass,70,5,2,Partly cloudy,16.1,29
+Mixed,50,14,2,Sunny,22.2,27
+Paper,150,19,7,Partly cloudy,26.6,22
+Plastic,150,51,4,Partly cloudy,27.4,89
+Glass,70,53,2,Sunny,34.5,18
+Metal,50,65,3,Partly cloudy,14.1,41
+Mixed,80,30,1,Sunny,23.4,22
+Glass,50,77,4,Light rain,23.4,25
+Paper,50,79,5,Partly cloudy,29.1,79
+Mixed,50,76,1,Partly cloudy,27.4,39
+Glass,80,18,5,Partly cloudy,16.1,34
+Paper,80,46,2,Sunny,24.1,19
+Paper,150,43,6,Sunny,26.1,13
+Mixed,50,0,2,Partly cloudy,29.2,70
+Glass,150,34,4,Sunny,25.9,39
+Organic,70,55,1,Partly cloudy,15.1,36
+Plastic,50,63,6,Partly cloudy,25.3,17
+Mixed,80,31,6,Partly Cloudy,24.9,20
+Glass,70,29,2,Partly cloudy,29.2,75
+Paper,150,76,3,Partly Cloudy,27.7,29
+Plastic,80,2,6,Partly cloudy,17.3,27
+Mixed,50,18,2,Sunny,25.1,14
+Metal,80,53,6,Sunny,25.8,26
+Paper,150,46,4,Partly cloudy,30.3,70
+Paper,80,7,2,Sunny,28.1,30
+Glass,50,5,2,Partly cloudy,15.1,39
+Plastic,80,10,1,Sunny,26.1,21
+Glass,150,59,3,Sunny,29.2,12
+Metal,50,41,2,Sunny,29.4,66
+Organic,80,50,1,Partly cloudy,27.1,28
+Organic,70,71,3,Sunny,13.8,36
+Plastic,50,0,2,Sunny,24.2,18
+Mixed,80,47,2,Sunny,27.4,11
+Paper,50,23,3,Sunny,29.1,70
+Mixed,80,15,7,Partly cloudy,27.3,20
+Mixed,150,70,3,Sunny,16.2,31
+Metal,70,72,5,Mist,25.1,16
+Plastic,80,52,5,Sunny,25.6,18
+Organic,150,0,7,Sunny,29.1,79
+Plastic,50,51,7,Sunny,30.1,23
+Plastic,80,12,1,Sunny,17.2,23
+Mixed,50,68,1,Sunny,28.6,10
+Glass,150,49,4,Patchy rain nearby,26.9,45
+Mixed,80,45,6,Sunny,29.1,75
+Paper,80,10,5,Sunny,30.5,25
+Metal,50,25,3,Partly cloudy,18.1,26
+Mixed,70,75,3,Sunny,28,42
+Plastic,50,24,5,Patchy rain nearby,26.7,51
+Glass,50,49,6,Sunny,31.2,59
+Mixed,80,26,7,Sunny,30.1,29
+Plastic,80,5,4,Partly cloudy,20.2,32
+Paper,70,24,5,Partly cloudy,27.3,62
+Organic,80,48,5,Partly cloudy,27.6,67
+Organic,70,61,4,Partly cloudy,30,59
+Mixed,70,52,1,Sunny,29.2,37
+Plastic,150,12,6,Sunny,19.1,33
+Metal,70,79,1,Sunny,27.1,51
+Plastic,80,55,5,Sunny,28.1,48
+Organic,70,4,5,Sunny,28.7,36
+Mixed,70,13,6,Sunny,31.1,26
+Glass,80,24,6,Partly cloudy,18.4,49
+Metal,150,65,3,Sunny,24.9,49
+Organic,50,6,7,Sunny,28.8,45
+Glass,80,73,4,Sunny,28.2,51
+Metal,50,51,3,Sunny,31.3,19
+Plastic,50,5,2,Partly cloudy,18.2,39
+Organic,70,57,3,Sunny,25.1,39
+Organic,70,32,6,Sunny,28.9,40
+Glass,70,16,3,Sunny,29.9,29
+Paper,50,67,6,Sunny,31.1,18
+Plastic,70,1,5,Sunny,17.2,29
+Plastic,70,9,1,Sunny,25.3,36
+Plastic,80,7,4,Sunny,29.4,20
+Organic,80,57,1,Sunny,29.8,43
+Mixed,80,50,4,Sunny,15.5,32
+Mixed,70,19,2,Partly Cloudy,23.3,21
+Organic,70,8,6,Sunny,27.1,23
+Mixed,50,24,4,Mist,30,40
+Glass,50,41,5,Sunny,28.2,25
+Metal,50,76,7,Partly cloudy,12.2,50
+Paper,70,1,3,Sunny,24,17
+Glass,80,4,5,Sunny,27.7,15
+Plastic,80,42,6,Sunny,28.2,55
+Mixed,70,53,3,Sunny,25.1,34
+Plastic,70,72,7,Partly cloudy,14.4,38
+Paper,70,31,5,Sunny,24.4,15
+Mixed,70,78,3,Mist,27.6,17
+Paper,70,25,5,Sunny,29.3,70
+Paper,70,26,3,Sunny,28.2,23
+Organic,80,19,4,Partly cloudy,15.3,39
+Mixed,70,41,3,Sunny,25,24
+Organic,150,53,1,Sunny,28.2,31
+Organic,150,17,3,Sunny,28.3,51
+Plastic,80,39,7,Sunny,29,23
+Plastic,70,33,4,Sunny,16.2,33
+Organic,150,31,2,Partly Cloudy,26.2,36
+Glass,50,53,1,Sunny,29.6,32
+Mixed,80,69,6,Sunny,28.2,62
+Glass,50,2,7,Sunny,28.3,27
+Metal,50,31,5,Mist,18.2,56
+Mixed,80,52,1,Sunny,25,47
+Metal,150,74,2,Sunny,32.4,22
+Plastic,50,26,4,Sunny,28.3,84
+Organic,150,18,1,Sunny,29.1,22
+Paper,150,47,1,Mist,11.1,76
+Mixed,80,17,5,Sunny,22.4,50
+Mixed,70,65,3,Sunny,27.1,33
+Paper,80,16,2,Sunny,29.4,45
+Glass,150,19,2,Sunny,31.4,17
+Glass,80,47,7,Overcast,11.2,66
+Mixed,50,62,1,Sunny,23.3,47
+Mixed,80,23,4,Sunny,26.3,21
+Mixed,70,48,3,Sunny,31.3,49
+Glass,150,20,4,Sunny,26.4,28
+Metal,70,66,3,Mist,13.3,51
+Glass,150,77,6,Sunny,24.3,44
+Plastic,70,30,3,Sunny,27,21
+Glass,80,8,7,Sunny,30.4,33
+Plastic,80,80,4,Sunny,25.1,22
+Metal,80,54,4,Mist,14.1,55
+Mixed,80,30,6,Mist,24.4,36
+Plastic,80,23,3,Sunny,23.8,33
+Organic,70,30,7,Sunny,30.3,31
+Plastic,50,65,6,Sunny,27.1,21
+Glass,70,24,7,Partly cloudy,16.2,27
+Organic,80,27,7,Mist,23.3,47
+Paper,80,33,4,Sunny,25.4,44
+Paper,150,7,1,Sunny,27.1,45
+Paper,80,79,2,Sunny,28.2,23
+Metal,150,4,3,Mist,15.1,41
+Metal,80,51,5,Partly cloudy,27.3,32
+Mixed,80,3,2,Sunny,25.2,56
+Plastic,150,27,1,Mist,25,54
+Metal,150,65,6,Sunny,29.3,20
+Glass,50,29,2,Mist,15.2,59
+Plastic,150,52,1,Sunny,25.4,41
+Glass,150,74,5,Sunny,25.2,41
+Organic,150,69,4,Sunny,27.5,26
+Paper,80,52,1,Sunny,30.2,19
+Glass,70,66,3,Partly cloudy,17.3,39
+Organic,50,46,7,Partly cloudy,25.3,39
+Plastic,50,67,5,Sunny,25.8,52
+Metal,50,41,4,Sunny,29.1,37
+Plastic,80,50,5,Sunny,28.2,19
+Paper,50,13,4,Partly cloudy,15.3,44
+Mixed,70,29,6,Sunny,25.3,39
+Organic,50,29,7,Sunny,24.4,45
+Mixed,80,0,4,Sunny,29.4,37
+Glass,80,20,1,Sunny,28.2,15
+Metal,80,24,1,Sunny,15.3,33
+Metal,80,7,6,Partly cloudy,24.2,39
+Glass,80,22,6,Sunny,27.3,22
+Plastic,80,22,6,Sunny,27.2,58
+Mixed,50,22,2,Sunny,27.1,16
+Metal,70,49,7,Sunny,16.2,29
+Glass,80,74,6,Sunny,23,47
+Glass,80,17,2,Sunny,25,32
+Glass,50,11,7,Sunny,28.2,42
+Paper,50,68,5,Partly cloudy,23.1,22
+Glass,50,48,7,Mist,15.3,31
+Paper,50,36,5,Partly cloudy,25,34
+Plastic,150,73,5,Partly cloudy,25,33
+Glass,70,10,3,Sunny,30.2,35
+Organic,150,30,3,Partly cloudy,26.2,20
+Organic,150,46,7,Mist,16.1,29
+Glass,150,20,3,Partly cloudy,19.1,46
+Mixed,150,34,1,Partly cloudy,26.8,53
+Glass,80,44,6,Sunny,27.8,20
+Glass,80,4,5,Overcast,27.2,21
+Paper,70,51,2,Mist,16.3,29
+Metal,80,76,7,Partly cloudy,19,35
+Mixed,70,35,4,Sunny,25.3,62
+Glass,70,51,6,Sunny,27,39
+Organic,150,33,3,Sunny,28.1,22
+Plastic,150,43,4,Patchy light rain in area with thunder,14.4,50
+Paper,150,58,7,Partly cloudy,14.4,59
+Mixed,50,14,7,Light rain shower,19.3,46
+Organic,80,32,4,Sunny,27,37
+Plastic,80,49,6,Sunny,25.2,47
+Metal,70,68,5,Sunny,12,19
+Glass,50,9,4,Sunny,16.2,36
+Glass,80,77,5,Sunny,17.5,30
+Metal,50,7,3,Sunny,32.2,28
+Mixed,150,13,5,Sunny,18.1,37
+Metal,50,51,7,Sunny,12.4,20
+Mixed,70,0,7,Sunny,17.3,34
+Glass,70,39,4,Sunny,17.6,25
+Mixed,80,15,4,Sunny,33.2,30
+Glass,80,56,6,Sunny,17.2,25
+Organic,70,57,7,Sunny,10.3,27
+Paper,70,25,2,Partly cloudy,17.3,34
+Organic,80,2,6,Sunny,19.6,27
+Glass,80,39,3,Sunny,33.3,22
+Organic,50,36,1,Sunny,20.3,23
+Mixed,80,22,3,Partly cloudy,9,32
+Glass,150,9,6,Sunny,18.1,32
+Glass,70,36,2,Sunny,21.1,25
+Mixed,150,11,7,Sunny,32.2,28
+Plastic,80,32,5,Sunny,20,24
+Organic,80,1,1,Sunny,8.2,36
+Mixed,150,31,2,Partly cloudy,18.3,30
+Paper,80,3,6,Sunny,20.1,27
+Plastic,150,39,3,Sunny,33.4,30
+Paper,70,12,5,Partly cloudy,20,24
+Glass,70,8,7,Partly cloudy,8.3,29
+Organic,150,35,4,Sunny,19.4,32
+Glass,200,49,1,Sunny,20.8,38
+Glass,50,49,4,Sunny,32.2,30
+Metal,200,12,6,Sunny,20,28
+Organic,200,3,7,Sunny,10,25
+Organic,70,44,2,Sunny,20,32
+Paper,50,22,2,Partly cloudy,20.4,35
+Plastic,70,17,1,Sunny,33.3,36
+Glass,200,43,7,Sunny,24.2,24
+Plastic,50,17,3,Mist,11,24
+Paper,200,55,3,Sunny,21,28
+Metal,80,42,3,Sunny,22.4,30
+Glass,200,56,5,Sunny,33.4,26
+Metal,80,7,6,Sunny,27,26
+Glass,50,36,5,Sunny,12,24
+Plastic,150,60,4,Partly cloudy,20.2,32
+Metal,200,55,6,Sunny,23.7,26
+Paper,80,7,6,Sunny,32.1,28
+Plastic,50,76,7,Sunny,27.4,23
+Paper,150,51,5,Mist,11.1,28
+Plastic,50,46,5,Partly cloudy,20.1,37
+Metal,70,13,1,Sunny,25.1,23
+Glass,80,7,6,Sunny,33.2,30
+Metal,150,68,2,Sunny,26.2,34
+Glass,70,8,6,Mist,9.3,32
+Organic,70,4,7,Mist,21.1,33
+Plastic,50,54,4,Sunny,24.3,23
+Plastic,200,57,5,Sunny,32.4,21
+Paper,50,62,6,Sunny,25.5,28
+Organic,80,20,2,Sunny,10.8,46
+Paper,80,30,1,Sunny,20.1,40
+Plastic,50,57,3,Sunny,24.4,38
+Glass,80,7,3,Sunny,33.4,28
+Paper,50,61,6,Sunny,28.2,19
+Plastic,150,3,4,Mist,11.1,50
+Plastic,70,26,6,Sunny,21.3,40
+Organic,80,24,6,Sunny,24.1,30
+Paper,80,75,7,Sunny,33.2,28
+Paper,200,13,6,Sunny,21.4,25
+Metal,150,67,1,Mist,10.3,43
+Organic,150,62,7,Partly cloudy,21.3,35
+Paper,200,8,1,Sunny,24.1,24
+Glass,80,50,4,Sunny,35.1,22
+Glass,50,29,4,Sunny,20.2,19
+Glass,80,53,6,Mist,9.4,46
+Metal,80,35,7,Partly cloudy,20.2,35
+Metal,150,54,1,Sunny,19.8,34
+Organic,50,64,2,Sunny,34,30
+Paper,200,32,7,Partly cloudy,22.3,17
+Glass,200,63,3,Mist,10.1,43
+Glass,200,66,3,Sunny,21.5,22
+Metal,50,5,3,Sunny,24.2,17
+Metal,70,45,4,Sunny,35.1,23
+Paper,200,76,3,Sunny,24.3,13
+Metal,150,44,5,Mist,9.3,57
+Plastic,80,6,5,Sunny,14.4,38
+Paper,50,58,3,Mist,20.1,17
+Plastic,50,48,2,Sunny,34.4,19
+Plastic,50,66,3,Sunny,20.3,26
+Paper,150,17,3,Partly cloudy,3.1,38
+Glass,80,29,3,Partly cloudy,13.1,19
+Paper,50,60,2,Mist,16.3,14
+Paper,50,52,5,Sunny,31.9,12
+Metal,150,41,2,Sunny,14.1,13
+Glass,70,19,3,Partly cloudy,3.3,48
+Organic,70,52,7,Sunny,14,19
+Organic,200,67,4,Sunny,17.5,14
+Paper,50,3,7,Mist,33.3,26
+Plastic,80,0,7,Sunny,14.3,7
+Plastic,70,30,6,Mist,4.2,44
+Glass,70,31,5,Partly cloudy,14.3,28
+Plastic,150,36,7,Sunny,15.4,16
+Metal,200,43,6,Mist,32.2,28
+Plastic,70,62,5,Sunny,20,8
+Glass,70,13,5,Mist,7.1,42
+Plastic,70,79,6,Sunny,15.9,38
+Paper,200,47,2,Sunny,17,16
+Glass,50,9,1,Sunny,34.6,11
+Glass,80,0,6,Sunny,21.3,5
+Metal,80,65,4,Sunny,10.4,22
+Glass,80,8,1,Sunny,16.8,26
+Metal,80,65,4,Sunny,17.2,34
+Plastic,200,37,4,Sunny,30.3,13
+Metal,200,1,6,Partly Cloudy,18.4,12
+Glass,200,29,7,Sunny,6,32
+Metal,80,53,3,Partly Cloudy,16.2,27
+Paper,80,23,5,Sunny,18,28
+Metal,50,35,2,Sunny,30.4,15
+Metal,50,68,3,Sunny,22.3,11
+Plastic,80,53,6,Patchy rain nearby,5.8,57
+Paper,200,50,2,Partly Cloudy,13.5,59
+Plastic,150,9,2,Sunny,17.6,44
+Metal,200,67,5,Sunny,31.1,17
+Metal,50,32,1,Sunny,20.6,21
+Glass,80,0,4,Sunny,7.4,41
+Metal,50,12,7,Sunny,15.8,42
+Metal,70,41,7,Sunny,16.2,48
+Metal,70,57,4,Sunny,29.6,21
+Plastic,80,74,5,Sunny,17.6,28
+Plastic,200,54,2,Sunny,8.6,41
+Organic,150,25,1,Sunny,17.7,30
+Paper,50,37,4,Sunny,16.6,42
+Paper,200,58,7,Sunny,32.6,19
+Organic,150,44,6,Sunny,17,26
+Plastic,70,62,7,Sunny,8.3,40
+Metal,80,9,2,Partly Cloudy,18.2,28
+Plastic,200,70,1,Partly Cloudy,17.5,37
+Paper,70,16,1,Sunny,33,18
+Metal,50,14,6,Sunny,22,26
+Paper,200,4,1,Sunny,9.4,34
+Glass,80,54,4,Sunny,18.7,31
+Glass,80,4,5,Sunny,18.6,42
+Organic,70,34,7,Sunny,31.4,18
+Glass,200,68,7,Sunny,22.5,26
+Organic,50,76,3,Sunny,9.3,36
+Plastic,200,77,1,Sunny,20.4,24
+Paper,70,33,5,Sunny,18.4,42
+Metal,70,50,3,Sunny,32.5,17
+Metal,50,55,3,Sunny,22.8,32
+Organic,80,58,5,Mist,11.2,32
+Metal,150,16,3,Overcast,20.1,46
+Organic,80,37,2,Partly cloudy,23.2,40
+Paper,200,39,6,Sunny,32.1,28
+Glass,150,61,3,Sunny,23.2,25
+Glass,150,79,6,Light rain,9.2,57
+Paper,150,8,7,Sunny,17.3,42
+Glass,150,37,4,Partly cloudy,23.1,34
+Paper,50,59,1,Sunny,32.3,32
+Glass,150,71,4,Sunny,24.1,22
+Paper,150,6,3,Partly cloudy,12.3,24
+Metal,70,34,7,Sunny,19.3,28
+Glass,150,2,3,Partly cloudy,19.2,32
+Organic,200,46,5,Sunny,33.2,13
+Metal,70,68,3,Sunny,21.1,26
+Paper,200,9,3,Partly cloudy,11.2,32
+Paper,50,49,7,Sunny,18.2,39
+Glass,50,25,3,Partly cloudy,17.7,35
+Paper,50,4,1,Sunny,32.1,34
+Plastic,50,43,5,Sunny,26.2,23
+Plastic,150,25,2,Mist,6,65
+Organic,70,75,3,Partly cloudy,18.1,34
+Glass,200,42,7,Sunny,19.9,31
+Glass,200,9,3,Mist,34.4,22
+Plastic,150,43,7,Sunny,19,49
+Organic,150,25,7,Partly cloudy,7.2,49
+Glass,150,17,2,Sunny,16,42
+Paper,200,79,3,Sunny,21.4,20
+Plastic,50,20,5,Mist,34.3,22
+Plastic,200,4,3,Sunny,18.2,18
+Metal,80,12,1,Partly cloudy,7,31
+Metal,200,25,1,Sunny,16.3,36
+Plastic,50,73,3,Sunny,19.3,18
+Metal,150,5,7,Sunny,33.2,26
+Organic,80,56,4,Sunny,15.1,33
+Paper,70,60,3,Sunny,8.2,25
+Metal,200,44,2,Sunny,16,29
+Paper,80,20,1,Sunny,19.6,20
+Plastic,70,24,5,Mist,34,26
+Plastic,70,78,5,Sunny,14,21
+Metal,80,25,7,Mist,8.1,29
+Organic,70,53,5,Sunny,15.1,27
+Plastic,80,44,4,Sunny,17.9,18
+Paper,70,4,5,Sunny,33.4,30
+Metal,150,67,7,Sunny,17.3,12
+Glass,80,48,5,Mist,11,20
+Plastic,50,69,7,Sunny,15.7,19
+Plastic,200,52,5,Cloudy,15.1,21
+Metal,200,77,7,Sunny,33.4,14
+Plastic,80,80,6,Sunny,18.3,15
+Glass,200,65,6,Mist,7.3,39
+Organic,150,1,7,Partly cloudy,16.4,39
+Plastic,200,34,7,Partly cloudy,20.1,17
+Metal,80,38,3,Sunny,32.1,21
+Plastic,80,79,7,Sunny,19.1,9
+Metal,50,62,2,Partly cloudy,9.1,27
+Organic,80,49,3,Mist,12.1,82
+Metal,150,64,7,Partly cloudy,18.3,45
+Plastic,50,0,3,Mist,31,26
+Plastic,80,29,4,Partly cloudy,18.3,32
+Glass,80,35,1,Sunny,9.4,46
+Organic,70,6,3,Sunny,17.3,59
+Organic,50,7,3,Partly cloudy,17.6,64
+Plastic,70,2,7,Mist,32.2,20
+Organic,150,41,6,Partly cloudy,13.2,62
+Plastic,80,41,6,Mist,12.1,32
+Plastic,50,37,5,Sunny,18.2,49
+Metal,150,80,1,Sunny,20.2,44
+Metal,70,58,2,Mist,31,26
+Plastic,150,62,5,Partly cloudy,14.3,59
+Plastic,80,73,2,Mist,12.3,35
+Glass,80,49,5,Sunny,17,52
+Organic,200,43,4,Sunny,21.3,33
+Organic,50,64,1,Sunny,30.1,22
+Glass,200,50,2,Sunny,17.3,39
+Paper,80,56,2,Mist,13.1,28
+Metal,50,58,5,Light rain shower,13.2,69
+Metal,150,18,6,Sunny,22.8,27
+Metal,70,3,2,Sunny,33.8,12
+Organic,70,8,5,Partly cloudy,21,26
+Metal,200,30,7,Partly cloudy,11.2,47
+Paper,50,19,5,Mist,12,88
+Glass,80,76,1,Mist,22.5,41
+Paper,150,33,6,Sunny,31.9,14
+Glass,80,32,3,Moderate rain,14.2,77
+Plastic,50,32,2,Partly cloudy,12.2,30
+Metal,70,29,5,Sunny,16.1,68
+Metal,150,4,5,Sunny,17.6,42
+Metal,50,78,3,Sunny,32.3,24
+Paper,80,13,3,Sunny,16.2,39
+Glass,50,3,5,Sunny,11.3,32
+Organic,70,40,1,Sunny,17.3,55
+Glass,80,6,2,Sunny,19.5,36
+Organic,80,31,5,Mist,31,29
+Glass,80,70,1,Sunny,16.1,42
+Paper,200,35,2,Sunny,8.8,32
+Glass,70,66,3,Partly cloudy,17.1,55
+Plastic,200,53,3,Sunny,20.5,31
+Organic,150,76,2,Mist,31,27
+Metal,80,25,2,Sunny,18.2,28
+Metal,70,61,7,Partly cloudy,13.4,19
+Paper,200,6,3,Mist,17.2,48
+Paper,200,57,2,Sunny,22.2,27
+Metal,150,41,6,Mist,33.1,30
+Glass,200,6,6,Sunny,23.3,17
+Metal,70,7,5,Partly cloudy,10.2,29
+Glass,200,52,5,Sunny,18.1,52
+Organic,50,18,1,Sunny,20.5,28
+Organic,150,3,1,Mist,34.2,30
+Paper,80,62,1,Sunny,19.2,28
+Paper,80,36,5,Partly cloudy,6.1,56
+Glass,50,46,1,Sunny,17.4,59
+Organic,150,46,6,Sunny,19.4,30
+Metal,150,38,4,Mist,31,26
+Metal,80,4,4,Sunny,18.1,26
+Organic,150,50,1,Partly cloudy,6.4,61
+Glass,80,41,6,Partly cloudy,13.3,47
+Paper,80,16,4,Sunny,20.9,22
+Metal,200,65,1,Mist,28,42
+Organic,200,70,7,Sunny,18.1,22
+Metal,150,64,1,Partly cloudy,7.3,33
+Glass,80,59,6,Partly cloudy,17.3,32
+Paper,200,39,7,Sunny,23.9,13
+Plastic,50,73,3,Clear,29.3,58
+Metal,70,0,6,Sunny,19.4,21
+Plastic,150,14,1,Partly cloudy,8.3,31
+Plastic,80,57,3,Sunny,16.4,42
+Organic,50,28,1,Partly cloudy,20.8,21
+Organic,50,79,1,Sunny,30.3,59
+Glass,200,72,4,Sunny,21.3,12
+Organic,150,46,5,Sunny,7.3,33
+Glass,70,29,4,Partly cloudy,15.2,31
+Glass,70,24,7,Sunny,19.3,28
+Organic,50,44,7,Sunny,33.1,24
+Organic,200,71,6,Sunny,16.1,22
+Organic,150,18,2,Partly cloudy,8.3,27
+Glass,80,9,4,Partly cloudy,17,32
+Paper,70,25,7,Sunny,19.7,39
+Organic,80,65,5,Sunny,30.3,27
+Organic,50,78,1,Sunny,19.3,22
+Plastic,200,75,2,Partly cloudy,10.2,17
+Glass,200,22,4,Mist,17,36
+Organic,50,76,1,Mist,18.8,66
+Organic,80,24,3,Mist,33.2,21
+Plastic,150,24,2,Sunny,20.4,35
+Plastic,80,43,4,Partly cloudy,10.1,17
+Glass,80,10,2,Sunny,17.4,39
+Glass,50,47,5,Sunny,20.8,46
+Plastic,150,16,6,Mist,34.2,22
+Glass,70,70,2,Partly cloudy,21.3,28
+Plastic,80,59,1,Mist,10.2,40
+Plastic,200,62,7,Partly cloudy,17.3,39
+Glass,150,7,7,Sunny,21.4,31
+Organic,70,15,3,Sunny,30.1,33
+Paper,80,50,2,Overcast,17.2,48
+Metal,80,66,2,Light rain,5.3,81
+Organic,200,39,6,Sunny,19,35
+Glass,150,39,3,Mist,18.4,54
+Glass,50,9,7,Sunny,32.9,10
+Paper,70,44,2,Mist,16.1,68
+Paper,70,74,3,Partly cloudy,7.4,53
+Paper,70,20,1,Sunny,18.5,28
+Plastic,80,23,7,Sunny,20.4,23
+Plastic,80,23,3,Sunny,33.9,10
+Glass,80,74,2,Partly cloudy,17.1,59
+Organic,80,54,7,Mist,7,53
+Metal,200,39,4,Sunny,17.3,34
+Glass,80,61,3,Sunny,20.9,22
+Plastic,150,51,6,Sunny,31.2,29
+Paper,80,70,3,Partly cloudy,19.2,28
+Paper,50,6,4,Mist,9.3,40
+Metal,80,8,6,Sunny,17.3,32
+Paper,70,25,4,Sunny,20.6,20
+Plastic,80,31,5,Sunny,33.2,24
+Glass,70,8,6,Sunny,17.1,32
+Paper,70,68,4,Mist,10.3,32
+Metal,50,45,5,Sunny,19,26
+Plastic,200,60,6,Sunny,18.8,28
+Metal,50,11,5,Sunny,33.3,12
+Glass,70,61,2,Sunny,17.2,19
+Organic,70,4,2,Mist,9.2,34
+Organic,70,3,5,Sunny,18.3,24
+Paper,50,9,6,Sunny,17.7,24
+Metal,50,69,6,Sunny,32.7,12
+Metal,80,27,3,Sunny,20,14
+Organic,150,58,6,Sunny,9.1,32
+Organic,80,65,2,Sunny,19.2,24
+Paper,200,15,1,Sunny,20.3,26
+Glass,80,3,7,Sunny,33.2,14
+Plastic,200,30,4,Sunny,18.1,22
+Plastic,70,74,2,Sunny,11,16
+Organic,50,43,7,Partly cloudy,18.3,28
+Plastic,70,26,7,Sunny,21.3,17
+Paper,70,19,7,Sunny,32.2,49
+Glass,50,53,3,Sunny,18,18
+Metal,70,62,5,Sunny,11.4,20
+Glass,200,60,1,Sunny,20.2,28
+Organic,200,80,1,Sunny,23.2,16
+Paper,200,50,4,Sunny,34.7,11
+Plastic,200,72,7,Sunny,23.3,13
+Organic,50,5,5,Partly cloudy,11.4,22
+Glass,70,42,6,Overcast,21.3,31
+Glass,80,9,6,Sunny,22.1,34
+Metal,70,20,7,Sunny,33.7,18
+Glass,200,13,5,Partly cloudy,24,10
+Organic,200,55,1,Mist,10.3,22
+Organic,200,51,4,Partly cloudy,13.3,77
+Paper,150,8,4,Sunny,20.2,35
+Plastic,50,61,7,Sunny,33.5,16
+Metal,200,10,5,Partly cloudy,27.4,17
+Glass,70,29,3,Partly cloudy,5.3,61
+Metal,50,14,6,Partly cloudy,14,63
+Paper,80,7,3,Mist,19.1,23
+Organic,70,61,6,Sunny,33.9,9
+Paper,200,73,5,Overcast,18.2,24
+Organic,80,26,6,Partly cloudy,7,31
+Plastic,50,70,2,Light rain shower,9.4,93
+Glass,150,62,2,Sunny,20.3,22
+Plastic,80,28,5,Mist,34,25
+Glass,70,43,7,Sunny,18.2,22
+Glass,200,37,6,Overcast,2.1,60
+Organic,80,78,4,Partly cloudy,12.2,58
+Organic,150,63,3,Sunny,16.7,28
+Organic,200,55,3,Sunny,33,39
+Paper,80,48,6,Sunny,16.4,25
+Plastic,80,51,3,Partly cloudy,3.1,44
+Plastic,70,24,2,Partly cloudy,15.3,39
+Metal,150,15,2,Sunny,18.6,37
+Paper,80,43,1,Mist,33.1,11
+Plastic,70,8,3,Sunny,19.3,24
+Organic,80,80,3,Sunny,4.4,44
+Paper,150,57,2,Sunny,18.1,30
+Organic,50,58,5,Partly cloudy,16.7,48
+Paper,200,72,6,Sunny,33.1,21
+Glass,150,75,5,Overcast,22.3,23
+Metal,50,71,6,Mist,8.2,31
+Metal,70,68,1,Partly cloudy,20.1,21
+Paper,50,57,5,Light rain shower,13.7,90
+Paper,50,37,4,Mist,35.2,22
+Glass,70,29,2,Sunny,25.2,21
+Glass,70,79,4,Mist,4.3,81
+Glass,150,36,5,Sunny,18.3,64
+Metal,80,35,3,Partly cloudy,18.2,74
+Paper,70,63,5,Mist,34.3,30
+Metal,80,68,3,Mist,19,73
+Organic,50,16,2,Mist,5.3,70
+Metal,80,79,6,Sunny,15.3,36
+Metal,200,62,4,Mist,19.2,65
+Plastic,150,63,3,Mist,30.1,33
+Plastic,200,69,5,Partly cloudy,18.3,88
+Organic,70,51,2,Partly cloudy,9.1,29
+Organic,80,54,7,Sunny,16.2,36
+Plastic,200,62,5,Partly cloudy,16.4,41
+Glass,200,26,3,Mist,34.3,28
+Glass,200,30,3,Moderate rain,13.1,77
+Metal,150,13,3,Sunny,9,32
+Organic,80,9,6,Partly cloudy,12.1,62
+Metal,70,71,2,Moderate rain,12.2,71
+Glass,80,60,2,Sunny,34.1,28
+Organic,50,45,4,Moderate or heavy rain with thunder,17.3,77
+Plastic,200,41,4,Partly cloudy,6.2,70
+Plastic,50,68,7,Sunny,17.3,39
+Plastic,70,18,7,Sunny,19.1,52
+Metal,200,20,2,Sunny,34.8,8
+Plastic,150,24,7,Partly cloudy,22,57
+Paper,150,3,1,Partly cloudy,10.2,29
+Plastic,150,50,3,Sunny,18.2,32
+Paper,80,8,4,Sunny,19.2,34
+Glass,80,69,3,Sunny,32.2,16
+Organic,70,54,1,Partly cloudy,17.2,45
+Plastic,50,26,4,Sunny,12.1,22
+Glass,80,31,4,Partly cloudy,19.2,32
+Organic,150,65,3,Sunny,21.3,26
+Plastic,200,58,2,Sunny,31.1,43
+Glass,70,41,5,Sunny,21.2,18
+Glass,70,77,5,Mist,11.2,24
+Plastic,80,46,4,Mist,14.3,51
+Plastic,80,67,2,Sunny,18.6,63
+Paper,70,34,3,Mist,32,46
+Paper,80,68,3,Sunny,22.1,25
+Metal,70,21,5,Partly cloudy,13.1,33
+Organic,80,46,2,Partly cloudy,16.4,45
+Organic,200,37,5,Sunny,24.1,32
+Organic,200,65,2,Sunny,32.3,49
+Glass,70,41,7,Sunny,21.2,25
+Organic,70,52,7,Partly cloudy,11.3,28
+Glass,150,21,6,Partly cloudy,11.1,54
+Organic,70,71,5,Sunny,22.3,48
+Glass,200,58,7,Sunny,33.1,56
+Organic,150,33,1,Sunny,23.1,22
+Plastic,80,38,5,Partly cloudy,10,18
+Paper,200,4,3,Partly cloudy,11.4,40
+Plastic,200,29,5,Sunny,19.9,19
+Glass,150,36,3,Sunny,30.2,55
+Plastic,200,20,4,Sunny,20.4,32
+Glass,200,11,4,Partly cloudy,6.3,20
+Plastic,80,57,3,Partly cloudy,9.2,15
+Paper,80,35,6,Partly cloudy,14.1,32
+Glass,150,13,5,Sunny,32.1,52
+Metal,200,80,2,Partly cloudy,17,27
+Metal,50,53,1,Partly cloudy,1.2,21
+Organic,50,13,3,Sunny,10,13
+Plastic,80,79,5,Sunny,11.7,14
+Organic,80,39,6,Sunny,32,43
+Organic,70,46,6,Overcast,10.1,22
+Paper,70,32,1,Partly cloudy,4.2,13
+Organic,80,69,5,Sunny,12.3,13
+Glass,70,13,7,Partly cloudy,12.3,17
+Plastic,150,51,7,Mist,30.2,35
+Organic,80,64,7,Partly cloudy,13.3,12
+Paper,200,3,6,Partly cloudy,5.4,19
+Glass,200,56,6,Sunny,14.2,15
+Organic,200,33,4,Partly cloudy,16.8,14
+Glass,70,70,2,Mist,30,55
+Plastic,70,19,2,Partly cloudy,16.1,20
+Plastic,70,38,1,Sunny,5.3,16
+Paper,80,9,5,Partly cloudy,14.2,23
+Plastic,150,67,5,Sunny,17.4,15
+Glass,70,24,2,Mist,28.2,45
+Organic,50,36,6,Partly cloudy,16.1,15
+Glass,50,61,6,Partly cloudy,8.1,16
+Glass,80,40,2,Partly cloudy,16.3,22
+Metal,80,79,4,Sunny,17.1,26
+Glass,70,62,4,Sunny,31,24
+Metal,150,20,2,Sunny,19.2,24
+Glass,50,73,5,Partly cloudy,6.2,22
+Paper,200,80,7,Sunny,18.3,24
+Paper,150,54,6,Sunny,20.7,21
+Paper,50,64,7,Mist,31.4,38
+Plastic,200,3,3,Sunny,19.2,15
+Organic,80,37,4,Sunny,6.3,22
+Organic,70,63,2,Partly cloudy,18.2,24
+Paper,50,55,3,Sunny,16.8,27
+Paper,200,26,4,Sunny,32.1,46
+Metal,200,62,2,Sunny,19.3,13
+Plastic,70,38,7,Partly cloudy,9.1,18
+Paper,200,61,1,Partly cloudy,21.2,17
+Organic,50,71,2,Partly Cloudy,18,30
+Glass,200,75,7,Sunny,32.1,52
+Organic,80,4,2,Partly cloudy,18.1,34
+Plastic,70,10,7,Partly cloudy,11.4,13
+Organic,80,42,3,Overcast,14.4,77
+Glass,80,67,6,Patchy rain nearby,19.2,61
+Plastic,200,76,6,Sunny,31.3,66
+Glass,50,35,7,Sunny,23.2,38
+Plastic,200,18,6,Partly cloudy,13.4,26
+Paper,200,6,3,Partly cloudy,21.1,46
+Organic,70,71,2,Light rain shower,18.2,82
+Paper,200,3,1,Partly cloudy,32,63
+Glass,50,32,7,Overcast,22.3,57
+Plastic,70,35,7,Overcast,16.2,22
+Paper,150,6,2,Mist,19.4,78
+Organic,50,22,1,Light rain,17.2,96
+Metal,150,5,3,Partly cloudy,31,66
+Organic,80,48,4,Sunny,25.3,44
+Glass,50,59,7,Light rain,10.1,76
+Organic,200,16,2,Mist,20,73
+Glass,70,7,1,Mist,20.9,76
+Plastic,50,46,1,Partly cloudy,34,53
+Glass,200,74,2,Sunny,23.2,61
+Organic,80,74,2,Partly cloudy,12.4,62
+Organic,80,30,2,Mist,16.2,88
+Plastic,70,26,7,Sunny,26.6,37
+Organic,70,73,6,Sunny,32.1,67
+Plastic,80,14,1,Sunny,24.1,25
+Organic,70,36,7,Partly cloudy,15.3,55
+Plastic,80,52,1,Partly cloudy,19,68
+Paper,150,18,6,Partly cloudy,20.5,55
+Metal,200,34,7,Partly cloudy,32.3,67
+Glass,150,27,6,Partly cloudy,24.4,29
+Paper,150,50,4,Partly cloudy,16.4,39
+Organic,70,40,6,Mist,20.3,73
+Plastic,150,8,5,Partly cloudy,24.3,40
+Glass,50,25,2,Sunny,29,75
+Paper,70,73,3,Sunny,24.2,31
+Paper,150,30,7,Mist,17.2,34
+Plastic,150,14,3,Sunny,22.1,57
+Metal,50,78,7,Sunny,25.5,37
+Glass,150,3,7,Sunny,31.2,59
+Organic,70,28,1,Sunny,25.3,28
+Metal,200,0,7,Mist,18.2,28
+Paper,200,5,5,Clear,24.3,44
+Paper,50,46,5,Sunny,23,40
+Paper,150,23,7,Sunny,32.2,42
+Glass,150,56,5,Partly cloudy,23.2,31
+Glass,200,29,3,Sunny,19.2,24
+Plastic,50,61,3,Sunny,25.2,39
+Organic,80,74,3,Sunny,24.1,33
+Paper,200,80,5,Partly cloudy,29.1,70
+Metal,80,5,4,Sunny,26.1,20
+Metal,200,63,4,Sunny,20.4,18
+Metal,80,8,7,Partly cloudy,23.1,53
+Glass,70,22,5,Partly Cloudy,24.9,32
+Organic,200,70,6,Partly cloudy,31.3,63
+Plastic,200,19,2,Sunny,26.2,16
+Plastic,50,64,1,Mist,20,18
+Paper,200,39,4,Sunny,27.2,37
+Paper,50,44,6,Partly Cloudy,24.3,30
+Glass,50,11,6,Sunny,31.4,63
+Organic,150,45,7,Partly cloudy,23.2,33
+Organic,50,10,4,Sunny,22.3,13
+Organic,80,53,6,Sunny,27.1,30
+Paper,70,24,7,Sunny,24.1,36
+Metal,80,67,2,Sunny,31.1,63
+Plastic,80,68,2,Partly cloudy,28,22
+Paper,70,78,1,Sunny,23.3,10
+Metal,150,0,2,Partly cloudy,29.3,27
+Metal,200,16,2,Sunny,24.4,35
+Plastic,50,27,3,Sunny,31.4,59
+Glass,200,73,6,Sunny,30.2,18
+Paper,70,60,3,Partly cloudy,24.3,15
+Plastic,50,34,3,Partly cloudy,29.1,33
+Paper,200,51,5,Sunny,26.1,35
+Organic,150,26,6,Partly cloudy,30,66
+Organic,80,10,2,Sunny,32.3,15
+Plastic,70,29,2,Overcast,22.2,25
+Plastic,80,15,3,Partly cloudy,23.2,33
+Paper,150,28,4,Patchy rain nearby,25.4,49
+Glass,50,19,2,Sunny,31.4,59
+Organic,50,27,3,Partly cloudy,29.3,16
+Glass,50,72,4,Partly cloudy,15.1,67
+Plastic,50,39,3,Partly cloudy,17.2,55
+Paper,70,61,2,Patchy rain nearby,23.6,57
+Organic,200,0,2,Partly cloudy,31.1,63
+Metal,200,76,4,Partly cloudy,28.1,37
+Paper,70,79,1,Light rain,13.4,77
+Paper,70,74,2,Sunny,18.1,32
+Plastic,70,53,1,Partly cloudy,21.7,47
+Glass,200,60,3,Sunny,28.1,79
+Paper,70,52,2,Partly cloudy,26.2,48
+Metal,50,55,3,Partly cloudy,16.1,12
+Paper,150,77,4,Sunny,19.3,28
+Organic,200,73,5,Sunny,22.6,21
+Plastic,70,35,1,Partly cloudy,32.1,59
+Glass,80,39,2,Partly cloudy,17.2,45
+Metal,80,28,6,Partly cloudy,14.1,28
+Metal,150,71,3,Sunny,19.3,24
+Organic,70,22,7,Sunny,22.2,18
+Metal,150,29,6,Partly cloudy,32,63
+Metal,70,77,6,Sunny,20.3,18
+Paper,200,38,1,Partly cloudy,11.4,28
+Organic,80,60,4,Partly cloudy,22.1,23
+Metal,50,5,5,Sunny,23.3,17
+Organic,150,14,7,Sunny,32.3,56
+Glass,200,65,6,Sunny,21,11
+Organic,80,34,6,Partly cloudy,10.1,32
+Plastic,80,47,2,Partly cloudy,24.3,24
+Metal,80,49,4,Partly cloudy,26.2,12
+Glass,80,55,2,Partly cloudy,32.4,59
+Paper,200,47,4,Sunny,23.3,9
+Metal,70,72,5,Sunny,14.3,23
+Organic,50,80,1,Partly cloudy,26.1,34
+Plastic,150,39,5,Sunny,27.3,18
+Glass,80,11,2,Partly cloudy,28.4,74
+Organic,150,51,3,Sunny,26.2,13
+Metal,200,54,2,Partly cloudy,17.2,20
+Plastic,80,45,4,Partly cloudy,29.1,23
+Metal,150,80,4,Sunny,27.7,19
+Organic,70,11,5,Partly cloudy,31.4,71
+Plastic,50,19,3,Sunny,28.1,9
+Organic,50,37,7,Partly cloudy,22.1,17
+Glass,50,12,3,Partly cloudy,30.1,18
+Paper,150,16,3,Sunny,29.7,12
+Metal,70,44,1,Partly cloudy,32.2,63
+Metal,200,55,4,Sunny,30.3,7
+Organic,150,73,6,Partly cloudy,24.1,13
+Plastic,200,74,1,Overcast,26.3,18
+Glass,50,63,7,Sunny,29.2,42
+Paper,80,22,3,Partly cloudy,30.2,70
+Paper,50,36,7,Sunny,32.4,8
+Plastic,200,76,5,Partly cloudy,23,13
+Metal,50,15,3,Partly cloudy,25,54
+Glass,80,61,2,Sunny,33.1,17
+Paper,150,15,4,Sunny,30.3,66
+Glass,200,58,7,Partly cloudy,32.1,12
+Paper,150,69,4,Patchy light rain with thunder,25.3,18
+Metal,200,29,3,Partly cloudy,27.1,39
+Organic,70,55,5,Partly cloudy,31.4,32
+Organic,50,71,6,Partly cloudy,29.3,70
+Metal,200,9,2,Sunny,35,9
+Organic,200,41,2,Partly cloudy,25.4,18
+Glass,200,15,6,Partly cloudy,31.2,31
+Metal,150,48,7,Partly cloudy,29.7,32
+Plastic,150,49,7,Partly cloudy,28.2,79
+Organic,150,30,6,Sunny,35.3,9
+Metal,150,40,4,Partly cloudy,25.4,14
+Organic,200,16,7,Sunny,26.4,34
+Glass,150,45,6,Partly cloudy,28.2,44
+Plastic,200,13,7,Partly cloudy,28.1,84
+Paper,200,50,6,Sunny,36.4,9
+Plastic,50,7,2,Moderate or heavy rain with thunder,21.1,26
+Organic,70,34,6,Partly cloudy,28.4,28
+Glass,50,41,4,Partly cloudy,29.1,39
+Plastic,80,71,4,Partly cloudy,31.4,63
+Organic,150,6,5,Overcast,35.3,8
+Glass,150,51,6,Light rain,15.4,77
+Plastic,70,23,1,Partly cloudy,28.1,51
+Plastic,150,76,3,Partly cloudy,30.3,37
+Metal,80,37,2,Partly cloudy,30.1,70
+Plastic,70,59,3,Sunny,36.4,5
+Metal,50,61,2,Partly cloudy,23.4,25
+Paper,50,19,1,Partly cloudy,29.1,19
+Glass,50,4,1,Sunny,35.1,29
+Paper,50,27,3,Partly cloudy,30.1,70
+Plastic,50,64,7,Sunny,32.1,16
+Metal,70,61,3,Partly cloudy,25.3,12
+Plastic,200,63,4,Partly cloudy,31.3,24
+Glass,200,19,6,Sunny,33.6,22
+Paper,50,49,4,Sunny,30.1,62
+Metal,200,11,4,Partly cloudy,31,16
+Glass,50,8,2,Partly cloudy,25.2,18
+Plastic,70,32,2,Partly cloudy,33.1,32
+Glass,50,22,1,Sunny,32.9,26
+Plastic,200,7,4,Partly cloudy,31.2,63
+Glass,80,33,2,Sunny,33,16
+Organic,50,62,5,Sunny,27.3,12
+Organic,80,64,4,Sunny,35,27
+Metal,150,38,4,Sunny,39.1,12
+Plastic,80,34,7,Partly cloudy,28.2,74
+Glass,80,24,4,Sunny,35.3,14
+Metal,200,48,5,Partly cloudy,28,12
+Paper,50,58,6,Sunny,28.4,28
+Paper,200,67,1,Sunny,38.9,12
+Paper,200,22,7,Partly cloudy,29.2,66
+Glass,150,24,1,Overcast,38.1,7
+Organic,50,40,2,Partly cloudy,26.2,15
+Paper,200,13,1,Sunny,22,31
+Metal,50,1,6,Mist,30.1,27
+Paper,200,80,4,Partly cloudy,30.2,66
+Organic,80,27,7,Overcast,33.2,17
+Paper,150,54,3,Overcast,20.1,40
+Plastic,200,41,3,Sunny,22.4,29
+Organic,150,16,5,Mist,28.3,18
+Glass,50,54,6,Sunny,28.3,79
+Glass,200,16,3,Sunny,35.2,9
+Glass,50,66,6,Sunny,22.4,15
+Glass,70,24,3,Sunny,25.2,24
+Organic,70,4,3,Sunny,27.2,21
+Paper,80,19,4,Partly cloudy,30.2,75
+Metal,70,10,5,Partly cloudy,28.1,17
+Paper,70,36,3,Partly cloudy,26.4,6
+Paper,150,40,1,Overcast,22.2,38
+Plastic,80,19,4,Sunny,33.1,16
+Glass,50,57,1,Partly cloudy,31.1,66
+Paper,150,4,3,Sunny,34.1,9
+Organic,150,21,1,Partly cloudy,26.1,12
+Glass,200,9,5,Partly cloudy,18,45
+Metal,150,49,7,Mist,26.6,26
+Plastic,200,38,6,Partly cloudy,31.1,66
+Metal,80,64,5,Sunny,27.2,13
+Plastic,200,3,2,Partly cloudy,17.1,13
+Metal,200,18,5,Sunny,18.3,42
+Glass,70,11,6,Sunny,26.3,19
+Metal,200,55,5,Partly cloudy,30.2,70
+Metal,150,61,2,Sunny,26.1,15
+Glass,80,30,5,Sunny,14.4,33
+Metal,50,1,2,Sunny,22,33
+Paper,80,4,4,Sunny,26.4,23
+Paper,70,54,7,Sunny,28.3,66
+Organic,70,18,4,Sunny,25.2,17
+Organic,150,8,2,Partly cloudy,15.2,21
+Glass,200,21,7,Sunny,26.4,21
+Plastic,70,60,7,Sunny,27.2,24
+Paper,200,61,5,Partly cloudy,32.2,63
+Glass,80,68,6,Sunny,28.3,14
+Paper,150,29,7,Sunny,16.2,23
+Glass,200,70,2,Sunny,27.2,23
+Metal,80,16,1,Sunny,29.6,14
+Plastic,50,24,6,Partly cloudy,29.4,75
+Metal,50,20,6,Sunny,29.1,12
+Metal,200,36,4,Sunny,19.1,19
+Metal,50,30,5,Partly Cloudy,30,17
+Plastic,200,0,4,Sunny,30.1,16
+Plastic,200,36,1,Sunny,29.2,66
+Metal,200,72,7,Partly cloudy,30.3,12
+Paper,70,46,5,Partly cloudy,23.3,15
+Plastic,150,42,4,Partly cloudy,33.2,17
+Organic,70,50,3,Sunny,32.4,18
+Glass,80,12,7,Partly cloudy,31,66
+Glass,50,31,3,Overcast,29.3,15
+Metal,50,58,2,Partly cloudy,26,11
+Paper,150,13,5,Sunny,34.2,22
+Organic,200,15,5,Sunny,33.2,27
+Plastic,80,50,2,Partly cloudy,30.3,70
+Glass,50,62,2,Sunny,37.4,10
+Glass,200,1,2,Sunny,27.1,14
+Paper,200,20,2,Sunny,33,32
+Organic,80,12,6,Sunny,31.2,35
+Plastic,200,34,6,Partly Cloudy,32.4,51
+Glass,150,68,5,Sunny,36.1,5
+Paper,50,53,2,Sunny,27.2,17
+Metal,200,23,2,Mist,37.3,16
+Plastic,70,63,2,Sunny,39.9,11
+Metal,50,31,1,Sunny,29.8,59
+Metal,80,30,1,Sunny,38.3,5
+Metal,80,17,2,Partly cloudy,30.1,13
+Organic,80,8,3,Mist,29.2,31
+Organic,50,19,7,Sunny,42.7,7
+Glass,80,28,1,Partly cloudy,31.2,66
+Paper,70,28,7,Overcast,37.1,6
+Organic,50,51,7,Partly cloudy,29,16
+Organic,150,60,3,Mist,33.2,24
+Metal,70,26,4,Sunny,40.7,8
+Organic,50,19,1,Partly cloudy,28.3,79
+Glass,70,28,4,Sunny,39.3,7
+Metal,50,47,1,Partly cloudy,30.2,18
+Paper,200,55,1,Partly cloudy,31.3,26
+Metal,80,51,3,Sunny,35.8,21
+Metal,150,12,1,Partly Cloudy,27.1,84
+Paper,80,52,7,Sunny,39,5
+Paper,80,33,3,Partly cloudy,31.1,13
+Metal,80,16,7,Overcast,30,18
+Glass,200,20,7,Sunny,34.5,40
+Plastic,200,8,3,Partly cloudy,30.1,70
+Glass,80,17,2,Sunny,39.2,6
+Plastic,80,0,2,Overcast,26.3,23
+Paper,200,19,1,Sunny,33,20
+Paper,200,77,5,Mist,36.5,16
+Organic,70,34,3,Sunny,27,62
+Plastic,70,16,5,Overcast,37.3,6
+Metal,80,33,3,Partly cloudy,21.3,40
+Metal,50,10,4,Mist,34.2,25
+Metal,150,80,1,Mist,34.8,21
+Glass,70,76,6,Partly Cloudy,28.1,70
+Paper,50,37,7,Overcast,34.2,12
+Paper,70,72,6,Mist,28,23
+Metal,80,18,6,Mist,37.2,18
+Organic,80,56,2,Mist,37.1,17
+Glass,200,49,6,Partly cloudy,28.4,79
+Paper,50,23,3,Sunny,36.3,10
+Organic,80,16,3,Partly cloudy,29.1,16
+Paper,50,26,7,Mist,37,22
+Metal,200,60,6,Mist,38.9,15
+Metal,50,13,7,Partly Cloudy,27.3,79
+Organic,50,24,7,Sunny,38.2,8
+Paper,70,38,1,Partly cloudy,31.3,14
+Paper,150,39,5,Mist,34.2,23
+Plastic,50,42,5,Sunny,39.9,15
+Organic,70,22,7,Sunny,27.3,84
+Paper,200,66,3,Sunny,39.2,7
+Glass,50,57,7,Partly cloudy,29.1,16
+Organic,80,44,6,Overcast,36,29
+Plastic,50,23,7,Partly Cloudy,36.4,26
+Glass,80,33,5,Sunny,28.4,79
+Glass,70,1,7,Overcast,36.1,14
+Glass,70,58,5,Partly cloudy,30.3,16
+Plastic,70,22,6,Overcast,28,30
+Organic,200,61,7,Sunny,36.5,22
+Organic,200,29,6,Sunny,30.3,66
+Plastic,150,11,4,Sunny,36.2,9
+Organic,150,56,5,Patchy rain nearby,28.1,9
+Plastic,80,16,4,Sunny,27.1,34
+Organic,80,53,7,Sunny,34.2,15
+Paper,150,11,5,Partly cloudy,29,75
+Metal,200,51,5,Overcast,31.4,11
+Plastic,70,25,4,Sunny,24.1,18
+Paper,50,80,1,Sunny,32.3,18
+Organic,80,58,4,Sunny,34,14
+Organic,200,69,5,Partly cloudy,30.2,70
+Glass,70,15,5,Sunny,32.1,8
+Glass,200,68,5,Sunny,25.2,13
+Glass,70,32,2,Sunny,34.4,15
+Organic,200,45,7,Sunny,35.5,12
+Organic,200,66,1,Sunny,29.3,70
+Paper,50,61,5,Sunny,32.2,8
+Paper,50,77,2,Sunny,27.2,13
+Glass,70,43,3,Partly cloudy,36.1,16
+Organic,80,64,4,Sunny,38.7,10
+Organic,70,41,2,Partly cloudy,31.3,66
+Organic,200,45,3,Sunny,35.2,9
+Organic,150,50,7,Sunny,29.2,12
+Organic,150,19,1,Sunny,36.3,17
+Organic,70,57,2,Sunny,40.2,10
+Plastic,150,74,2,Sunny,28.1,79
+Metal,150,42,6,Sunny,37.3,6
+Metal,80,24,5,Sunny,31.3,10
+Paper,200,6,6,Sunny,39.3,12
+Paper,50,51,2,Sunny,39.1,12
+Paper,150,34,1,Partly cloudy,29,75
+Paper,80,15,3,Sunny,38.1,6
+Metal,80,16,4,Partly cloudy,31.3,10
+Paper,80,60,7,Partly Cloudy,36.3,16
+Metal,50,37,3,Sunny,42.3,6
+Plastic,150,80,6,Sunny,30.2,66
+Plastic,80,11,7,Sunny,39,5
+Metal,50,65,2,Partly cloudy,33,9
+Metal,150,3,5,Mist,33.2,26
+Metal,50,47,7,Sunny,42.2,8
+Organic,70,19,7,Partly cloudy,28.2,79
+Plastic,80,17,5,Sunny,41.4,5
+Paper,70,58,5,Partly cloudy,31.3,11
+Glass,200,19,1,Mist,31.2,27
+Glass,70,36,2,Sunny,38.2,12
+Paper,150,17,2,Sunny,28,74
+Plastic,150,12,4,Sunny,37.1,6
+Organic,50,7,7,Partly cloudy,27.3,18
+Glass,200,65,5,Sunny,30.3,29
+Paper,50,25,4,Mist,40.4,9
+Metal,70,79,1,Patchy light rain with thunder,22.4,88
+Metal,50,79,7,Sunny,38.3,7
+Glass,200,47,3,Sunny,28,10
+Paper,70,77,3,Partly cloudy,33.4,16
+Plastic,200,1,3,Sunny,34.5,21
+Paper,50,21,5,Partly Cloudy,28,74
+Organic,70,74,1,Sunny,34.3,12
+Glass,70,56,5,Sunny,26.1,13
+Glass,70,6,4,Sunny,34,12
+Glass,200,40,3,Mist,37.1,6
+Glass,200,48,6,Moderate or heavy rain shower,25.7,80
+Plastic,70,48,6,Sunny,33.3,8
+Organic,50,75,3,Sunny,31.2,8
+Metal,70,3,6,Sunny,40.1,14
+Metal,50,39,6,Sunny,36,20
+Organic,70,52,4,Partly Cloudy,26.3,74
+Organic,50,71,4,Sunny,35.3,7
+Organic,200,13,7,Sunny,34.3,13
+Plastic,200,15,7,Sunny,38.1,16
+Plastic,200,25,2,Sunny,38.4,19
+Paper,200,11,6,Partly cloudy,28.2,79
+Plastic,50,64,5,Sunny,39.3,5
+Metal,150,56,4,Sunny,34.3,8
+Paper,50,71,1,Sunny,37.1,7
+Paper,50,60,5,Sunny,39.9,14
+Plastic,80,43,2,Partly cloudy,23.1,89
+Plastic,200,49,7,Sunny,40.1,4
+Plastic,80,46,1,Sunny,35.3,7
+Plastic,50,14,7,Sunny,40.2,10
+Metal,50,77,2,Sunny,39.5,16
+Paper,80,59,2,Patchy rain nearby,27.3,70
+Organic,80,70,3,Sunny,41,6
+Metal,70,80,6,Sunny,33.1,14
+Paper,80,61,5,Sunny,40.1,8
+Glass,80,77,1,Sunny,41,15
+Organic,80,63,5,Partly cloudy,28.3,79
+Metal,80,53,7,Sunny,43.1,4
+Organic,70,28,3,Sunny,31.1,15
+Paper,200,6,1,Sunny,38.1,11
+Paper,80,32,7,Sunny,47.7,5
+Organic,70,31,6,Partly Cloudy,26.3,84
+Plastic,200,9,5,Sunny,44,4
+Glass,200,27,3,Sunny,30.2,21
+Metal,80,31,3,Mist,41.3,11
+Plastic,70,4,1,Sunny,42.1,14
+Paper,50,60,6,Patchy rain nearby,26.7,75
+Glass,200,80,2,Sunny,42.3,4
+Metal,200,18,3,Partly cloudy,27.1,25
+Plastic,80,76,6,Sunny,37.1,18
+Organic,80,41,2,Mist,41.8,8
+Glass,50,78,6,Patchy rain nearby,27.1,79
+Plastic,200,20,6,Sunny,40.1,4
+Glass,50,55,7,Patchy rain nearby,26.4,24
+Paper,150,27,3,Sunny,40.1,13
+Organic,70,42,7,Mist,42.3,6
+Paper,50,19,4,Partly cloudy,28.3,74
+Organic,80,65,6,Sunny,39,6
+Organic,80,20,1,Partly cloudy,27.1,20
+Glass,50,24,4,Sunny,40.3,15
+Organic,150,8,7,Sunny,42.6,8
+Glass,70,61,7,Partly cloudy,26.1,89
+Plastic,70,47,2,Sunny,40,5
+Organic,200,42,6,Sunny,29.2,14
+Paper,50,63,4,Sunny,34.3,30
+Metal,70,73,1,Sunny,44.5,6
+Paper,70,26,2,Partly cloudy,28.4,84
+Metal,50,35,4,Sunny,41.2,6
+Paper,150,48,2,Partly cloudy,31.1,13
+Organic,150,14,5,Sunny,34.3,25
+Organic,70,68,6,Mist,40.8,15
+Metal,200,11,1,Light rain,24.3,89
+Plastic,70,35,6,Sunny,42.2,5
+Organic,150,70,3,Sunny,31.1,13
+Paper,200,46,2,Sunny,32.4,32
+Paper,150,49,7,Mist,39.4,8
+Plastic,200,24,5,Sunny,27.3,84
+Organic,150,54,1,Sunny,38.3,8
+Paper,150,27,5,Sunny,32.1,8
+Paper,70,29,6,Sunny,35.2,12
+Glass,70,1,5,Sunny,38.1,7
+Metal,150,66,1,Partly cloudy,29.4,75
+Organic,80,77,3,Sunny,37.4,6
+Paper,200,8,6,Sunny,33,10
+Metal,200,1,6,Sunny,39.3,10
+Glass,70,43,7,Sunny,42.7,4
+Plastic,150,16,5,Partly cloudy,26,79
+Plastic,50,20,3,Sunny,39.1,5
+Paper,80,20,6,Sunny,34,5
+Organic,80,1,2,Sunny,35.1,18
+Metal,50,16,2,Sunny,43.5,6
+Plastic,80,71,5,Cloudy,27.2,74
+Metal,200,58,3,Sunny,40.4,5
+Plastic,50,13,6,Sunny,35.2,5
+Organic,150,24,6,Sunny,32.2,28
+Paper,50,62,5,Mist,39.2,9
+Plastic,50,34,2,Moderate or heavy rain with thunder,22.3,94
+Glass,70,76,6,Sunny,36.3,7
+Paper,80,24,7,Sunny,28.4,15
+Plastic,70,23,4,Sunny,33.2,24
+Paper,200,0,3,Sunny,38.3,11
+Metal,70,14,2,Patchy rain nearby,27.2,84
+Paper,80,31,1,Sunny,36.1,11
+Metal,70,17,7,Sunny,24.1,21
+Plastic,70,50,4,Mist,34.1,22
+Metal,200,14,7,Sunny,38.3,10
+Metal,70,54,1,Sunny,26.7,74
+Metal,50,36,7,Sunny,37.3,7
+Plastic,80,34,5,Sunny,25.3,19
+Plastic,80,57,7,Sunny,38.3,14
+Paper,200,14,2,Sunny,38.9,11
+Paper,80,5,1,Partly Cloudy,28.6,67
+Paper,200,73,6,Sunny,35.3,8
+Paper,70,34,1,Partly cloudy,25.2,18
+Metal,150,53,2,Sunny,38,15
+Metal,80,28,4,Sunny,39.5,11
+Plastic,50,26,1,Patchy rain nearby,26.6,78
+Organic,70,13,3,Sunny,38.3,7
+Organic,70,71,1,Patchy rain nearby,25.2,24
+Paper,200,60,6,Sunny,40.3,12
+Plastic,150,29,5,Sunny,42.2,7
+Plastic,200,18,2,Partly cloudy,28.3,79
+Paper,70,16,6,Sunny,39.1,6
+Paper,150,0,1,Partly cloudy,24.3,27
+Organic,70,50,5,Sunny,40,11
+Organic,50,48,3,Sunny,35.7,26
+Organic,150,50,4,Partly Cloudy,27.3,71
+Metal,50,77,2,Sunny,39.3,6
+Glass,70,62,4,Partly cloudy,27.1,21
+Organic,50,17,3,Sunny,43.1,9
+Paper,150,19,4,Sunny,41.2,10
+Organic,80,32,1,Cloudy,23.5,91
+Organic,200,69,7,Sunny,41.2,5
+Plastic,80,14,4,Sunny,28.3,20
+Paper,200,7,1,Sunny,40.2,16
+Plastic,80,17,7,Mist,40.9,20
+Plastic,80,24,7,Thundery outbreaks in nearby,24.3,94
+Plastic,200,69,7,Sunny,43.3,4
+Paper,70,16,6,Sunny,31.2,17
+Glass,200,50,7,Sunny,42.1,13
+Plastic,80,1,1,Sunny,36.4,46
+Paper,80,22,3,Partly cloudy,27.1,79
+Metal,200,36,7,Sunny,43.2,5
+Organic,50,7,7,Sunny,33.3,13
+Organic,150,71,3,Sunny,43.2,13
+Metal,150,44,5,Sunny,43.4,13
+Glass,200,26,4,Cloudy,27.1,84
+Plastic,200,55,6,Sunny,44.4,4
+Paper,200,70,6,Sunny,33.2,13
+Plastic,150,69,6,Sunny,43.2,10
+Metal,70,0,5,Sunny,46.7,7
+Organic,70,66,5,Patchy light rain with thunder,24.4,94
+Paper,50,57,6,Sunny,42.2,7
+Metal,50,80,2,Sunny,32.9,12
+Glass,200,67,6,Mist,42.2,16
+Plastic,150,72,2,Sunny,47.2,5
+Plastic,150,47,6,Partly cloudy,26.2,84
+Paper,50,3,6,Sunny,43.2,4
+Paper,150,75,6,Sunny,34.5,10
+Paper,80,68,4,Sunny,41.2,14
+Organic,70,15,4,Sunny,48.6,4
+Plastic,80,68,7,Partly cloudy,26.4,89
+Plastic,150,34,1,Sunny,44.3,3
+Organic,50,15,2,Sunny,33.2,9
+Paper,150,30,6,Sunny,40.1,8
+Plastic,70,42,6,Sunny,40.4,16
+Organic,200,44,4,Patchy rain nearby,26.4,74
+Organic,80,53,3,Sunny,44.1,4
+Organic,50,64,4,Sunny,33.2,10
+Metal,50,30,2,Sunny,38.1,11
+Paper,200,19,5,Mist,43.1,6
+Metal,50,14,6,Patchy rain nearby,26.3,79
+Paper,150,19,1,Sunny,41.1,5
+Plastic,70,28,1,Sunny,28,22
+Plastic,80,3,3,Sunny,38.1,14
+Paper,50,68,1,Mist,41.4,5
+Plastic,150,75,3,Partly Cloudy,28.1,66
+Glass,50,6,3,Sunny,39.1,5
+Plastic,50,72,5,Sunny,29.1,24
+Plastic,50,11,6,Sunny,39.2,15
+Organic,80,57,2,Sunny,42.5,5
+Paper,50,3,6,Partly cloudy,26.1,79
+Paper,70,3,5,Sunny,40.4,5
+Metal,50,4,4,Sunny,31.9,15
+Glass,150,18,5,Sunny,39.3,19
+Paper,100,72,2,Sunny,43.6,5
+Organic,100,77,1,Partly cloudy,22.2,100
+Glass,100,68,2,Sunny,39.1,4
+Metal,100,66,1,Sunny,32.7,16
+Organic,70,20,5,Sunny,40.2,13
+Paper,50,75,4,Sunny,43.4,5
+Organic,50,20,5,Partly cloudy,26.1,84
+Organic,50,8,1,Sunny,39.1,5
+Paper,100,23,3,Sunny,30.6,20
+Glass,100,79,7,Sunny,41,10
+Organic,150,15,6,Sunny,43.3,5
+Paper,70,95,1,Partly cloudy,26.1,94
+Organic,50,13,3,Sunny,40.2,5
+Plastic,100,41,5,Sunny,31.7,17
+Metal,70,11,3,Sunny,40.1,10
+Paper,150,56,1,Mist,44.8,6
+Paper,50,6,4,Partly cloudy,26.4,79
+Plastic,70,37,1,Sunny,41.2,4
+Paper,50,55,5,Sunny,29.6,22
+Organic,150,3,1,Sunny,42.4,6
+Paper,50,45,2,Sunny,40.6,15
+Plastic,150,94,6,Partly Cloudy,28.1,79
+Metal,50,39,7,Sunny,40.2,7
+Paper,70,6,7,Sunny,29.8,25
+Paper,150,8,7,Sunny,39.3,16
+Organic,70,27,7,Sunny,40.1,16
+Plastic,150,5,2,Moderate or heavy rain with thunder,22.2,94
+Glass,150,11,6,Sunny,40.2,5
+Paper,150,71,2,Sunny,31.6,21
+Paper,100,7,1,Sunny,44.8,6
+Paper,150,62,2,Sunny,40.5,17
+Paper,150,34,3,Partly cloudy,26,84
+Organic,50,15,5,Sunny,41.1,5
+Glass,150,56,5,Sunny,32.1,16
+Plastic,100,48,5,Sunny,41.2,11
+Paper,100,66,4,Sunny,45.7,5
+Paper,70,12,7,Partly cloudy,25.3,89
+Paper,70,61,6,Sunny,42.1,5
+Metal,150,1,4,Sunny,34,12
+Paper,50,82,2,Sunny,42,10
+Organic,50,11,6,Sunny,46.8,6
+Glass,50,47,2,Partly cloudy,27.1,79
+Paper,100,47,3,Sunny,41.3,5
+Metal,100,11,1,Sunny,36.4,10
+Glass,70,99,6,Sunny,42,11
+Organic,150,65,1,Sunny,47.1,7
+Organic,50,62,3,Partly cloudy,25.4,94
+Organic,50,79,2,Sunny,41.3,4
+Paper,150,57,6,Sunny,36,10
+Plastic,50,56,2,Sunny,36.3,18
+Metal,100,6,7,Mist,43.7,7
+Metal,70,52,5,Moderate or heavy rain with thunder,24.1,94
+Metal,70,89,6,Sunny,39.1,7
+Organic,150,44,4,Sunny,35.2,14
+Plastic,50,39,7,Sunny,38.3,14
+Paper,150,2,3,Sunny,42.2,7
+Plastic,150,16,6,Partly cloudy,25,94
+Paper,50,44,7,Sunny,39.1,7
+Paper,50,5,4,Sunny,35.4,14
+Plastic,150,53,5,Sunny,38.4,20
+Metal,50,79,6,Mist,42.7,8
+Metal,50,2,2,Partly cloudy,25.1,89
+Paper,100,23,1,Sunny,39.4,9
+Metal,100,5,6,Sunny,33,17
+Plastic,50,21,1,Sunny,38.5,9
+Metal,150,73,4,Sunny,41.1,10
+Plastic,50,80,2,Partly cloudy,25.3,89
+Organic,100,96,7,Sunny,39,9
+Organic,50,10,1,Sunny,34.2,15
+Metal,50,27,3,Sunny,36.3,14
+Glass,50,70,3,Mist,41.2,7
+Plastic,50,5,1,Partly cloudy,25.3,83
+Glass,150,0,6,Sunny,39.3,7
+Organic,50,56,3,Sunny,34.2,18
+Paper,150,98,3,Sunny,36.3,18
+Paper,70,36,4,Mist,39.6,10
+Metal,70,39,1,Partly cloudy,25.2,89
+Metal,50,50,7,Sunny,38.2,6
+Paper,150,76,4,Partly cloudy,30,24
+Metal,70,57,7,Sunny,39.4,20
+Plastic,70,41,2,Sunny,41.5,9
+Metal,50,76,4,Partly cloudy,25.1,89
+Glass,50,87,5,Sunny,37.4,7
+Glass,50,60,7,Sunny,31,22
+Organic,50,0,5,Sunny,40,22
+Organic,50,41,7,Sunny,39,20
+Glass,50,64,1,Partly cloudy,25,89
+Glass,100,25,6,Sunny,39.3,6
+Metal,150,1,7,Partly cloudy,31.3,22
+Glass,50,15,6,Mist,39,23
+Paper,70,22,2,Sunny,44.4,9
+Paper,150,66,3,Partly cloudy,24.3,94
+Organic,70,65,4,Sunny,40.2,7
+Paper,70,92,4,Partly cloudy,32,23
+Metal,150,25,4,Sunny,40.4,20
+Paper,70,57,4,Sunny,44.9,8
+Organic,100,22,5,Partly cloudy,26.3,84
+Glass,70,99,4,Sunny,40.1,6
+Organic,150,65,7,Sunny,33.2,19
+Metal,70,62,1,Sunny,44.9,11
+Glass,100,44,2,Sunny,45.2,7
+Organic,50,15,5,Partly cloudy,26.2,84
+Plastic,70,27,6,Sunny,41,5
+Glass,100,66,6,Sunny,34,19
+Glass,50,77,3,Mist,41.1,16
+Glass,70,33,1,Sunny,46.3,9
+Glass,70,50,6,Patchy rain nearby,22.3,93
+Paper,70,15,1,Sunny,41,5
+Glass,100,20,1,Patchy rain nearby,32.2,21
+Organic,50,80,2,Mist,44.2,14
+Paper,150,91,2,Sunny,45.2,8
+Plastic,70,27,3,Light rain,20.8,97
+Plastic,150,52,2,Sunny,42.3,5
+Glass,100,16,7,Sunny,31.1,19
+Plastic,70,55,1,Mist,43.4,19
+Organic,150,37,3,Sunny,46.8,8
+Glass,150,35,5,Light rain shower,25.2,89
+Plastic,150,6,2,Sunny,43.3,8
+Paper,100,0,1,Sunny,33.2,15
+Organic,150,97,1,Mist,41.4,22
+Glass,150,47,7,Sunny,47.9,4
+Organic,100,20,2,Partly cloudy,26.3,84
+Metal,70,79,7,Sunny,43.1,5
+Paper,50,25,2,Partly cloudy,35.2,11
+Glass,150,69,2,Sunny,45,9
+Paper,50,40,7,Sunny,47.3,10
+Plastic,100,27,3,Partly cloudy,25.1,83
+Organic,50,47,4,Sunny,44.4,5
+Plastic,150,68,5,Sunny,37.3,9
+Organic,100,4,5,Sunny,40.2,13
+Organic,50,92,3,Sunny,44.9,15
+Paper,70,36,3,Partly cloudy,25.4,83
+Paper,150,43,4,Sunny,42.3,6
+Organic,150,100,6,Partly cloudy,37.2,12
+Paper,150,37,4,Sunny,42.5,6
+Organic,70,71,2,Sunny,46,12
+Metal,70,26,1,Partly cloudy,24.2,89
+Glass,150,88,1,Sunny,42.4,7
+Organic,70,4,6,Sunny,37.2,12
+Glass,70,90,2,Mist,40.2,26
+Plastic,150,95,1,Sunny,43.7,9
+Metal,70,76,5,Partly cloudy,26.3,79
+Organic,50,59,7,Sunny,42.3,5
+Metal,150,42,5,Partly cloudy,37.1,11
+Glass,150,30,2,Sunny,39.2,28
+Organic,150,71,1,Sunny,45.3,7
+Glass,70,37,6,Patchy rain nearby,25.2,89
+Organic,70,71,4,Sunny,41.1,7
+Metal,100,19,5,Sunny,37.1,12
+Metal,50,33,6,Sunny,40.2,17
+Organic,50,33,5,Mist,45.3,7
+Paper,70,23,1,Partly cloudy,24.1,94
+Plastic,50,4,4,Sunny,41,8
+Glass,50,20,4,Sunny,36.2,8
+Glass,100,92,5,Sunny,42.4,14
+Metal,70,49,3,Sunny,46.3,6
+Paper,150,44,2,Moderate or heavy rain with thunder,23.2,83
+Plastic,50,54,3,Sunny,42.1,6
+Plastic,100,62,1,Sunny,35.2,10
+Organic,100,77,7,Sunny,42,18
+Glass,150,9,3,Sunny,46.1,9
+Glass,50,12,4,Light rain shower,22.8,94
+Plastic,70,79,5,Partly Cloudy,42.3,6
+Organic,70,63,7,Sunny,33.3,14
+Organic,50,15,7,Mist,40,23
+Glass,100,27,2,Sunny,46.4,8
+Plastic,70,67,3,Light drizzle,24.3,94
+Glass,70,3,7,Sunny,42.4,7
+Plastic,100,88,3,Partly cloudy,35.1,10
+Organic,150,76,3,Mist,41,19
+Organic,50,18,4,Sunny,46.9,6
+Glass,150,82,7,Overcast,24.2,100
+Organic,50,81,6,Sunny,42.3,6
+Paper,150,52,7,Sunny,35.4,15
+Paper,150,74,4,Sunny,46.1,12
+Glass,150,61,6,Sunny,45.9,11
+Glass,70,27,5,Partly cloudy,23,94
+Glass,100,91,6,Sunny,44.1,5
+Paper,70,5,5,Sunny,33.3,21
+Plastic,50,49,1,Sunny,46.1,13
+Plastic,70,10,6,Sunny,46.6,7
+Metal,150,19,3,Mist,24.3,94
+Organic,70,90,6,Sunny,43.1,6
+Organic,100,1,1,Sunny,35.4,16
+Paper,70,98,7,Sunny,43.2,15
+Glass,70,84,5,Sunny,48.8,5
+Plastic,100,72,6,Patchy light rain,24.2,94
+Glass,100,4,5,Sunny,44.1,5
+Paper,50,16,6,Sunny,37.2,12
+Organic,70,72,1,Sunny,42.1,16
+Paper,100,34,7,Sunny,41.8,19
+Plastic,100,78,3,Partly cloudy,26.1,79
+Glass,50,23,1,Sunny,43.3,5
+Organic,150,30,4,Partly cloudy,37.1,13
+Metal,150,47,7,Sunny,40.1,19
+Plastic,50,61,2,Mist,45.8,7
+Organic,70,67,4,Patchy rain nearby,23.4,94
+Glass,100,26,3,Sunny,45.4,5
+Paper,70,75,5,Sunny,35.2,14
+Plastic,70,71,6,Sunny,43.2,20
+Paper,100,3,5,Sunny,46.3,8
+Glass,70,93,6,Partly cloudy,25.1,89
+Organic,100,42,7,Sunny,41.2,7
+Organic,70,9,3,Sunny,34.1,8
+Organic,70,47,4,Sunny,41.7,19
+Plastic,150,61,7,Sunny,45.9,5
+Metal,50,12,7,Light rain,23,94
+Organic,70,45,1,Sunny,42,5
+Paper,150,55,6,Sunny,35.4,9
+Paper,50,7,2,Sunny,41.2,19
+Paper,100,31,5,Sunny,43.3,13
+Metal,50,32,6,Partly cloudy,25.1,89
+Plastic,50,38,2,Sunny,43.1,5
+Paper,70,100,6,Sunny,35.3,11
+Plastic,150,67,4,Sunny,43,13
+Paper,70,25,4,Mist,44.3,11
+Glass,150,29,3,Moderate or heavy rain with thunder,25.1,89
+Plastic,70,32,7,Sunny,42.2,8
+Organic,70,65,1,Sunny,36.4,10
+Plastic,50,0,3,Sunny,43.3,9
+Plastic,70,20,6,Mist,44.9,9
+Metal,70,79,6,Partly cloudy,23.2,94
+Glass,150,46,6,Sunny,42,9
+Paper,150,81,1,Sunny,35.3,13
+Metal,70,97,6,Sunny,42.2,13
+Paper,100,45,4,Mist,44.8,9
+Organic,100,87,1,Partly cloudy,24.3,89
+Glass,100,99,1,Sunny,42.2,8
+Plastic,100,48,2,Partly cloudy,34.1,15
+Metal,70,68,5,Sunny,41.3,14
+Paper,70,42,5,Mist,39.9,19
+Organic,50,41,3,Partly cloudy,24.2,94
+Paper,70,61,1,Sunny,42.3,8
+Organic,70,68,7,Sunny,35.2,11
+Plastic,70,98,2,Sunny,42.4,12
+Organic,100,87,6,Mist,39.2,37
+Organic,70,73,4,Light rain,24,94
+Glass,150,96,1,Sunny,42.2,10
+Organic,50,28,3,Sunny,34.1,14
+Paper,150,92,3,Sunny,44.9,11
+Organic,70,79,3,Sunny,41.1,41
+Plastic,70,82,7,Partly cloudy,25.1,94
+Plastic,50,56,7,Sunny,43.3,8
+Organic,50,0,2,Sunny,35.4,11
+Organic,70,54,2,Sunny,42.2,16
+Glass,150,43,1,Mist,41.4,38
+Organic,150,98,3,Light rain shower,21.9,96
+Paper,50,34,1,Sunny,44.3,9
+Plastic,50,73,4,Sunny,33.2,12
+Plastic,50,21,4,Sunny,45.2,11
+Plastic,50,91,3,Sunny,40.3,26
+Plastic,50,62,4,Patchy rain nearby,23.4,92
+Plastic,150,69,7,Overcast,43.3,12
+Metal,70,70,5,Sunny,34.3,14
+Organic,100,77,7,Sunny,44.4,11
+Paper,70,90,7,Mist,39.6,54
+Metal,50,59,2,Patchy rain nearby,23,91
+Paper,50,21,2,Sunny,44.4,8
+Glass,50,40,2,Sunny,34.3,16
+Organic,70,55,5,Sunny,44.1,9
+Glass,50,44,2,Sunny,41.7,30
+Plastic,70,15,2,Moderate rain,23.2,94
+Glass,70,29,4,Sunny,43.4,11
+Metal,70,94,2,Sunny,34.1,18
+Metal,100,77,7,Sunny,42,13
+Paper,100,50,7,Mist,48.2,7
+Glass,100,17,7,Partly cloudy,24.2,89
+Plastic,50,7,2,Sunny,43.1,11
+Metal,50,75,6,Sunny,32.2,24
+Glass,150,95,6,Sunny,41.3,22
+Metal,150,13,5,Sunny,45.8,7
+Paper,100,18,1,Partly cloudy,24.4,94
+Plastic,150,3,3,Sunny,43.2,5
+Organic,70,41,2,Sunny,32.2,24
+Paper,100,19,2,Sunny,45.2,8
+Organic,70,0,5,Mist,42.2,21
+Metal,150,42,4,Light rain,22.2,94
+Metal,100,37,7,Partly Cloudy,41.2,5
+Organic,100,72,6,Sunny,33.3,21
+Glass,150,88,6,Mist,40.3,18
+Plastic,70,64,6,Mist,42.1,35
+Organic,70,52,2,Partly cloudy,23.3,94
+Organic,100,92,1,Overcast,42.2,5
+Metal,50,37,7,Sunny,31.2,24
+Glass,150,31,1,Sunny,40.3,19
+Paper,100,49,6,Mist,45.1,5
+Plastic,150,96,4,Partly cloudy,24,89
+Organic,70,14,4,Overcast,41.2,6
+Metal,70,17,6,Sunny,32.2,24
+Glass,70,48,7,Sunny,39.1,24
+Organic,100,9,7,Sunny,43.2,14
+Glass,70,22,6,Partly cloudy,23.3,94
+Glass,150,28,4,Sunny,40.4,5
+Plastic,50,58,1,Sunny,35.3,15
+Plastic,100,51,5,Sunny,36.2,29
+Glass,50,96,7,Mist,41.9,17
+Plastic,150,54,7,Partly cloudy,25.2,79
+Glass,100,74,1,Sunny,39.4,8
+Plastic,150,21,7,Sunny,35.2,10
+Plastic,70,89,6,Sunny,40.3,18
+Paper,100,97,5,Sunny,44.2,12
+Organic,50,31,2,Partly cloudy,26.3,84
+Plastic,100,93,5,Sunny,41.1,7
+Metal,70,33,5,Sunny,35.3,7
+Organic,50,97,2,Sunny,37.3,27
+Organic,70,72,7,Sunny,41.4,13
+Glass,150,56,1,Partly cloudy,23.2,100
+Glass,50,60,7,Sunny,38.3,9
+Organic,100,97,1,Sunny,34.3,12
+Organic,70,47,1,Sunny,41.1,16
+Glass,70,10,7,Sunny,40.6,12
+Glass,100,87,6,Mist,23,100
+Plastic,150,70,4,Sunny,39.2,10
+Paper,70,94,3,Sunny,32.3,20
+Paper,100,87,6,Sunny,40.3,13
+Plastic,100,21,1,Sunny,42.1,11
+Paper,150,35,1,Partly cloudy,24,83
+Glass,70,37,5,Sunny,39.2,9
+Plastic,150,35,7,Sunny,34.2,16
+Metal,100,8,3,Sunny,38.2,20
+Paper,100,83,6,Sunny,40.4,19
+Plastic,70,91,7,Partly cloudy,24.2,89
+Metal,50,39,7,Sunny,39.1,9
+Glass,150,65,7,Sunny,33.3,12
+Organic,150,76,4,Sunny,38.2,16
+Glass,50,51,4,Sunny,43.1,9
+Metal,150,45,2,Light rain shower,23,94
+Organic,150,31,4,Sunny,39.3,7
+Organic,100,8,3,Sunny,33.1,8
+Paper,70,96,4,Sunny,37,26
+Paper,150,82,4,Mist,42.6,12
+Glass,50,65,6,Light rain,23.4,94
+Organic,50,32,5,Sunny,39.2,7
+Glass,50,31,4,Sunny,34.3,9
+Metal,70,12,4,Sunny,37.2,27
+Organic,100,35,4,Sunny,41.2,14
+Metal,100,79,2,Light rain,24.2,94
+Glass,70,5,4,Partly Cloudy,38.3,10
+Plastic,70,53,5,Sunny,32.3,17
+Plastic,150,2,5,Sunny,39.1,21
+Metal,150,62,6,Sunny,36.4,49
+Metal,50,77,6,Light rain shower,25.3,83
+Metal,70,32,4,Sunny,38.3,11
+Paper,100,9,1,Sunny,30,24
+Metal,150,26,4,Sunny,41.4,13
+Plastic,150,86,2,Sunny,40.4,21
+Glass,70,92,1,Mist,23,94
+Paper,150,99,1,Sunny,38.1,13
+Metal,50,78,3,Sunny,31.2,19
+Metal,150,1,5,Sunny,41.7,8
+Metal,50,15,4,Sunny,39.2,23
+Organic,70,58,3,Light drizzle,23.3,100
+Metal,150,83,7,Sunny,37.3,11
+Plastic,70,88,5,Sunny,32.1,12
+Organic,100,68,2,Sunny,40.5,13
+Paper,50,30,1,Sunny,39.8,23
+Organic,150,45,2,Light rain shower,24.3,89
+Organic,150,62,2,Sunny,38.1,11
+Organic,50,41,7,Sunny,32.2,10
+Plastic,100,61,2,Sunny,38.1,22
+Glass,70,57,1,Sunny,39.2,20
+Glass,70,62,4,Partly cloudy,24,94
+Glass,150,74,6,Sunny,37.4,14
+Paper,100,53,7,Sunny,30.2,17
+Glass,100,64,2,Sunny,39.4,17
+Metal,150,29,5,Sunny,38.2,25
+Organic,70,14,4,Cloudy,24.1,94
+Glass,70,2,2,Sunny,37.4,10
+Metal,70,0,7,Sunny,31.2,11
+Plastic,100,76,7,Sunny,37.4,22
+Plastic,50,59,4,Sunny,41.7,13
+Paper,70,54,1,Partly cloudy,25.4,83
+Organic,150,10,6,Sunny,37.1,9
+Plastic,150,30,3,Partly cloudy,33,9
+Plastic,50,98,2,Sunny,38.3,26
+Paper,100,38,1,Sunny,42.1,13
+Glass,150,56,6,Partly cloudy,24.1,89
+Glass,150,14,3,Sunny,38.2,8
+Plastic,100,98,2,Partly cloudy,32.3,12
+Organic,100,88,5,Sunny,39,14
+Metal,150,87,2,Sunny,41.5,13
+Plastic,70,88,3,Light rain shower,24.3,89
+Organic,100,71,5,Sunny,37.3,14
+Metal,50,2,4,Sunny,33.2,13
+Glass,50,43,7,Sunny,38,19
+Glass,150,11,3,Sunny,41.8,13
+Organic,70,8,6,Patchy light drizzle,23,92
+Glass,70,37,4,Sunny,36.3,21
+Glass,50,13,1,Sunny,33.2,12
+Organic,150,52,2,Sunny,38,19
+Paper,50,99,5,Sunny,42.7,13
+Paper,70,65,3,Patchy rain nearby,23.3,92
+Plastic,100,70,4,Sunny,38,14
+Paper,70,96,4,Sunny,34,12
+Organic,70,61,6,Sunny,40.1,15
+Glass,100,33,7,Sunny,44.2,11
+Plastic,50,90,1,Patchy rain nearby,24.1,89
+Metal,100,43,5,Sunny,40.2,7
+Glass,150,40,2,Sunny,33.3,13
+Glass,150,0,4,Sunny,38.3,19
+Glass,50,37,4,Sunny,44.4,9
+Plastic,70,87,4,Partly cloudy,24.3,94
+Paper,100,90,2,Sunny,41.2,4
+Paper,100,76,7,Sunny,35.1,8
+Plastic,100,71,7,Sunny,39.2,13
+Paper,150,64,6,Sunny,43.4,11
+Organic,70,25,5,Partly cloudy,26.4,84
+Plastic,150,41,2,Sunny,40,7
+Metal,150,76,2,Sunny,31.4,17
+Plastic,100,47,7,Sunny,36,18
+Organic,70,95,6,Sunny,40.1,14
+Paper,70,24,4,Patchy light rain with thunder,25,94
+Organic,100,76,4,Sunny,38.1,8
+Metal,70,69,4,Sunny,28.1,25
+Plastic,100,45,1,Sunny,37.1,12
+Paper,100,6,2,Sunny,40.4,14
+Paper,150,44,2,Mist,24.2,94
+Plastic,70,58,4,Sunny,37.1,10
+Paper,100,92,6,Sunny,27.2,23
+Plastic,100,87,4,Sunny,34.4,22
+Paper,150,95,7,Sunny,40.1,13
+Paper,70,77,1,Partly cloudy,24.2,89
+Plastic,100,66,4,Sunny,37.3,12
+Paper,100,74,2,Sunny,28.1,27
+Glass,150,6,3,Sunny,35.1,25
+Plastic,150,21,4,Sunny,38.6,13
+Glass,100,96,4,Mist,24.3,94
+Plastic,150,87,2,Sunny,35.1,13
+Plastic,150,68,3,Sunny,26.4,30
+Paper,100,5,1,Sunny,35.4,22
+Paper,150,29,7,Sunny,40.2,16
+Plastic,70,67,2,Partly Cloudy,23.1,94
+Organic,50,8,6,Sunny,37,7
+Glass,100,30,5,Sunny,26.3,30
+Glass,50,48,1,Sunny,38,13
+Glass,100,38,7,Sunny,38.2,11
+Glass,100,31,1,Partly Cloudy,25.1,89
+Metal,150,6,7,Sunny,35.3,9
+Glass,150,81,4,Sunny,26.3,30
+Organic,150,41,4,Sunny,39.3,12
+Plastic,150,32,6,Sunny,39.9,11
+Organic,70,15,6,Partly cloudy,25.3,89
+Organic,70,44,2,Sunny,37.1,7
+Paper,150,16,6,Sunny,28.2,20
+Organic,70,86,4,Partly cloudy,40.3,11
+Paper,70,54,1,Sunny,42.6,10
+Paper,150,10,2,Partly cloudy,25.3,89
+Organic,100,33,7,Sunny,38.3,7
+Metal,100,10,5,Sunny,31.2,13
+Organic,70,6,1,Sunny,36.4,21
+Organic,50,57,5,Mist,40.7,13
+Organic,150,38,6,Partly Cloudy,25.3,87
+Organic,70,39,2,Sunny,39.4,7
+Metal,50,49,2,Overcast,27.1,13
+Metal,70,14,5,Sunny,28.2,25
+Paper,150,67,4,Mist,37.1,25
+Organic,100,22,6,Partly cloudy,23.2,94
+Glass,50,45,3,Sunny,41.1,7
+Glass,100,2,1,Sunny,23.1,25
+Organic,70,61,6,Sunny,29.1,25
+Metal,50,22,1,Partly Cloudy,34.3,21
+Metal,70,90,5,Partly Cloudy,24.4,94
+Organic,100,46,1,Sunny,38.2,10
+Glass,100,38,6,Sunny,23.3,25
+Organic,100,63,4,Sunny,27.2,32
+Organic,150,44,4,Mist,35.2,21
+Paper,100,66,6,Partly cloudy,23.3,94
+Organic,150,61,7,Sunny,35,13
+Paper,100,4,5,Sunny,23.1,27
+Paper,50,89,3,Sunny,28.2,23
+Paper,100,98,1,Sunny,34.2,19
+Plastic,70,9,6,Patchy rain nearby,24.1,89
+Glass,50,16,2,Sunny,34,11
+Paper,70,36,5,Patchy rain nearby,23.1,27
+Paper,70,97,7,Sunny,30.2,19
+Metal,70,22,3,Sunny,34.1,13
+Glass,100,90,5,Partly Cloudy,24.3,89
+Paper,100,88,4,Sunny,33.3,10
+Paper,70,55,7,Sunny,22.2,23
+Glass,70,97,7,Sunny,32.4,16
+Metal,150,44,3,Sunny,34.8,12
+Metal,150,53,7,Moderate or heavy rain with thunder,23.1,89
+Plastic,50,7,5,Sunny,33.3,9
+Paper,100,44,4,Sunny,24.4,21
+Glass,150,7,5,Sunny,35.2,8
+Organic,150,87,4,Sunny,37.5,8
+Glass,70,50,2,Cloudy,24.2,94
+Metal,150,33,1,Sunny,37.2,6
+Paper,150,39,2,Sunny,26.2,18
+Paper,50,28,7,Sunny,31.3,26
+Organic,150,43,3,Sunny,35.4,34
+Glass,50,8,7,Partly cloudy,25.4,94
+Glass,150,2,6,Sunny,37.3,8
+Metal,50,49,5,Sunny,27,14
+Paper,70,55,6,Sunny,34.1,14
+Organic,150,100,1,Sunny,36.3,25
+Metal,70,83,6,Partly cloudy,26.2,89
+Metal,50,51,6,Sunny,35.3,17
+Organic,50,27,7,Sunny,29.3,11
+Glass,150,55,7,Sunny,34,18
+Organic,70,64,2,Mist,37.6,12
+Metal,70,63,5,Mist,23.1,94
+Plastic,100,20,5,Sunny,35.2,11
+Glass,50,92,5,Sunny,28.2,10
+Metal,50,8,1,Sunny,31.3,17
+Organic,70,26,3,Sunny,37.2,13
+Organic,70,60,3,Partly Cloudy,25.6,86
+Organic,50,70,1,Sunny,35.2,9
+Paper,70,81,4,Sunny,25.1,26
+Glass,50,93,3,Sunny,32.1,30
+Metal,50,70,6,Mist,35.8,16
+Metal,70,61,4,Mist,22.4,100
+Paper,100,67,7,Sunny,34.4,9
+Plastic,150,93,6,Sunny,22,31
+Metal,150,95,5,Sunny,28.2,35
+Metal,150,15,5,Sunny,30.4,28
+Organic,100,44,2,Patchy rain nearby,22.1,94
+Glass,50,87,5,Sunny,29.1,19
+Glass,100,53,3,Sunny,24.1,27
+Paper,150,67,6,Sunny,29.9,22
+Paper,70,59,2,Sunny,31.8,23
+Glass,70,65,5,Partly Cloudy,23.3,100
+Paper,50,8,4,Sunny,29.4,20
+Plastic,150,80,7,Sunny,26.4,20
+Plastic,50,0,5,Sunny,28.2,28
+Plastic,70,20,4,Sunny,32.1,21
+Glass,150,20,6,Sunny,23,94
+Organic,150,33,5,Sunny,27.2,17
+Organic,50,48,3,Sunny,22.1,29
+Glass,100,12,4,Sunny,28.2,27
+Plastic,50,73,1,Sunny,31.1,17
+Paper,50,47,7,Partly cloudy,22.4,94
+Paper,50,88,3,Sunny,28,15
+Metal,50,19,7,Sunny,22.1,19
+Paper,150,15,3,Sunny,29.2,22
+Organic,100,22,2,Sunny,32.1,14
+Metal,150,47,6,Mist,22.3,94
+Glass,50,70,2,Sunny,27.3,9
+Plastic,50,83,7,Sunny,25.2,14
+Glass,100,97,4,Sunny,32.1,24
+Paper,50,44,6,Sunny,36.3,7
+Plastic,70,30,4,Partly Cloudy,23.7,85
+Organic,70,7,3,Sunny,31.2,9
+Metal,150,79,1,Sunny,27.2,12
+Plastic,50,0,1,Sunny,31.3,24
+Glass,150,8,5,Sunny,35.9,13
+Paper,100,63,2,Patchy rain nearby,24,94
+Paper,70,92,3,Sunny,31.4,8
+Paper,100,20,5,Sunny,28.1,10
+Organic,70,87,1,Sunny,29.3,27
+Metal,50,13,2,Mist,34.9,16
+Metal,50,56,4,Partly cloudy,24.1,89
+Metal,70,53,2,Sunny,33.2,6
+Metal,150,81,3,Sunny,28.2,10
+Glass,70,17,7,Sunny,31.7,24
+Glass,150,7,7,Sunny,34.3,19
+Glass,150,100,2,Moderate or heavy rain with thunder,21.1,100
+Organic,70,12,7,Sunny,33.4,8
+Metal,70,40,2,Sunny,25.1,13
+Metal,150,13,3,Sunny,27.1,26
+Paper,70,52,2,Mist,30.6,23
+Paper,150,46,4,Partly Cloudy,24.1,83
+Metal,50,50,2,Sunny,30.3,16
+Paper,150,51,3,Sunny,27.2,9
+Paper,70,41,6,Sunny,28.3,25
+Organic,100,35,3,Sunny,30.4,19
+Organic,100,30,2,Partly Cloudy,22.3,94
+Organic,70,65,6,Sunny,30.1,17
+Metal,70,25,3,Sunny,27.3,10
+Paper,50,35,6,Sunny,26.1,34
+Plastic,70,46,6,Sunny,32.2,20
+Metal,100,89,5,Partly Cloudy,24.2,89
+Organic,100,23,3,Sunny,31.1,18
+Glass,70,20,3,Sunny,26.2,13
+Organic,150,60,3,Sunny,27.3,25
+Glass,70,15,4,Mist,32.2,22
+Glass,150,24,6,Sunny,25.4,83
+Paper,70,39,3,Sunny,32.3,11
+Plastic,100,62,7,Sunny,25.2,13
+Metal,100,90,5,Sunny,27.3,25
+Plastic,50,30,2,Sunny,30.4,16
+Metal,150,50,6,Sunny,25.3,89
+Plastic,100,15,2,Sunny,28,12
+Organic,150,14,1,Sunny,26.3,14
+Plastic,100,78,3,Sunny,30.3,22
+Glass,50,7,2,Sunny,32.4,18
+Glass,150,62,5,Sunny,25.3,89
+Paper,100,84,3,Sunny,29.3,16
+Paper,100,70,1,Sunny,26.1,12
+Organic,50,36,4,Sunny,32.4,16
+Paper,50,3,7,Sunny,34.2,15
+Plastic,70,17,7,Mist,25,89
+Metal,50,93,6,Sunny,28.3,10
+Plastic,70,42,4,Sunny,23.4,15
+Plastic,100,98,1,Sunny,31.3,21
+Glass,100,43,3,Sunny,34.1,15
+Metal,70,35,4,Sunny,24.1,78
+Organic,100,79,6,Sunny,31.4,12
+Paper,50,32,7,Sunny,22.1,23
+Paper,70,89,5,Sunny,28.3,27
+Plastic,100,24,1,Sunny,33.2,17
+Glass,100,29,7,Sunny,26.2,94
+Organic,50,34,1,Sunny,30,13
+Glass,150,40,3,Sunny,23,17
+Organic,150,19,3,Sunny,26.1,45
+Paper,100,11,1,Sunny,31.9,16
+Plastic,100,76,7,Sunny,26.2,89
+Glass,70,78,1,Sunny,30.4,12
+Paper,70,24,7,Sunny,24.2,13
+Metal,150,66,4,Sunny,27.2,39
+Plastic,100,66,7,Sunny,30.3,27
+Glass,150,45,1,Sunny,26.2,79
+Organic,70,25,1,Sunny,29.2,14
+Organic,100,84,5,Sunny,25.1,14
+Paper,70,2,5,Sunny,28.3,40
+Metal,70,97,1,Sunny,31.4,26
+Plastic,70,41,4,Sunny,27.3,79
+Plastic,70,34,1,Sunny,30.1,17
+Glass,50,59,3,Sunny,23.1,17
+Glass,150,6,4,Sunny,29.3,29
+Glass,100,70,2,Sunny,32.3,19
+Paper,50,33,3,Sunny,25.4,89
+Organic,70,14,2,Sunny,30.3,14
+Paper,150,49,2,Sunny,25.4,14
+Organic,50,5,3,Sunny,31.9,20
+Metal,150,28,4,Sunny,32.6,16
+Glass,50,8,3,Partly cloudy,26.4,89
+Organic,50,10,7,Sunny,29.4,13
+Paper,150,68,7,Sunny,24.3,14
+Glass,100,71,6,Sunny,28,23
+Organic,100,22,7,Sunny,33.6,11
+Paper,150,17,7,Sunny,26.2,84
+Metal,100,13,5,Sunny,29.1,11
+Metal,150,12,3,Sunny,24.1,14
+Glass,50,100,7,Sunny,26.3,39
+Organic,100,13,6,Sunny,30.4,18
+Paper,100,22,2,Sunny,26.4,89
+Glass,70,51,3,Sunny,28.3,10
+Organic,50,52,7,Sunny,23.1,17
+Plastic,100,30,3,Sunny,27.2,42
+Glass,50,29,5,Sunny,29.9,25
+Organic,50,38,6,Sunny,26.1,84
+Metal,70,50,7,Sunny,28.4,12
+Metal,150,51,5,Sunny,24.4,15
+Organic,70,58,5,Sunny,27.4,37
+Metal,70,68,1,Sunny,29.8,26
+Glass,50,85,2,Sunny,25.4,89
+Metal,150,58,6,Sunny,29.4,15
+Paper,100,98,3,Sunny,25.1,16
+Paper,100,58,2,Mist,26.2,34
+Glass,70,19,4,Sunny,30.2,23
+Plastic,150,64,5,Mist,26.2,89
+Metal,150,75,7,Sunny,30.3,13
+Plastic,100,95,1,Sunny,24.2,13
+Paper,50,46,6,Mist,25.2,34
+Glass,50,14,2,Sunny,30.6,19
+Glass,150,58,3,Partly Cloudy,26.2,89
+Glass,150,19,1,Sunny,29.2,12
+Organic,70,22,3,Sunny,21.4,25
+Organic,150,78,1,Sunny,28.6,20
+Organic,100,18,4,Sunny,30.4,18
+Plastic,150,97,4,Partly Cloudy,26.3,89
+Metal,150,97,5,Sunny,27.3,13
+Plastic,100,24,1,Sunny,21,26
+Organic,70,12,4,Sunny,22.2,33
+Plastic,70,2,4,Sunny,27.6,20
+Glass,150,17,5,Partly Cloudy,26.2,94
+Paper,70,99,4,Sunny,26,14
+Metal,50,86,5,Sunny,16.3,36
+Glass,150,65,2,Sunny,21.2,35
+Organic,50,50,6,Sunny,26.9,13
+Glass,150,36,2,Sunny,25.1,89
+Paper,70,37,7,Sunny,25.2,11
+Paper,70,35,2,Mist,18.2,32
+Glass,50,0,6,Sunny,22.2,22
+Glass,50,100,1,Mist,25.7,15
+Organic,150,48,2,Sunny,26.3,84
+Plastic,50,7,2,Sunny,25.3,8
+Glass,50,71,2,Sunny,15.3,33
+Metal,50,3,1,Sunny,23,29
+Metal,150,75,5,Sunny,26.7,14
+Plastic,150,22,6,Sunny,26.2,84
+Metal,100,96,4,Sunny,24.2,9
+Organic,70,10,6,Sunny,16,29
+Paper,50,47,4,Mist,24.2,21
+Plastic,100,60,3,Sunny,25.4,17
+Glass,100,87,3,Sunny,27.1,84
+Plastic,50,6,5,Sunny,24,7
+Paper,100,84,6,Sunny,16.1,27
+Paper,150,37,1,Mist,26.2,20
+Metal,100,94,1,Sunny,25.2,19
+Glass,100,71,1,Sunny,26.1,89
+Organic,70,83,7,Sunny,25.4,11
+Metal,50,47,6,Sunny,17.2,25
+Plastic,70,38,7,Sunny,28.4,15
+Organic,50,11,5,Sunny,27.1,13
+Glass,50,0,6,Sunny,26.1,84
+Organic,100,20,4,Sunny,25.3,10
+Plastic,50,40,4,Mist,19.1,21
+Organic,70,43,2,Mist,23.1,27
+Glass,150,66,7,Partly Cloudy,27.3,18
+Metal,50,70,4,Sunny,25.2,94
+Organic,70,9,4,Sunny,25.1,9
+Paper,100,70,5,Sunny,19.2,19
+Glass,100,50,1,Mist,23.3,27
+Plastic,50,98,6,Mist,24.1,61
+Plastic,70,80,1,Sunny,24.3,74
+Glass,50,52,1,Sunny,25.1,8
+Glass,50,2,2,Sunny,19.2,19
+Paper,100,97,5,Sunny,24.2,25
+Glass,50,0,7,Mist,26.6,17
+Glass,150,9,5,Sunny,25.2,83
+Paper,100,6,3,Sunny,24,13
+Organic,100,78,6,Sunny,15.2,27
+Plastic,100,52,3,Sunny,21.3,23
+Plastic,150,95,2,Sunny,23.8,18
+Glass,50,21,2,Sunny,26.1,84
+Organic,150,48,7,Sunny,22.2,14
+Metal,150,53,6,Partly cloudy,19.2,15
+Organic,50,69,6,Mist,20.4,37
+Plastic,70,82,2,Mist,26.8,31
+Plastic,50,96,2,Sunny,25.4,83
+Organic,50,84,4,Partly Cloudy,22.3,14
+Metal,50,42,7,Sunny,20,14
+Glass,70,74,1,Mist,21.2,28
+Organic,50,10,7,Sunny,24,59
+Organic,150,91,5,Sunny,22.1,88
+Glass,100,39,7,Sunny,23.4,20
+Plastic,50,61,4,Partly cloudy,18,14
+Metal,150,99,1,Sunny,25.7,25
+Paper,70,66,2,Mist,24.7,62
+Paper,150,57,5,Sunny,22.2,94
+Organic,150,76,5,Partly Cloudy,24.1,14
+Metal,70,19,5,Overcast,16.2,17
+Glass,70,70,6,Light rain shower,19.4,83
+Organic,100,21,1,Mist,24.8,55
+Plastic,50,34,7,Mist,25.2,61
+Plastic,150,19,1,Sunny,25.2,17
+Glass,50,49,6,Mist,18.2,20
+Paper,100,15,4,Mist,19.2,78
+Glass,100,88,7,Mist,27.2,26
+Paper,100,65,6,Mist,24.2,69
+Plastic,150,25,4,Sunny,26.2,17
+Plastic,50,76,2,Mist,16.2,36
+Paper,150,20,7,Mist,19.2,68
+Paper,100,31,7,Mist,23.6,70
+Glass,70,90,6,Sunny,23.3,57
+Organic,100,37,1,Sunny,26,18
+Organic,50,85,5,Sunny,16.1,23
+Paper,50,100,5,Sunny,16.2,63
+Metal,150,61,2,Sunny,21.8,31
+Organic,50,82,3,Sunny,24.4,74
+Paper,100,5,7,Partly Cloudy,25.1,19
+Paper,100,18,3,Sunny,16.4,18
+Metal,70,12,7,Mist,15.1,67
+Paper,70,79,6,Sunny,17.3,42
+Plastic,150,31,4,Sunny,23,83
+Glass,70,56,7,Sunny,22.4,20
+Metal,70,48,7,Mist,16.1,22
+Organic,150,20,3,Sunny,14.1,63
+Glass,70,4,6,Sunny,21.7,24
+Metal,50,0,4,Sunny,25.3,74
+Plastic,100,81,7,Sunny,22,23
+Paper,50,89,3,Sunny,16.2,20
+Metal,50,71,4,Sunny,20.7,18
+Glass,100,63,4,Sunny,20.6,25
+Glass,100,21,1,Sunny,26.4,74
+Organic,50,3,1,Sunny,22.2,20
+Plastic,50,81,4,Mist,16.2,18
+Metal,50,90,4,Sunny,18.4,39
+Metal,100,21,3,Sunny,20.9,29
+Glass,70,17,2,Sunny,26.1,79
+Metal,100,44,3,Sunny,21.1,23
+Glass,150,32,6,Mist,17.1,17
+Glass,100,22,6,Sunny,13,51
+Organic,100,49,1,Sunny,19.7,25
+Paper,100,54,2,Sunny,23,83
+Glass,50,64,7,Sunny,16.3,18
+Plastic,150,3,1,Mist,14.2,21
+Paper,100,52,6,Sunny,17.2,52
+Plastic,50,5,7,Sunny,23.7,19
+Organic,70,30,3,Sunny,22.1,78
+Glass,70,18,3,Partly Cloudy,21.4,13
+Plastic,100,57,7,Mist,15.1,18
+Metal,100,87,3,Partly cloudy,17,55
+Paper,150,54,3,Mist,24.6,18
+Plastic,150,4,3,Sunny,24,65
+Glass,100,13,6,Sunny,22.1,19
+Paper,100,5,1,Mist,13.4,19
+Plastic,70,66,4,Mist,18.3,45
+Organic,50,10,1,Mist,20.2,22
+Glass,70,64,1,Mist,22.2,57
+Paper,150,85,5,Partly Cloudy,19.3,30
+Organic,100,28,4,Mist,15.2,20
+Plastic,100,34,2,Sunny,17.1,45
+Metal,100,34,7,Sunny,21.4,26
+Organic,50,5,3,Sunny,26.5,34
+Plastic,150,77,5,Sunny,23.1,23
+Glass,150,77,7,Mist,13.2,26
+Metal,70,63,2,Sunny,19.5,34
+Metal,150,79,6,Sunny,21.8,33
+Plastic,50,84,3,Sunny,25.1,83
+Plastic,100,92,7,Sunny,22.3,22
+Metal,70,44,4,Mist,13.1,28
+Plastic,150,70,3,Mist,14.1,51
+Paper,150,53,6,Mist,19.4,33
+Organic,70,70,1,Sunny,23.3,78
+Plastic,50,6,4,Sunny,19,24
+Organic,150,59,7,Mist,12.4,28
+Plastic,50,42,2,Mist,16.1,55
+Organic,100,94,4,Sunny,20.2,34
+Organic,50,46,2,Sunny,23,83
+Glass,50,8,3,Partly Cloudy,20.2,23
+Glass,100,52,1,Mist,13.3,30
+Metal,70,44,7,Mist,19.3,52
+Plastic,150,54,1,Sunny,27.8,17
+Glass,70,67,4,Sunny,20.3,83
+Metal,100,29,1,Sunny,25.4,16
+Organic,50,82,2,Mist,14.1,55
+Organic,150,76,6,Mist,16.1,51
+Paper,70,51,7,Mist,21.7,37
+Organic,100,36,4,Sunny,24,74
+Metal,50,89,7,Overcast,24.4,18
+Organic,50,45,2,Mist,12.2,50
+Plastic,100,17,6,Mist,14.1,59
+Plastic,70,63,3,Mist,20.2,52
+Paper,100,91,4,Sunny,23.3,83
+Plastic,100,74,7,Sunny,19.1,24
+Metal,100,44,3,Partly cloudy,11.1,43
+Organic,150,82,2,Mist,12.2,54
+Paper,150,31,5,Sunny,18.6,47
+Organic,100,76,2,Sunny,24.1,83
+Glass,150,58,7,Sunny,18.2,64
+Metal,50,63,7,Partly cloudy,10.2,46
+Glass,50,28,2,Partly Cloudy,18.8,27
+Paper,150,71,7,Mist,21.7,28
+Paper,100,84,5,Sunny,24.1,83
+Glass,70,94,4,Sunny,21.3,46
+Paper,70,27,5,Partly cloudy,11.2,43
+Plastic,100,18,5,Mist,19.2,43
+Paper,50,99,6,Sunny,20.9,43
+Paper,100,73,3,Sunny,26.1,61
+Glass,100,66,6,Sunny,19.4,40
+Plastic,50,36,3,Sunny,13.3,41
+Plastic,70,96,5,Partly cloudy,19.1,40
+Glass,150,53,2,Sunny,19.1,45
+Plastic,70,84,4,Sunny,24.1,83
+Plastic,70,25,4,Partly cloudy,19,35
+Paper,100,83,6,Mist,12,41
+Organic,70,29,2,Overcast,19.3,73
+Metal,70,20,7,Mist,24.3,53
+Metal,70,66,3,Sunny,24.3,69
+Paper,50,58,2,Sunny,22.1,33
+Organic,50,92,1,Partly cloudy,14.2,51
+Plastic,70,69,4,Mist,20.4,73
+Glass,50,58,6,Mist,23.2,78
+Plastic,70,84,7,Sunny,24.4,54
+Glass,70,23,3,Sunny,23.3,31
+Paper,70,14,7,Light rain,13.2,51
+Glass,100,35,7,Mist,16.3,94
+Plastic,70,61,1,Mist,20.6,81
+Plastic,150,49,4,Mist,22,61
+Organic,70,73,7,Sunny,22.2,33
+Plastic,70,3,4,Partly cloudy,9,66
+Metal,150,23,6,Fog,10.1,100
+Glass,100,12,1,Light rain,16.7,93
+Glass,50,16,5,Mist,22.1,83
+Metal,50,4,2,Partly cloudy,22.2,35
+Organic,50,88,7,Mist,9,71
+Glass,150,20,3,Overcast,15.8,58
+Organic,50,97,2,Mist,16.4,83
+Plastic,50,91,5,Mist,24.2,69
+Paper,100,19,5,Partly cloudy,18.2,64
+Paper,70,75,2,Mist,11.3,35
+Glass,70,4,4,Mist,10.1,100
+Glass,50,22,4,Mist,19.1,65
+Plastic,150,44,7,Mist,25.1,69
+Organic,70,15,6,Partly cloudy,17.1,59
+Organic,150,28,6,Sunny,9.4,46
+Paper,100,65,1,Fog,10.1,100
+Metal,70,10,7,Mist,17.8,72
+Metal,100,48,7,Sunny,27.4,27
+Organic,70,69,5,Partly cloudy,17.3,68
+Paper,150,72,6,Sunny,8.1,49
+Metal,100,28,5,Fog,8,100
+Paper,150,59,5,Mist,14.1,79
+Organic,100,53,1,Sunny,22.1,73
+Organic,150,98,2,Moderate rain,15.1,77
+Metal,150,78,1,Partly cloudy,9.4,40
+Paper,100,39,1,Mist,11.1,87
+Metal,150,47,2,Mist,14.9,77
+Plastic,150,99,2,Mist,24.2,41
+Organic,100,83,7,Mist,14.2,82
+Organic,50,33,4,Partly cloudy,7,53
+Organic,70,4,7,Mist,9,100
+Paper,70,82,1,Mist,14.6,84
+Paper,70,16,4,Mist,20.2,60
+Glass,100,36,6,Sunny,13.3,77
+Paper,150,45,6,Partly cloudy,5.2,61
+Metal,150,41,6,Fog,9.3,93
+Metal,100,60,3,Mist,12.4,77
+Organic,50,17,4,Sunny,20.2,60
+Glass,70,74,3,Moderate rain,9.1,87
+Plastic,100,99,1,Overcast,5.3,56
+Metal,70,35,1,Sunny,14.4,31
+Metal,50,79,2,Partly cloudy,12.2,68
+Organic,150,14,6,Sunny,25.4,26
+Plastic,150,61,3,Sunny,9.2,71
+Plastic,70,72,4,Partly cloudy,5.4,56
+Organic,100,42,1,Sunny,9.2,57
+Glass,100,25,2,Sunny,10.7,66
+Plastic,150,37,7,Sunny,21.4,60
+Organic,70,53,4,Sunny,10.1,50
+Glass,50,96,1,Mist,5.1,61
+Paper,150,5,1,Mist,8.3,93
+Plastic,100,50,1,Sunny,11.8,72
+Paper,70,76,3,Sunny,19,78
+Plastic,100,76,3,Sunny,11,50
+Glass,150,6,7,Mist,6.1,52
+Glass,100,99,6,Mist,14.1,77
+Organic,150,43,1,Mist,17.4,72
+Plastic,100,76,3,Sunny,23,69
+Glass,150,89,2,Sunny,14.3,63
+Organic,100,52,2,Mist,5.3,52
+Plastic,50,40,1,Mist,14.3,67
+Organic,50,97,3,Sunny,19.8,58
+Metal,100,80,2,Sunny,24,78
+Glass,50,83,6,Sunny,15.1,48
+Paper,150,67,3,Mist,4.1,60
+Glass,100,19,5,Mist,12.1,94
+Organic,70,98,1,Sunny,16.9,70
+Organic,50,61,5,Sunny,23.1,65
+Organic,100,100,5,Sunny,15.2,36
+Organic,70,59,2,Mist,7.2,57
+Organic,50,70,7,Mist,10.2,87
+Metal,70,6,3,Mist,12.9,86
+Glass,50,5,4,Mist,24.4,83
+Plastic,50,34,2,Sunny,13.4,54
+Glass,100,7,1,Mist,7.1,49
+Metal,100,89,4,Sunny,14.1,45
+Paper,50,99,2,Mist,13.1,79
+Plastic,150,33,6,Sunny,23.2,89
+Paper,70,46,6,Partly cloudy,14.3,55
+Metal,70,40,5,Mist,6.1,61
+Paper,50,37,3,Mist,8.2,87
+Paper,70,15,7,Mist,15.2,79
+Glass,50,40,7,Sunny,23,78
+Organic,70,76,6,Partly cloudy,17.2,45
+Metal,70,42,5,Mist,7.1,45
+Organic,150,41,4,Mist,13.4,77
+Organic,150,36,7,Mist,19.3,67
+Paper,50,90,6,Sunny,22.3,78
+Metal,100,96,2,Sunny,22.4,27
+Metal,50,56,7,Sunny,9.3,34
+Glass,70,55,2,Overcast,7.2,66
+Glass,50,43,7,Mist,14.7,64
+Plastic,70,11,4,Sunny,26.8,31
+Organic,50,75,1,Sunny,16.2,36
+Organic,100,84,2,Sunny,1.1,55
+Metal,150,34,1,Sunny,5,93
+Organic,70,68,6,Partly Cloudy,15.6,53
+Metal,70,87,3,Sunny,22.1,88
+Plastic,70,46,7,Sunny,15.2,33
+Organic,100,47,3,Partly Cloudy,3.1,30
+Organic,50,46,7,Mist,5.2,81
+Paper,150,65,5,Sunny,9.8,41
+Organic,50,55,6,Sunny,25.4,74
+Plastic,100,74,2,Sunny,11.3,40
+Paper,50,30,5,Mist,4.2,23
+Organic,70,92,3,Partly cloudy,9.1,37
+Glass,100,34,6,Sunny,13.8,29
+Metal,70,85,7,Sunny,21.1,78
+Plastic,70,80,6,Sunny,14.2,38
+Organic,70,9,2,Partly cloudy,5.2,26
+Organic,70,74,2,Cloudy,14.6,45
+Metal,50,8,5,Sunny,14.3,52
+Plastic,70,57,7,Sunny,22.1,69
+Metal,50,10,4,Sunny,17,36
+Metal,70,13,2,Moderate snow,3.3,70
+Paper,50,73,3,Partly cloudy,6,75
+Metal,100,9,3,Partly Cloudy,15.3,57
+Metal,70,66,3,Sunny,22.3,69
+Paper,70,0,6,Sunny,17.1,39
+Plastic,70,46,4,Mist,4.2,60
+Organic,150,18,4,Sunny,4.2,75
+Organic,100,45,1,Sunny,11.1,46
+Organic,100,82,6,Sunny,22.1,53
+Paper,70,60,5,Sunny,12.2,44
+Glass,50,76,3,Sunny,7.3,42
+Organic,70,10,2,Partly cloudy,8.2,61
+Metal,150,87,1,Partly Cloudy,10.1,44
+Organic,70,21,7,Sunny,21,49
+Metal,70,24,1,Sunny,12.1,26
+Plastic,50,37,4,Mist,8.2,34
+Glass,70,33,4,Sunny,8.2,81
+Metal,70,1,4,Sunny,12.2,44
+Plastic,100,38,1,Sunny,20,49
+Paper,50,26,6,Sunny,13.1,19
+Metal,150,83,1,Mist,7,42
+Paper,50,41,2,Mist,6.2,100
+Mixed,80,44,5,Sunny,11.4,43
+Metal,70,74,3,Mist,19.1,73
+Mixed,100,54,4,Sunny,13.1,21
+Plastic,100,5,5,Mist,5.1,45
+Plastic,100,48,4,Sunny,8.4,81
+Plastic,100,19,1,Sunny,10.7,47
+Metal,100,70,1,Sunny,25.6,24
+Metal,50,51,3,Sunny,14.1,28
+Organic,50,66,3,Mist,7.1,42
+Metal,50,78,2,Partly Cloudy,15.3,32
+Metal,70,6,5,Sunny,17.3,30
+Organic,80,18,3,Sunny,26.7,14
+Paper,100,71,3,Sunny,18.3,15
+Glass,50,3,4,Overcast,8,39
+Plastic,80,68,1,Sunny,12.1,94
+Metal,80,56,5,Sunny,18.3,43
+Metal,70,14,2,Mist,22.3,31
+Metal,80,38,5,Overcast,16.1,34
+Glass,50,71,1,Sunny,9.4,37
+Plastic,100,56,5,Sunny,7.2,93
+Metal,80,57,5,Sunny,12.5,56
+Metal,70,53,1,Sunny,24.3,20
+Organic,100,19,5,Sunny,12.3,44
+Organic,70,48,1,Sunny,11.2,26
+Mixed,70,67,2,Mist,11.1,76
+Paper,70,57,1,Sunny,16.5,37
+Mixed,100,64,4,Mist,21.1,56
+Glass,70,52,3,Sunny,16.3,36
+Organic,50,47,1,Partly cloudy,9.2,34
+Paper,100,47,4,Partly cloudy,14.3,72
+Paper,50,65,3,Partly Cloudy,16.8,36
+Metal,100,34,4,Sunny,22.4,57
+Metal,50,68,1,Sunny,19.2,28
+Paper,100,71,4,Partly cloudy,9.3,29
+Glass,70,17,1,Sunny,11,66
+Paper,50,41,5,Mist,16.7,48
+Metal,50,3,2,Sunny,25.3,15
+Organic,80,71,5,Overcast,16.3,45
+Glass,80,76,1,Partly cloudy,7.1,42
+Glass,70,35,1,Partly cloudy,9.3,62
+Metal,80,24,1,Sunny,14.6,44
+Paper,50,69,1,Sunny,22.2,46
+Paper,50,38,2,Mist,13.2,41
+Metal,80,51,5,Sunny,2.1,41
+Glass,70,26,3,Sunny,9.1,44
+Paper,70,22,1,Sunny,11.4,30
+Paper,80,23,4,Mist,22.2,61
+Paper,100,10,3,Sunny,10.2,40
+Organic,100,26,5,Sunny,3,38
+Organic,80,72,4,Partly cloudy,4.2,87
+Paper,70,50,1,Overcast,8.5,43
+Metal,50,38,2,Mist,21.3,53
+Organic,100,51,1,Sunny,9.3,32
+Organic,70,20,4,Partly cloudy,5,33
+Paper,80,68,1,Partly cloudy,9.3,66
+Organic,80,11,2,Partly Cloudy,12.5,40
+Plastic,50,30,4,Mist,22.2,57
+Glass,100,44,5,Sunny,14.3,28
+Plastic,50,56,4,Heavy snow,2.2,80
+Paper,100,42,4,Patchy rain nearby,7.1,39
+Glass,100,75,4,Sunny,15.2,41
+Mixed,50,52,1,Mist,24.2,78
+Glass,80,32,2,Sunny,16.3,25
+Organic,50,73,1,Partly cloudy,1.4,37
+Glass,50,79,5,Sunny,2,69
+Metal,80,63,2,Sunny,8.1,35
+Plastic,50,30,3,Sunny,21,53
+Mixed,80,51,2,Sunny,8.1,34
+Mixed,80,9,3,Sunny,0.4,43
+Glass,70,53,3,Mist,2,80
+Metal,80,23,1,Sunny,7.3,38
+Metal,100,11,1,Sunny,21.4,49
+Paper,50,57,2,Sunny,6.1,26
+Paper,50,54,1,Partly cloudy,2.3,32
+Organic,80,10,3,Cloudy,10.6,34
+Mixed,80,41,1,Sunny,15.1,31
+Metal,70,42,4,Sunny,21.1,46
+Mixed,70,26,5,Sunny,10.2,25
+Plastic,80,63,1,Sunny,5.3,56
+Glass,80,35,4,Mist,8.2,66
+Glass,50,23,2,Sunny,16.9,59
+Mixed,80,4,2,Mist,22.1,57
+Metal,100,74,1,Partly cloudy,15.3,29
+Organic,70,42,2,Mist,4.2,56
+Plastic,80,28,1,Sunny,9.3,71
+Metal,50,75,4,Partly Cloudy,14.7,74
+Glass,100,69,3,Mist,22.4,65
+Mixed,100,24,3,Overcast,15.2,55
+Mixed,80,22,4,Sunny,5.3,48
+Paper,80,47,1,Sunny,8.1,76
+Organic,80,25,2,Sunny,11.1,68
+Glass,100,39,2,Sunny,27.5,15
+Mixed,100,6,3,Sunny,10.2,62
+Organic,50,36,4,Sunny,8.1,31
+Plastic,80,22,3,Mist,10.2,66
+Plastic,100,22,5,Sunny,13.4,68
+Plastic,80,78,2,Clear,23.3,41
+Paper,100,12,5,Sunny,12.1,47
+Organic,50,45,3,Mist,9,40
+Plastic,100,75,2,Cloudy,15.2,55
+Plastic,70,77,4,Sunny,15.4,72
+Mixed,100,64,5,Mist,22.4,43
+Metal,80,32,1,Sunny,16.2,27
+Paper,70,55,3,Partly cloudy,7.2,49
+Paper,50,47,2,Mist,10.3,76
+Mixed,100,48,4,Sunny,14.9,81
+Organic,50,30,4,Sunny,24.5,15
+Glass,50,24,1,Sunny,14.1,41
+Paper,50,33,1,Sunny,7.2,45
+Plastic,100,56,3,Overcast,14.3,52
+Organic,70,77,2,Sunny,14.9,62
+Organic,70,37,2,Mist,22.2,46
+Glass,70,51,2,Sunny,13.3,33
+Mixed,100,29,3,Partly cloudy,8.1,49
+Plastic,80,61,2,Partly cloudy,13.3,67
+Organic,50,5,4,Mist,15.4,85
+Organic,100,0,3,Mist,22.4,65
+Organic,80,38,3,Sunny,17.3,22
+Plastic,70,30,3,Sunny,13.4,30
+Glass,50,15,4,Partly cloudy,14.4,72
+Metal,70,72,3,Sunny,19.1,81
+Mixed,80,55,2,Mist,26.1,65
+Metal,70,32,5,Sunny,17.3,29
+Plastic,50,14,4,Partly cloudy,11.3,47
+Mixed,100,13,2,Mist,15,63
+Metal,70,21,5,Mist,17.6,63
+Metal,70,67,2,Mist,25.2,69
+Plastic,80,39,4,Sunny,18.1,34
+Organic,50,60,2,Partly cloudy,12.1,41
+Mixed,100,62,3,Patchy rain nearby,17.2,54
+Mixed,50,2,1,Sunny,18.2,55
+Mixed,100,63,2,Partly Cloudy,23.4,69
+Plastic,80,43,3,Sunny,21.1,18
+Organic,50,72,4,Partly cloudy,7.1,81
+Plastic,80,57,2,Sunny,14.9,53
+Mixed,100,79,4,Mist,16.1,49
+Organic,70,56,5,Mist,22.3,83
+Glass,50,60,1,Sunny,17.2,27
+Paper,70,2,3,Partly cloudy,3.1,70
+Plastic,50,38,3,Partly Cloudy,9.1,62
+Metal,100,75,4,Partly Cloudy,15.9,47
+Metal,100,46,5,Sunny,23.4,73
+Organic,50,79,1,Sunny,14.2,38
+Organic,100,75,2,Sunny,5.2,70
+Paper,70,41,2,Sunny,13.9,38
+Mixed,100,67,1,Sunny,16.5,54
+Glass,70,50,4,Sunny,26.2,74
+Glass,50,45,5,Moderate or heavy rain with thunder,16.3,39
+Plastic,70,20,2,Mist,6.2,61
+Metal,100,77,4,Partly cloudy,13.1,82
+Glass,70,6,3,Partly cloudy,17.2,86
+Glass,70,9,1,Sunny,23.2,83
+Glass,80,68,3,Partly cloudy,18.2,64
+Glass,70,45,5,Mist,7.1,87
+Metal,50,80,2,Fog,13.2,100
+Paper,50,72,5,Sunny,20.3,69
+Glass,50,6,5,Sunny,23.1,83
+Plastic,80,15,3,Sunny,19.3,52
+Metal,50,60,3,Partly cloudy,11.3,43
+Glass,80,10,4,Sunny,17.3,56
+Paper,70,1,3,Mist,22.1,67
+Organic,80,10,1,Sunny,25.4,74
+Metal,50,55,2,Sunny,19.2,30
+Mixed,80,21,2,Partly cloudy,15,29
+Glass,70,54,4,Mist,17.2,88
+Paper,50,44,1,Mist,17,87
+Mixed,80,8,1,Sunny,25.3,61
+Organic,70,46,1,Sunny,22,27
+Mixed,100,4,4,Overcast,16.2,31
+Metal,80,30,4,Mist,15.1,72
+Plastic,50,74,3,Partly Cloudy,21.2,41
+Plastic,100,69,2,Sunny,24.6,67
+Plastic,70,32,4,Sunny,25.3,18
+Organic,50,20,2,Partly Cloudy,13.1,44
+Mixed,70,11,2,Partly Cloudy,16.1,59
+Organic,50,64,1,Mist,19.9,69
+Organic,70,55,3,Sunny,24.5,55
+Plastic,80,17,4,Sunny,24.1,14
+Mixed,70,79,3,Partly cloudy,13,47
+Glass,80,12,3,Sunny,21.2,45
+Organic,80,34,1,Fog,17.4,98
+Glass,50,70,3,Partly Cloudy,26.2,65
+Mixed,70,22,2,Sunny,23.3,20
+Organic,80,15,5,Partly cloudy,16.1,25
+Organic,100,6,4,Mist,19.3,73
+Mixed,80,31,5,Sunny,20.6,53
+Glass,70,4,1,Partly Cloudy,24.3,54
+Organic,50,27,4,Sunny,24.2,25
+Glass,80,6,2,Partly cloudy,10.1,50
+Mixed,50,66,4,Sunny,17.1,48
+Plastic,70,6,2,Mist,21.1,37
+Plastic,100,19,1,Sunny,22.2,73
+Organic,70,72,2,Sunny,21.3,25
+Paper,70,73,1,Sunny,12,35
+Paper,70,53,3,Sunny,15.3,72
+Mixed,70,74,4,Sunny,18.5,53
+Mixed,80,73,4,Sunny,23.2,61
+Glass,100,0,2,Sunny,16,39
+Glass,80,23,2,Sunny,12.4,35
+Glass,70,26,4,Sunny,13,67
+Organic,70,36,2,Sunny,19.5,39
+Mixed,100,32,5,Mist,24,34
+Mixed,70,47,5,Sunny,17.1,29
+Organic,100,47,4,Partly cloudy,14.3,28
+Metal,70,68,4,Sunny,19.1,32
+Glass,100,71,2,Sunny,19.8,39
+Metal,70,12,5,Mist,25.4,32
+Glass,70,10,3,Sunny,20.2,16
+Plastic,70,15,4,Mist,17.4,17
+Glass,80,32,5,Mist,16.3,55
+Paper,80,1,5,Sunny,19.6,39
+Mixed,50,0,1,Sunny,20.3,43
+Metal,100,25,3,Sunny,19.1,18
+Mixed,100,73,5,Sunny,17.1,22
+Plastic,100,70,3,Sunny,16.7,43
+Organic,100,50,1,Sunny,18.8,46
+Plastic,80,77,1,Mist,22.1,38
+Paper,80,57,3,Sunny,16.1,36
+Paper,50,17,3,Sunny,14.2,28
+Plastic,50,18,2,Sunny,13.3,44
+Mixed,100,18,3,Sunny,19.2,37
+Glass,80,9,2,Sunny,22.9,17
+Organic,50,72,3,Sunny,18,28
+Metal,80,36,2,Sunny,14.2,28
+Plastic,80,48,1,Mist,18.2,37
+Mixed,70,54,4,Mist,21.2,29
+Paper,80,48,2,Mist,23.2,38
+Metal,50,55,4,Sunny,19.1,28
+Plastic,50,21,1,Sunny,16.2,20
+Mixed,80,77,1,Sunny,18.7,37
+Glass,70,67,2,Mist,24.6,24
+Plastic,70,8,1,Sunny,23.2,38
+Mixed,50,35,5,Sunny,21.4,21
+Paper,50,34,1,Mist,18.1,15
+Organic,70,10,3,Sunny,16.3,45
+Glass,70,77,5,Sunny,21.2,30
+Organic,80,32,4,Mist,25.4,30
+Plastic,80,40,1,Sunny,23.3,14
+Plastic,100,32,2,Sunny,11.2,50
+Glass,100,1,5,Sunny,14.3,55
+Mixed,100,1,1,Light rain,20.2,38
+Glass,70,48,3,Mist,24.4,34
+Paper,50,15,1,Sunny,17.1,27
+Metal,70,29,3,Sunny,11,30
+Metal,100,77,4,Sunny,16.2,45
+Glass,100,75,2,Sunny,19.1,31
+Organic,70,44,5,Mist,22.1,46
+Metal,80,29,2,Sunny,16.2,23
+Mixed,80,38,2,Sunny,15.1,13
+Mixed,70,47,4,Sunny,14,50
+Mixed,80,72,5,Sunny,20.7,30
+Glass,70,40,4,Mist,21.2,43
+Glass,100,17,4,Partly cloudy,21,17
+Glass,80,31,3,Sunny,16.3,15
+Mixed,100,79,5,Sunny,11.2,40
+Plastic,80,15,2,Mist,18.8,36
+Plastic,70,44,4,Sunny,23.1,29
+Mixed,70,8,1,Sunny,17.4,34
+Glass,50,32,3,Sunny,9.9,23
+Metal,100,58,2,Sunny,12.9,28
+Glass,70,67,3,Sunny,15.9,28
+Paper,100,36,3,Sunny,21.3,38
+Paper,100,73,2,Partly cloudy,16.1,25
+Paper,50,72,2,Sunny,9.2,25
+Paper,50,13,4,Sunny,13.2,32
+Plastic,70,44,5,Sunny,15.8,31
+Organic,100,36,5,Sunny,22.2,29
+Plastic,70,49,2,Partly cloudy,15.2,23
+Glass,70,51,3,Sunny,7.4,20
+Organic,50,43,5,Sunny,13.2,33
+Metal,70,19,4,Sunny,15.4,29
+Plastic,50,9,2,Sunny,22.2,43
+Metal,50,67,5,Moderate or heavy rain with thunder,13.3,24
+Organic,100,3,2,Sunny,7.8,13
+Organic,50,35,4,Sunny,13.4,28
+Organic,100,29,4,Sunny,15.3,27
+Paper,80,12,1,Sunny,26.3,30
+Mixed,80,0,5,Partly cloudy,12.2,41
+Mixed,70,75,5,Sunny,8.5,23
+Plastic,80,19,3,Sunny,12.5,47
+Glass,50,47,5,Sunny,16.6,19
+Glass,50,65,4,Sunny,25.2,44
+Mixed,100,46,1,Overcast,14.1,19
+Plastic,100,71,2,Sunny,8.1,37
+Paper,80,72,1,Sunny,12.6,41
+Paper,70,18,3,Cloudy,16.4,24
+Metal,80,8,3,Sunny,25.2,47
+Glass,70,58,5,Partly Cloudy,17.4,20
+Mixed,70,27,1,Sunny,10.2,20
+Plastic,50,25,3,Sunny,15.5,32
+Plastic,100,68,5,Sunny,17.1,35
+Glass,50,19,5,Sunny,24,41
+Mixed,70,6,2,Partly cloudy,19.1,16
+Mixed,80,23,1,Sunny,16,35
+Organic,50,18,4,Partly cloudy,21.2,35
+Metal,50,3,3,Sunny,13.3,53
+Plastic,50,36,4,Sunny,24.2,57
+Organic,100,18,4,Partly cloudy,15.4,33
+Metal,100,37,3,Partly Cloudy,5.7,46
+Organic,80,47,2,Sunny,16,32
+Organic,70,30,2,Sunny,17.9,37
+Organic,70,37,5,Sunny,26.1,58
+Mixed,50,75,5,Moderate or heavy rain with thunder,14.3,36
+Organic,100,18,1,Sunny,5.2,42
+Metal,70,40,5,Sunny,16.1,29
+Paper,70,63,1,Sunny,18.5,27
+Plastic,80,5,1,Sunny,27.1,79
+Mixed,50,70,5,Partly cloudy,16.3,48
+Glass,100,58,3,Patchy rain nearby,6.3,46
+Paper,70,33,2,Sunny,18.7,24
+Mixed,50,80,2,Patchy rain nearby,19,46
+Plastic,70,15,4,Sunny,27.2,79
+Organic,50,40,2,Light rain,18,73
+Glass,100,62,2,Light drizzle,4.5,93
+Metal,50,4,2,Partly Cloudy,19.4,37
+Organic,50,38,5,Patchy rain nearby,17.6,85
+Paper,80,69,5,Sunny,25.8,64
+Mixed,80,0,2,Sunny,19.3,78
+Mixed,50,68,2,Sunny,8.9,50
+Metal,50,48,4,Partly Cloudy,19.9,49
+Paper,100,46,5,Sunny,19.9,69
+Paper,100,33,3,Sunny,25.3,74
+Organic,50,45,3,Sunny,21.2,64
+Mixed,100,35,4,Sunny,11.6,36
+Plastic,80,22,4,Partly Cloudy,19.8,51
+Glass,80,9,5,Sunny,20.9,51
+Paper,100,36,5,Sunny,26.3,79
+Plastic,70,38,2,Sunny,23.2,41
+Mixed,70,51,2,Patchy rain nearby,9.9,86
+Paper,100,56,1,Sunny,18.2,62
+Organic,100,61,1,Patchy rain nearby,21.3,65
+Organic,80,1,5,Sunny,26.1,79
+Plastic,80,10,3,Partly cloudy,31.3,15
+Mixed,100,19,5,Sunny,12.8,24
+Organic,100,37,5,Sunny,18.5,38
+Metal,50,58,2,Sunny,20.3,34
+Organic,80,56,4,Partly cloudy,27.3,79
+Organic,100,60,4,Partly cloudy,19.1,68
+Paper,50,38,1,Sunny,11.3,47
+Glass,80,76,3,Sunny,19,48
+Mixed,50,52,1,Sunny,19.8,44
+Glass,70,52,3,Sunny,26.1,79
+Organic,70,19,1,Partly cloudy,20.2,28
+Plastic,70,44,5,Sunny,12.2,43
+Plastic,80,75,5,Partly Cloudy,20.7,37
+Metal,70,50,2,Sunny,21.4,33
+Organic,70,50,4,Sunny,25.2,54
+Paper,80,24,3,Partly cloudy,22.2,31
+Metal,80,49,5,Patchy rain nearby,9.5,65
+Mixed,80,59,5,Patchy rain nearby,17.5,73
+Organic,100,52,1,Partly Cloudy,20,76
+Glass,100,75,2,Sunny,25.3,57
+Glass,80,43,3,Sunny,23.1,31
+Paper,50,79,1,Sunny,13.3,31
+Metal,50,50,5,Thundery outbreaks in nearby,20.5,36
+Paper,100,78,5,Sunny,21.3,44
+Glass,100,73,3,Sunny,27.1,45
+Plastic,70,71,3,Partly cloudy,20.3,60
+Glass,80,75,4,Sunny,14.6,25
+Mixed,100,55,5,Patchy rain nearby,20.9,43
+Metal,70,77,3,Patchy rain nearby,20.4,68
+Metal,50,63,4,Sunny,25.1,57
+Organic,70,11,3,Patchy rain nearby,26.3,45
+Paper,50,32,3,Overcast,16.3,33
+Organic,80,23,3,Sunny,18.5,55
+Plastic,100,54,2,Partly Cloudy,20.6,81
+Mixed,100,4,2,Sunny,27,70
+Organic,50,23,4,Partly cloudy,23.3,53
+Metal,80,18,4,Sunny,15.2,43
+Mixed,100,11,4,Moderate rain,14.8,88
+Mixed,100,42,1,Thundery outbreaks in nearby,20.5,80
+Mixed,80,20,4,Sunny,25.3,65
+Mixed,100,56,3,Partly cloudy,22.3,73
+Plastic,50,13,1,Light drizzle,10.4,79
+Organic,50,74,3,Light rain shower,15.5,81
+Plastic,70,43,4,Light rain shower,19.6,75
+Metal,100,33,1,Sunny,24.5,78
+Plastic,80,15,2,Sunny,25.2,34
+Metal,100,5,4,Partly Cloudy,13.8,40
+Glass,50,19,2,Light rain shower,15.7,86
+Mixed,70,58,1,Light rain shower,19.4,91
+Glass,70,34,1,Sunny,26.2,84
+Mixed,100,12,3,Moderate rain,22.1,69
+Mixed,80,39,3,Sunny,10.9,38
+Organic,50,28,2,Patchy rain nearby,14.6,69
+Glass,100,35,2,Sunny,19.9,41
+Metal,50,70,4,Sunny,28.3,70
+Paper,70,58,1,Sunny,17.2,55
+Metal,100,17,1,Moderate or heavy rain in area with thunder,5.9,88
+Organic,100,31,3,Sunny,17.7,49
+Organic,80,66,1,Sunny,20.2,45
+Paper,50,39,3,Sunny,26.7,60
+Plastic,50,10,1,Sunny,18.1,39
+Mixed,80,45,2,Partly Cloudy,8.5,60
+Mixed,100,48,2,Partly Cloudy,19.4,41
+Glass,80,16,2,Sunny,20.2,39
+Paper,100,71,5,Sunny,25.8,76
+Mixed,100,5,1,Sunny,20.3,30
+Glass,70,65,4,Sunny,13.8,38
+Plastic,50,58,1,Patchy rain nearby,18.6,44
+Glass,100,2,2,Sunny,22.2,44
+Metal,80,17,2,Sunny,25.8,59
+Plastic,80,14,4,Partly cloudy,25.1,30
+Organic,50,79,3,Patchy light drizzle,11.6,52
+Metal,80,78,2,Sunny,18.9,37
+Plastic,100,24,4,Sunny,21.4,49
+Plastic,70,65,2,Moderate or heavy rain shower,24.3,77
+Organic,70,11,2,Partly cloudy,24.1,36
+Glass,80,51,2,Sunny,12.6,27
+Plastic,80,49,3,Sunny,18.8,39
+Metal,100,2,2,Sunny,20.9,41
+Plastic,80,45,1,Sunny,24,73
+Plastic,70,71,1,Partly cloudy,23.4,65
+Plastic,100,9,4,Sunny,13.5,30
+Mixed,50,75,3,Partly Cloudy,19.3,41
+Mixed,70,53,2,Sunny,20.9,39
+Glass,100,15,2,Sunny,26.3,44
+Mixed,50,7,1,Sunny,22.2,22
+Metal,100,9,4,Sunny,16,41
+Mixed,80,36,3,Overcast,18.7,55
+Paper,100,37,3,Partly Cloudy,22.8,39
+Plastic,80,70,3,Sunny,23.5,80
+Metal,50,67,2,Sunny,28.1,17
+Plastic,100,41,3,Sunny,18.5,31
+Mixed,70,18,3,Sunny,19.4,36
+Mixed,80,24,1,Patchy rain nearby,22.5,71
+Metal,100,26,4,Partly Cloudy,24.3,73
+Metal,80,34,1,Sunny,31,18
+Mixed,80,38,5,Sunny,13.6,20
+Organic,100,20,3,Partly Cloudy,20.1,29
+Plastic,100,41,3,Sunny,20.9,38
+Mixed,100,29,1,Sunny,25.2,74
+Organic,80,39,3,Partly cloudy,22.1,65
+Paper,70,66,4,Sunny,13.2,36
+Organic,100,32,3,Sunny,19.8,39
+Paper,80,38,5,Sunny,22.7,30
+Metal,70,36,3,Sunny,26.8,60
+Paper,70,70,3,Partly cloudy,23.1,13
+Mixed,80,37,4,Sunny,12.4,37
+Metal,70,25,1,Sunny,21,35
+Mixed,100,21,1,Sunny,21.8,35
+Paper,50,29,4,Sunny,25.3,70
+Organic,80,64,3,Partly cloudy,22.1,20
+Paper,50,10,3,Patchy rain nearby,12.6,40
+Plastic,50,53,2,Sunny,20.5,40
+Paper,70,61,1,Sunny,23.4,32
+Paper,80,60,3,Partly Cloudy,25.5,80
+Plastic,70,0,2,Partly cloudy,23.3,17
+Mixed,100,50,1,Sunny,14.4,28
+Metal,70,74,1,Sunny,21.1,37
+Glass,80,12,4,Sunny,23.4,37
+Paper,70,17,5,Partly Cloudy,25.1,94
+Mixed,80,51,1,Overcast,27.2,23
+Organic,100,60,5,Sunny,16.2,24
+Plastic,100,67,2,Sunny,24.1,25
+Glass,70,80,5,Sunny,23.3,39
+Plastic,70,19,3,Sunny,25.2,75
+Mixed,100,11,1,Sunny,20.4,56
+Glass,100,6,2,Sunny,17.7,20
+Plastic,70,73,4,Sunny,25.8,24
+Metal,50,18,2,Partly Cloudy,24,40
+Organic,50,78,4,Sunny,26,56
+Metal,100,73,1,Sunny,24.1,41
+Paper,70,79,2,Partly Cloudy,19.2,12
+Glass,70,14,2,Sunny,21.8,47
+Glass,50,33,1,Thundery outbreaks in nearby,22.2,75
+Plastic,100,9,3,Sunny,26.5,64
+Metal,100,25,2,Partly cloudy,24.3,65
+Paper,70,34,5,Patchy rain nearby,16.4,32
+Paper,100,38,4,Sunny,21.4,36
+Paper,80,43,4,Sunny,25.3,40
+Mixed,80,43,1,Sunny,28.6,56
+Paper,100,66,5,Sunny,23.2,61
+Mixed,100,55,5,Sunny,11.2,20
+Mixed,50,10,3,Sunny,20.3,22
+Mixed,70,64,5,Sunny,24.9,34
+Mixed,100,16,5,Partly Cloudy,27.1,72
+Plastic,70,4,4,Sunny,23.1,61
+Organic,50,60,3,Sunny,13.9,29
+Mixed,50,26,1,Sunny,20,27
+Mixed,100,54,3,Sunny,23.5,25
+Mixed,70,70,1,Sunny,26,77
+Plastic,70,55,5,Partly cloudy,21.3,69
+Glass,100,6,2,Sunny,11.8,33
+Organic,100,58,2,Sunny,22.2,34
+Glass,50,19,2,Partly Cloudy,25.5,28
+Plastic,100,56,4,Sunny,26.6,74
+Plastic,100,50,2,Partly cloudy,23.2,53
+Paper,80,16,4,Sunny,13,24
+Organic,80,15,2,Sunny,24.7,31
+Glass,100,41,3,Sunny,26.1,30
+Mixed,80,71,1,Sunny,26.6,71
+Metal,100,0,1,Partly cloudy,25.2,34
+Glass,50,3,4,Sunny,15.8,19
+Organic,100,9,3,Overcast,24.4,24
+Organic,50,59,2,Sunny,27.5,34
+Plastic,100,70,2,Sunny,26.2,73
+Metal,50,27,5,Sunny,29.2,20
+Mixed,100,36,3,Sunny,19.9,29
+Organic,100,36,5,Sunny,26.3,46
+Metal,100,42,2,Patchy rain nearby,26.9,50
+Organic,70,6,4,Sunny,24.9,81
+Mixed,80,26,4,Partly Cloudy,31.2,21
+Organic,100,58,4,Partly cloudy,19.4,60
+Glass,50,38,1,Patchy rain nearby,26.4,37
+Organic,80,21,5,Patchy rain nearby,25.4,59
+Mixed,50,77,1,Sunny,26.2,73
+Mixed,100,32,2,Overcast,27.4,37
+Paper,100,59,1,Partly cloudy,17,68
+Paper,80,41,4,Sunny,24,50
+Metal,50,65,5,Patchy rain nearby,22.1,72
+Mixed,70,16,5,Sunny,25.4,50
+Plastic,100,45,1,Partly cloudy,26.2,42
+Paper,80,29,4,Sunny,17.3,32
+Mixed,80,77,1,Sunny,22.8,31
+Glass,100,26,3,Sunny,24.4,64
+Paper,100,72,2,Sunny,26.3,71
+Plastic,80,31,5,Sunny,22.1,69
+Paper,80,78,1,Sunny,19.2,21
+Plastic,100,44,2,Sunny,23.8,29
+Plastic,80,79,5,Sunny,24.4,36
+Organic,70,78,3,Partly Cloudy,26.9,56
+Metal,70,77,4,Moderate or heavy rain with thunder,21.4,60
+Plastic,50,77,3,Sunny,19.3,15
+Paper,100,60,4,Sunny,28.7,18
+Glass,100,7,4,Sunny,26.2,31
+Paper,70,64,4,Partly cloudy,27.4,79
+Glass,50,48,2,Partly cloudy,23.3,50
+Plastic,50,4,3,Partly Cloudy,23.2,16
+Organic,80,35,2,Partly Cloudy,29.1,25
+Organic,100,52,3,Sunny,25,59
+Organic,70,12,4,Partly Cloudy,25.2,79
+Plastic,70,19,2,Partly cloudy,23.2,50
+Glass,70,77,5,Sunny,24.3,14
+Organic,100,68,2,Sunny,24.4,56
+Glass,100,42,5,Patchy rain nearby,26,59
+Mixed,100,64,2,Sunny,24,78
+Glass,100,77,4,Partly cloudy,26.1,42
+Glass,80,65,5,Sunny,22,31
+Mixed,70,23,1,Sunny,27.8,49
+Plastic,80,43,1,Sunny,27.5,52
+Organic,100,76,5,Partly Cloudy,24.9,75
+Paper,80,46,3,Sunny,31,26
+Metal,80,78,3,Patchy rain nearby,22.1,25
+Metal,100,31,3,Light rain shower,22.2,68
+Plastic,50,58,3,Sunny,25.6,64
+Glass,70,8,3,Sunny,25.2,70
+Mixed,50,41,5,Partly cloudy,31.4,24
+Organic,100,51,1,Patchy rain nearby,20.3,43
+Mixed,80,26,1,Sunny,24.1,46
+Organic,80,52,3,Sunny,25.2,50
+Mixed,100,31,4,Partly Cloudy,24.8,84
+Glass,80,45,1,Overcast,24.2,47
+Organic,100,58,1,Sunny,18.3,37
+Organic,80,65,3,Sunny,26,34
+Metal,50,75,2,Sunny,27.2,41
+Metal,80,10,3,Sunny,24.9,80
+Metal,100,18,5,Sunny,26.1,30
+Organic,50,63,3,Sunny,20.2,26
+Glass,70,54,1,Sunny,27.6,28
+Mixed,100,69,3,Sunny,26.9,35
+Mixed,50,45,4,Sunny,24.7,70
+Plastic,50,41,4,Partly cloudy,28.2,19
+Plastic,50,56,1,Partly cloudy,22.3,22
+Plastic,50,72,5,Patchy rain nearby,27.4,31
+Plastic,100,79,2,Sunny,28.5,35
+Organic,70,4,2,Sunny,25.9,71
+Mixed,70,45,2,Sunny,30.3,17
+Mixed,100,57,3,Sunny,25.1,14
+Plastic,100,20,1,Sunny,32.8,19
+Plastic,50,0,5,Sunny,29.6,36
+Glass,70,64,4,Cloudy,25.3,81
+Glass,80,47,1,Sunny,31.1,13
+Paper,80,68,5,Sunny,27.2,18
+Mixed,70,71,1,Sunny,26.8,33
+Plastic,50,63,3,Sunny,32.8,24
+Paper,50,4,4,Sunny,25.8,79
+Mixed,100,4,1,Sunny,34.3,9
+Metal,100,72,4,Partly cloudy,26.1,21
+Glass,80,72,1,Sunny,25.5,23
+Glass,70,1,5,Sunny,30.3,38
+Glass,100,28,1,Sunny,24.9,69
+Metal,80,46,4,Sunny,35.2,8
+Metal,80,5,2,Sunny,26.1,21
+Plastic,80,7,2,Sunny,22.3,36
+Mixed,80,60,3,Sunny,28.5,27
+Paper,100,1,1,Partly Cloudy,25.1,86
+Plastic,80,2,5,Sunny,29,23
+Glass,50,71,3,Sunny,27.4,11
+Organic,100,65,3,Sunny,23.9,25
+Mixed,80,18,2,Partly Cloudy,27.6,28
+Glass,70,8,1,Sunny,24.7,76
+Glass,70,6,1,Partly cloudy,28.3,12
+Glass,100,50,3,Partly cloudy,26.1,16
+Organic,100,31,4,Sunny,26.1,22
+Paper,70,68,4,Sunny,28,27
+Glass,80,56,3,Sunny,25.5,74
+Plastic,100,60,3,Partly Cloudy,29.4,25
+Organic,100,8,4,Partly cloudy,22.2,29
+Organic,70,45,1,Sunny,26.8,25
+Plastic,50,25,3,Sunny,28.6,23
+Mixed,50,70,2,Sunny,23.3,85
+Paper,50,43,2,Partly cloudy,29.3,23
+Organic,100,74,3,Sunny,23.1,12
+Plastic,50,74,3,Sunny,30.1,17
+Organic,70,58,5,Sunny,29.7,27
+Mixed,70,19,5,Sunny,24.7,85
+Paper,50,12,2,Sunny,30,16
+Mixed,100,36,5,Sunny,23.4,17
+Metal,70,18,3,Sunny,33.4,16
+Mixed,50,55,2,Sunny,31.9,25
+Glass,70,0,5,Partly Cloudy,24.6,85
+Organic,80,39,4,Sunny,34.2,13
+Mixed,70,10,5,Partly cloudy,26.1,13
+Paper,70,73,3,Patchy rain nearby,33.1,21
+Plastic,80,1,2,Sunny,33.8,25
+Glass,70,16,3,Sunny,25,78
+Organic,100,34,4,Sunny,37.1,9
+Plastic,70,59,4,Partly cloudy,24.1,27
+Glass,50,39,1,Sunny,31.9,20
+Metal,100,76,3,Sunny,32,28
+Mixed,50,35,4,Sunny,25.4,78
+Mixed,80,78,4,Sunny,32.4,13
+Mixed,70,73,1,Sunny,27.4,12
+Plastic,80,25,5,Sunny,30.1,26
+Mixed,50,79,5,Sunny,32.7,22
+Metal,80,46,4,Sunny,25.7,75
+Plastic,50,66,5,Sunny,33.3,11
+Mixed,80,10,4,Partly cloudy,26.2,15
+Plastic,100,7,5,Sunny,31.7,14
+Organic,50,3,1,Sunny,31.2,25
+Organic,100,18,3,Patchy rain nearby,24.2,89
+Paper,70,70,4,Sunny,33.3,9
+Plastic,80,78,4,Partly cloudy,23.1,29
+Paper,80,48,3,Sunny,26.2,32
+Metal,100,32,4,Sunny,33.5,23
+Plastic,70,59,1,Partly Cloudy,23,84
+Glass,80,40,3,Sunny,33.1,12
+Mixed,80,42,2,Sunny,19.3,24
+Organic,70,69,1,Sunny,26.1,31
+Organic,50,80,3,Sunny,28,27
+Glass,70,79,4,Partly Cloudy,23.9,80
+Plastic,50,31,2,Sunny,29.3,11
+Glass,80,64,1,Sunny,19.2,30
+Mixed,50,60,3,Sunny,31.6,12
+Organic,100,28,1,Sunny,29.3,26
+Paper,70,0,2,Sunny,22.9,84
+Paper,100,79,1,Sunny,27.2,14
+Glass,100,57,1,Partly cloudy,22.1,29
+Paper,50,32,2,Sunny,29.6,25
+Glass,80,66,1,Sunny,33.4,33
+Metal,100,2,5,Partly Cloudy,23.4,87
+Paper,50,0,2,Sunny,35.1,9
+Paper,80,64,2,Patchy rain nearby,20,36
+Metal,50,40,2,Partly Cloudy,27.5,26
+Mixed,80,63,4,Sunny,30.5,27
+Mixed,70,38,3,Partly Cloudy,23,89
+Mixed,80,23,1,Sunny,34,14
+Plastic,50,2,1,Sunny,23.2,20
+Glass,70,10,4,Sunny,31.8,19
+Metal,70,40,2,Sunny,31.3,25
+Glass,50,48,2,Partly Cloudy,23.6,86
+Glass,70,8,1,Sunny,33.4,11
+Organic,70,53,2,Sunny,26.2,17
+Glass,50,56,3,Sunny,27.9,28
+Organic,70,8,5,Sunny,29.3,28
+Organic,70,66,2,Patchy rain nearby,23.2,88
+Plastic,80,0,1,Sunny,31,15
+Plastic,100,52,2,Sunny,22.3,33
+Organic,100,24,3,Clear,26.4,28
+Metal,80,76,4,Sunny,30.5,29
+Plastic,70,49,3,Overcast,23.5,87
+Metal,80,41,3,Sunny,32.4,13
+Mixed,80,6,5,Sunny,26.2,14
+Mixed,70,19,1,Sunny,32,21
+Organic,100,16,5,Partly Cloudy,33.5,25
+Plastic,80,51,3,Sunny,25.8,73
+Paper,100,69,1,Sunny,34.2,14
+Mixed,50,57,4,Sunny,27.1,9
+Paper,50,73,5,Sunny,29.9,19
+Plastic,80,39,4,Sunny,32.7,19
+Metal,100,37,4,Cloudy,23.6,92
+Glass,70,25,4,Overcast,34.2,13
+Organic,50,59,4,Sunny,24.2,21
+Organic,50,66,3,Sunny,31,20
+Organic,80,32,4,Sunny,32.2,23
+Organic,50,63,4,Mist,23.2,97
+Metal,50,2,5,Sunny,33,9
+Organic,80,54,4,Sunny,25.2,22
+Plastic,50,74,4,Sunny,34.4,14
+Metal,100,69,4,Sunny,33.3,24
+Organic,50,52,2,Sunny,23.9,86
+Mixed,50,1,1,Sunny,36.2,11
+Paper,50,78,3,Sunny,25.3,14
+Glass,80,57,1,Cloudy,37.8,11
+Glass,100,63,1,Sunny,35.6,25
+Paper,100,58,5,Sunny,25.3,82
+Organic,100,45,2,Sunny,36.1,11
+Organic,70,71,2,Sunny,33.2,9
+Plastic,80,70,5,Partly Cloudy,30.9,27
+Metal,70,33,3,Sunny,40,17
+Organic,70,49,4,Sunny,25.2,100
+Paper,70,68,4,Sunny,40.1,5
+Plastic,70,48,3,Sunny,30.4,12
+Mixed,80,10,2,Sunny,30.7,24
+Metal,70,48,5,Sunny,32.5,23
+Paper,100,18,1,Sunny,23.4,87
+Glass,80,6,2,Sunny,33.2,12
+Paper,70,5,3,Sunny,24.8,17
+Glass,50,40,5,Sunny,32,19
+Organic,100,46,4,Sunny,32.6,26
+Glass,80,60,4,Sunny,23.6,89
+Plastic,50,16,3,Sunny,33.4,11
+Metal,50,30,3,Sunny,25.4,18
+Organic,80,31,2,Partly Cloudy,32.9,16
+Paper,70,63,3,Sunny,34.2,23
+Mixed,100,66,4,Moderate rain at times,24.7,84
+Plastic,50,75,5,Sunny,37.4,9
+Plastic,70,58,3,Sunny,25.3,15
+Paper,80,80,2,Sunny,37.5,11
+Organic,100,52,4,Sunny,35.7,22
+Mixed,70,46,3,Sunny,24.9,80
+Plastic,80,9,5,Sunny,39.6,7
+Glass,80,52,3,Sunny,23.8,26
+Organic,80,9,2,Sunny,37.2,13
+Glass,80,67,4,Sunny,37,22
+Paper,80,7,3,Sunny,24.1,88
+Plastic,100,44,4,Sunny,39.4,6
+Mixed,70,47,4,Sunny,27.3,23
+Metal,50,27,1,Sunny,36.3,12
+Plastic,100,41,5,Sunny,35.8,21
+Glass,50,62,3,Partly Cloudy,22.6,89
+Mixed,70,55,2,Sunny,36,10
+Paper,80,29,4,Patchy rain nearby,27,25
+Mixed,70,35,2,Sunny,35.1,10
+Glass,70,24,5,Sunny,35.7,21
+Organic,50,24,1,Mist,23.4,95
+Plastic,100,45,1,Sunny,36.2,8
+Mixed,80,6,4,Sunny,27.3,23
+Organic,100,66,4,Sunny,36.4,10
+Metal,70,23,3,Sunny,36.3,21
+Organic,70,40,4,Mist,23.4,94
+Paper,100,27,4,Sunny,37,10
+Glass,100,74,2,Sunny,30,12
+Mixed,50,19,4,Sunny,36.5,8
+Paper,50,0,3,Sunny,37.3,20
+Paper,70,9,2,Partly Cloudy,23,89
+Mixed,80,73,1,Sunny,35.3,10
+Mixed,50,19,2,Sunny,26.1,24
+Glass,100,22,3,Sunny,34.7,15
+Glass,70,68,3,Sandstorm,35.1,22
+Metal,100,16,1,Smoky haze,23,89
+Glass,50,19,5,Severe sandstorm,35.2,9
+Organic,80,68,5,Sunny,28,23
+Organic,70,63,1,Sunny,36.4,13
+Paper,50,61,3,Sunny,35.1,24
+Paper,100,76,5,Mist,23.5,94
+Plastic,70,71,2,Severe sandstorm,37.3,8
+Paper,100,74,3,Sunny,28.1,23
+Organic,50,69,4,Sunny,41.1,9
+Paper,80,11,2,Sunny,36.3,22
+Organic,100,80,2,Mist,23.1,95
+Paper,50,12,1,Severe sandstorm,37.2,8
+Glass,50,48,2,Sunny,32.1,12
+Mixed,100,36,2,Sunny,38.9,11
+Plastic,50,27,4,Dust storm,37.3,19
+Mixed,70,9,1,Smoky haze,22.9,91
+Paper,80,59,2,Severe sandstorm,35.3,9
+Organic,70,38,5,Sunny,31.1,15
+Metal,70,48,5,Sunny,37.1,14
+Metal,80,49,4,Severe sandstorm,37.6,21
+Organic,70,73,2,Sunny,22.9,89
+Organic,50,73,5,Severe sandstorm,36.1,7
+Plastic,100,22,5,Sunny,31,16
+Paper,70,68,5,Sunny,35.9,20
+Mixed,50,13,1,Dust storm,37,23
+Mixed,100,15,5,Mist,22,95
+Paper,100,60,1,Sandstorm,36.2,8
+Glass,100,34,2,Sunny,29.4,18
+Plastic,50,9,2,Sunny,36.5,12
+Plastic,80,65,1,Sunny,35.7,27
+Organic,50,34,3,Mist,22.3,93
+Paper,50,19,4,Severe sandstorm,37.1,10
+Metal,100,64,4,Sunny,29.2,11
+Plastic,80,44,5,Sunny,34.5,18
+Organic,70,27,4,Severe sandstorm,36.6,23
+Glass,50,33,2,Smoky haze,21.5,89
+Organic,50,63,2,Dust storm,34.2,9
+Organic,50,73,3,Sunny,26.2,28
+Organic,80,36,4,Sunny,34.7,20
+Plastic,100,17,3,Severe sandstorm,35.8,22
+Paper,100,53,5,Partly Cloudy,23.2,86
+Mixed,80,55,2,Severe sandstorm,34.3,12
+Organic,50,52,3,Sunny,26.4,28
+Paper,70,23,1,Sunny,37.8,15
+Mixed,80,23,3,Severe sandstorm,36.4,22
+Glass,80,0,4,Mist,22.6,95
+Metal,80,9,1,Severe sandstorm,33,11
+Glass,80,3,2,Sunny,26.4,28
+Mixed,70,30,5,Sunny,36.9,13
+Metal,100,47,4,Sandstorm,36.9,23
+Plastic,50,74,5,Mist,22.6,95
+Glass,50,77,1,Overcast,35.3,9
+Glass,70,5,4,Sunny,31.1,13
+Glass,80,30,4,Sunny,39.5,9
+Glass,50,75,4,Sunny,36.3,24
+Paper,50,4,4,Smoky haze,22.7,91
+Organic,70,55,2,Dust storm,34,9
+Paper,70,41,3,Sunny,33.1,13
+Metal,100,69,1,Sunny,40.3,9
+Organic,100,15,1,Sunny,37,23
+Glass,80,62,4,Fog,22.7,98
+Plastic,70,46,4,Dust storm,35.1,16
+Glass,70,70,3,Sunny,35.1,10
+Paper,100,12,4,Sunny,40,9
+Paper,100,54,2,Blowing dust,37.3,21
+Paper,80,70,2,Mist,22.7,96
+Mixed,100,31,5,Overcast,35.2,10
+Paper,50,59,4,Sunny,35.3,9
+Plastic,70,57,1,Sunny,40.1,8
+Mixed,50,78,4,Sandstorm,39,17
+Plastic,70,65,4,Moderate or heavy rain shower,21.4,99
+Metal,70,3,1,Sandstorm,36.4,8
+Plastic,70,44,3,Sunny,30,24
+Glass,50,31,5,Clear,36.2,10
+Metal,80,5,1,Dust storm,40.3,18
+Glass,80,76,4,Overcast,21.6,97
+Metal,50,13,2,Dust storm,38.1,7
+Metal,100,50,3,Partly cloudy,30,21
+Glass,70,18,2,Sunny,35.4,23
+Mixed,100,75,2,Severe sandstorm,40,18
+Paper,80,14,4,Partly Cloudy,22.2,92
+Glass,100,0,4,Severe sandstorm,37.3,6
+Plastic,50,6,1,Sunny,27.3,32
+Paper,80,61,1,Sunny,34,30
+Metal,70,36,2,Sandstorm,34.8,24
+Paper,100,23,3,Fog,22.2,98
+Mixed,50,11,1,Severe sandstorm,35.3,9

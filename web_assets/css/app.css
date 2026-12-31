@@ -1,0 +1,128 @@
+:root {
+  --sidebar-width: 270px;
+  --app-bg: #f5f7fb;
+  --surface: #ffffff;
+  --line: #dde4ee;
+  --ink: #17212b;
+  --muted: #667085;
+  --accent: #0f766e;
+  --shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--app-bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--sidebar-width);
+  background: var(--surface);
+  border-right: 1px solid var(--line);
+  overflow-y: auto;
+}
+
+.main {
+  margin-left: var(--sidebar-width);
+  min-height: 100vh;
+}
+
+.nav-link-app {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.75rem 0.9rem;
+  color: #344054;
+  border-radius: 8px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.nav-link-app:hover,
+.nav-link-app.active {
+  background: #e6f5f3;
+  color: var(--accent);
+}
+
+.nav-link-app.nav-link-highlight {
+  background: #e6f5f3;
+  color: var(--accent);
+}
+
+.card-box {
+  background: var(--surface);
+  border: 1px solid rgba(221, 228, 238, 0.9);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.metric-icon {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: #e6f5f3;
+  color: var(--accent);
+  font-size: 1.25rem;
+}
+
+.metric-value {
+  font-size: 1.55rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.metric-label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(245, 247, 251, 0.95);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+
+.chart-box {
+  height: 300px;
+  position: relative;
+}
+
+.table-responsive {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.table thead th {
+  background: #f8fafc;
+  color: #344054;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+
+.table tbody td {
+  vertical-align: middle;
+}
+
+@media (max-width: 991.98px) {
+  .sidebar {
+    position: static;
+    width: 100%;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .main {
+    margin-left: 0;
+  }
+}
